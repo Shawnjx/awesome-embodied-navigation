@@ -129,7 +129,7 @@ The export is deterministic and rule-based. No LLM or paper-search API is called
 - **Recent papers.** The highest-scoring recent records per direction, within a 180-day window of the data snapshot, capped at 12.
 - **Classic papers.** The highest-scoring classic records per direction, with citation count as a tie-breaker, capped at 12. Citation count alone is never the criterion.
 - **Deduplication.** A paper appears at most once per direction page. Recent entries take precedence when a daily and a classic record refer to the same paper.
-- **No invented metadata.** Titles, authors, years, venues, and links come from the stored public metadata. Unverified venue strings are shown as indexed; preprints are labelled as arXiv preprints.
+- **No invented metadata.** Titles, authors, years, venues, and links come from the stored public metadata. Venue strings are normalised to common abbreviations when the indexed name matches, and a few mathematical titles use Unicode superscripts for readability. Unverified venue strings are shown as indexed; preprints are labelled as arXiv preprints.
 - **Internal scores are not published.** Relevance and rigor ratings are used only for selection.
 
 ## Data sources
