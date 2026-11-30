@@ -18,7 +18,15 @@ _Selected by relevance, rigor, and recency; internal scores are not published._
 
 Proposes a rendering-free analytical event simulator that synthesizes event streams directly from scene geometry and ego-motion, over 400 times faster than rendering pipelines, enabling reinforcement learning for drone obstacle avoidance to converge within 30 minutes; an int8 policy is deployed zero-shot on a real 56-gram Crazyflie, achieving an 82% success rate.
 
-### 2. [EIDA: Execution-Interface Dynamics Adaptation for Real-to-Sim-to-Real Robot Navigation](https://arxiv.org/abs/2610.01219)
+### 2. [Physical AI for Intralogistics: Benchmarking the NVIDIA Sim-to-Real Ecosystem for Cosmos-Enhanced COMPASS Navigation on Industrial Mobile Robots](https://arxiv.org/abs/2610.28432)
+
+**Authors:** Charbel Abi Hana, Rayan Zaitouni, Kameel Amareen et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.28432)
+
+This work systematically benchmarks NVIDIA's X-Mobility and COMPASS learned-navigation workflow on Idealworks industrial mobile robots, extending COMPASS with two embodiments and a digital twin of the R&D center, and shows that Cosmos sim-to-real data augmentation lifts real-world task success from 65.3% to 91.7% with fully onboard compute.
+
+### 3. [EIDA: Execution-Interface Dynamics Adaptation for Real-to-Sim-to-Real Robot Navigation](https://arxiv.org/abs/2610.01219)
 
 **Authors:** Yiwei Qian, Shanze Wang, Qingyuan Hu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -26,7 +34,7 @@ Proposes a rendering-free analytical event simulator that synthesizes event stre
 
 EIDA fits body pose increment and velocity feedback models from target-platform execution data and updates a lightweight GPU simulator, adapting navigation policies to the dynamics of the real execution interface, substantially improving navigation success rates in Jackal/Go2 simulation and on a real Go2 robot.
 
-### 3. [Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation](https://arxiv.org/abs/2610.15560)
+### 4. [Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation](https://arxiv.org/abs/2610.15560)
 
 **Authors:** Hongming Shen, Junjie Lu, Xun Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -34,7 +42,7 @@ EIDA fits body pose increment and velocity feedback models from target-platform 
 
 Stereo-Planner formulates quadrotor trajectory generation as a state- and scale-conditioned latent stereo geometry query, combining a pretrained vision foundation model with a lightweight trajectory decoder; after training purely in simulation on differentiable costs, it is deployed zero-shot to a real quadrotor for autonomous flight at 7 m/s.
 
-### 4. [RTK-Vision PPO for Autonomous Micro UAV Recovery on an Airborne Carrier](https://arxiv.org/abs/2609.20629)
+### 5. [RTK-Vision PPO for Autonomous Micro UAV Recovery on an Airborne Carrier](https://arxiv.org/abs/2609.20629)
 
 **Authors:** Aashish Sahu, R Prasanth Kumar
 **Venue / year:** arXiv preprint, 2026
@@ -42,7 +50,15 @@ Stereo-Planner formulates quadrotor trajectory generation as a state- and scale-
 
 An RTK and vision-guided PPO policy enables autonomous recovery of a micro UAV on a flying mothership: the daughter UAV is released in mid-air, performs its mission, and returns to dock; the terminal policy is trained in MuJoCo with noise and disturbance randomization and transferred to the physical aircraft, succeeding in 13 of 14 outdoor trials.
 
-### 5. [Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation](https://arxiv.org/abs/2610.38657)
+### 6. [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://arxiv.org/abs/2611.25215)
+
+**Authors:** Takahiro Miki, Robin Schmid, Manthan Patel et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.25215)
+
+ROAM couples a VLM's common-sense scene interpretation with open-vocabulary segmentation to build a dense real-time risk map that conditions two RL policies for agile locomotion and local navigation, enabling kilometer-scale autonomous legged navigation in alpine and urban environments with minimal intervention.
+
+### 7. [Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation](https://arxiv.org/abs/2610.38657)
 
 **Authors:** Jacob Levy, Arthur Bouton, Tristan D. Hassler et al.
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +66,7 @@ An RTK and vision-guided PPO policy enables autonomous recovery of a micro UAV o
 
 To address the sim2real gap of planetary rovers on loose slopes, TERRA online-corrects a simulation-trained world model with a reward-weighted prediction loss, and trains a loss predictor to estimate regions where task-relevant errors are likely to occur to guide MPC exploration; …
 
-### 6. [Sensor-Layout-Agnostic Navigation via Geometric Observation Canonicalization](https://arxiv.org/abs/2610.08306)
+### 8. [Sensor-Layout-Agnostic Navigation via Geometric Observation Canonicalization](https://arxiv.org/abs/2610.08306)
 
 **Authors:** Welf Rehberg, Kostas Alexis
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +74,7 @@ To address the sim2real gap of planetary rovers on loose slopes, TERRA online-co
 
 Back-projects and stitches depth measurements from any number of cameras with varying intrinsics and extrinsics into a unified spherical distance image with a validity mask, and trains a UAV navigation policy using reinforcement learning with camera randomization, achieving zero-shot transfer across sensor layouts and validation on a real quadrotor.
 
-### 7. [Beyond the Benchmark: Localizing Released Autonomous Driving Models to Real Vehicles](https://arxiv.org/abs/2611.31814)
+### 9. [Beyond the Benchmark: Localizing Released Autonomous Driving Models to Real Vehicles](https://arxiv.org/abs/2611.31814)
 
 **Authors:** Morui Zhu, Deyuan Qu, Qi Chen, Qing Yang
 **Venue / year:** arXiv preprint, 2026
@@ -66,7 +82,7 @@ Back-projects and stitches depth measurements from any number of cameras with va
 
 This study addresses the deployment gap when transferring released autonomous driving models to new real vehicles and proposes the R2R deployment localization method: human-anchored RL corrects execution mismatches that enter through ego state, while frozen perception weights adapt spatiotemporal sensor representations, …
 
-### 8. [Learning Multi-Agent Task Assignment and Navigation in the Factory: from Simulation to Real Robots](https://arxiv.org/abs/2609.14567)
+### 10. [Learning Multi-Agent Task Assignment and Navigation in the Factory: from Simulation to Real Robots](https://arxiv.org/abs/2609.14567)
 
 **Authors:** Abdalwhab Bakheet Mohamed Abdalwhab, Giovanni Beltrame, David St-Onge
 **Venue / year:** arXiv preprint, 2026
@@ -74,7 +90,7 @@ This study addresses the deployment gap when transferring released autonomous dr
 
 Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that fuses 2D LiDAR with task states, for task allocation and safe navigation in multi-robot machine tool tending in factories, and completes full deployment validation from high-fidelity simulation to real robots.
 
-### 9. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
+### 11. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
 
 **Authors:** Moaiz Saeed, Marah Saleh, Mounis Shawgi, Mohamed Al Musleh
 **Venue / year:** arXiv preprint, 2026
@@ -82,29 +98,13 @@ Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that 
 
 On matched Gazebo simulation and a 1/10-scale Quanser QCar physical vehicle, combinations of two planners (Hybrid A* and NavFn) with three geometric tracking controllers were evaluated: controller rankings were consistent across domains (Spearman 0.77-0.94), but planner-induced differences in commanded angular acceleration and velocity appeared only on the physical vehicle.
 
-### 10. [Training-Independent Validation of a Learning-Based Controller for Stunt Maneuvers](https://arxiv.org/abs/2611.07516)
+### 12. [Training-Independent Validation of a Learning-Based Controller for Stunt Maneuvers](https://arxiv.org/abs/2611.07516)
 
 **Authors:** Kiruthiga Chandra Shekar, Aliasghar Arab, Jingang Yi
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2611.07516)
 
 Proposes a training-independent validation approach: uses a Sim2Real2Sim closed loop and automotive safety coverage testing to validate the stunt maneuver learning controller G-Maneuver; real-vehicle experiments show that kinematic metrics are consistent with simulation, while force and roll metrics are not.
-
-### 11. [SNAP: Semantic Navigation Among Pedestrians](https://arxiv.org/abs/2611.03498)
-
-**Authors:** Jakob Wolfram, Pascal Roth, Fan Yang et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2611.03498)
-
-SNAP proposes a reinforcement learning navigation policy that jointly reasons over semantic terrain and dynamic pedestrians from a single semantically annotated bird's-eye view (BEV) map, satisfying social norm constraints such as sidewalks and crowd avoidance, without explicit human state estimation, and can be transferred zero-shot to legged robots.
-
-### 12. [Measuring Asset and Scene Reconstruction Effects in Real-to-Sim Robot Evaluation](https://arxiv.org/abs/2610.00731)
-
-**Authors:** Sanya Verma, Luca Cilio, Velissarios Christodoulou
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.00731)
-
-This paper compares the impact of a self-built high-fidelity reconstruction versus a default open-source recipe on simulation-based evaluation in a dual-arm robot cell. Scores across ten task-policy pairs show that the self-built reconstruction achieves a correlation coefficient of 0.90 with real-world results (0.51 for the default), substantially narrowing the sim-to-real gap.
 
 ## Classic papers
 

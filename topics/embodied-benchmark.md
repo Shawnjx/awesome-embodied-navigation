@@ -42,7 +42,15 @@ An active visual reasoning benchmark built from real JRDB robot data: the agent 
 
 This paper proposes the unified benchmark OmniEchoBench, covering 197 real-world scenes and six audio-visual spatial perception and audio-visual-language navigation tasks, and builds the omni-modal model OmniEcho, which integrates FOA spatial audio encoding with a semantic audio pathway, achieving leading perception performance.
 
-### 5. [RSLiveBench-UAV: A Continually Evolving Vision-Language Benchmark for Aerial Spatial Intelligence](https://arxiv.org/abs/2611.14953)
+### 5. [Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning](https://arxiv.org/abs/2611.31215)
+
+**Authors:** Xiwei Liu, Yulong Li, Xuhui Li et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.31215)
+
+ActSpace-Bench evaluates purposeful active exploration of vision-language models across 994 questions in 72 real-scanned indoor scenes, where models navigate from a single view to gather evidence before answering spatial questions, compared against same-budget random walks and oracle routes over 23 VLMs.
+
+### 6. [RSLiveBench-UAV: A Continually Evolving Vision-Language Benchmark for Aerial Spatial Intelligence](https://arxiv.org/abs/2611.14953)
 
 **Authors:** Yue Zhou, Jiawei Liu, Jue Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +58,7 @@ This paper proposes the unified benchmark OmniEchoBench, covering 197 real-world
 
 This work builds a continuously evolving aerial spatial intelligence benchmark: real UAV imagery is collected periodically, entity-centric traceable questions are generated and scored with deterministic rules, and 30 general, remote sensing, and embodied models are evaluated on 17 2D/3D/cross-view and reasoning tasks.
 
-### 6. [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453)
+### 7. [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453)
 
 **Authors:** Milan Bulat, Gino Ardelean, Ellington Kirby
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +66,7 @@ This work builds a continuously evolving aerial spatial intelligence benchmark: 
 
 To address the problem that the CARLA driving score conflates conservative stopping with forcing through, this work proposes failure boundary profiling: scenario variants are constructed along a single factor and certified as should-go/should-stop, commitment and competence curves and decision accuracy are estimated, seven driving agents are evaluated, …
 
-### 7. [SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception](https://arxiv.org/abs/2610.38405)
+### 8. [SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception](https://arxiv.org/abs/2610.38405)
 
 **Authors:** Chenglong Shi, Zekai Yuan, Yue Song et al.
 **Venue / year:** arXiv preprint, 2026
@@ -66,7 +74,7 @@ To address the problem that the CARLA driving score conflates conservative stopp
 
 SpaceAct is an interactive benchmark that evaluates 3D spatiotemporal reasoning of multimodal large models through closed-loop physical actions and active perception. It contains 108 tasks and multiple diagnostic modes, and finds that frontier models are still constrained by 3D visual grounding and action refinement even when given effective plans.
 
-### 8. [Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?](https://arxiv.org/abs/2610.34149)
+### 9. [Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?](https://arxiv.org/abs/2610.34149)
 
 **Authors:** Tianchen Guo, Tengyue Zhang, Chen Cecilia Liu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -74,7 +82,7 @@ SpaceAct is an interactive benchmark that evaluates 3D spatiotemporal reasoning 
 
 SATE-Bench evaluates MLLMs' visual self-perception and active exocentric exploration using 316 real-world scenes and 2525 multi-round question-answer pairs, finding that mainstream models stop exploring prematurely and are overconfident, and that GRPO rewarding exploration instead reduces accuracy.
 
-### 9. [AirPlayground: Benchmarking Aerial Navigation across Diverse Reconstructed Environments](https://arxiv.org/abs/2610.29699)
+### 10. [AirPlayground: Benchmarking Aerial Navigation across Diverse Reconstructed Environments](https://arxiv.org/abs/2610.29699)
 
 **Authors:** Rangya Zhang, Yujing Shang, Zhuoyuan Yu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -82,7 +90,7 @@ SATE-Bench evaluates MLLMs' visual self-perception and active exocentric explora
 
 Constructs 94 photorealistic 3DGS environments with aligned collision geometry, automatically collects 94K expert flight demonstrations and 46.5M samples, provides a unified API for training multiple policy paradigms, and evaluates seven baselines in closed loop on seen/unseen environments.
 
-### 10. [HM3D-M3: A Benchmark for Multi-Agent, Multi-Modal, Multi-Object Goal Navigation](https://arxiv.org/abs/2610.20121)
+### 11. [HM3D-M3: A Benchmark for Multi-Agent, Multi-Modal, Multi-Object Goal Navigation](https://arxiv.org/abs/2610.20121)
 
 **Authors:** Hongyu Ding, Kanyu Xu, Mingjia Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -90,21 +98,13 @@ Constructs 94 photorealistic 3DGS environments with aligned collision geometry, 
 
 Proposes the HM3D-M3 benchmark, which combines multi-agent, multi-modal, and multi-goal navigation into a single episode: K robots search from dispersed starting points for M open-vocabulary goals specified by category, image, or description, with 1,000 validation episodes, training samples, team-level metrics, and two baselines, plus real-robot deployment.
 
-### 11. [I2O2I-Nav: A Benchmark with a Modular Agent for Long-Horizon Indoor-to-Outdoor-to-Indoor Navigation](https://arxiv.org/abs/2610.18307)
+### 12. [I2O2I-Nav: A Benchmark with a Modular Agent for Long-Horizon Indoor-to-Outdoor-to-Indoor Navigation](https://arxiv.org/abs/2610.18307)
 
 **Authors:** Zhengjie Shu, Wanyu Li, Di Xiao et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2610.18307)
 
 I2O2I-Nav is a physics simulation benchmark for indoor-outdoor-indoor long-range navigation, covering 20 real composite scenes spanning over 115,000 square meters, with three-level evaluation and stage-conditional metrics, and it proposes MODULAR-Agent, which coordinates frozen policies through completion verification, stage handover, and constrained recovery.
-
-### 12. [LynxScenes: A Large-Scale Real-World Benchmark for Outdoor Wheel-Legged Robot Perception, Navigation, Imagination and Reconstruction](https://arxiv.org/abs/2610.18093)
-
-**Authors:** Jun Tian, Hao Wu, Ruo Chen et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.18093)
-
-LynxScenes is a large-scale real-world dataset collected with the LYNX M20 wheeled-legged robot, containing about 100,000 navigation clips and 3.3 million annotated frames, covering four tasks: instruction-conditioned trajectory prediction, BEV perception, future scene prediction, and multi-view reconstruction.
 
 ## Classic papers
 

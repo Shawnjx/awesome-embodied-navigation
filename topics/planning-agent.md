@@ -74,7 +74,15 @@ Proposes verifier-mediated multi-LLM collaboration: each robot's LLM independent
 
 Proposes PreAct-Nav, a city navigation agent framework that adds anticipatory reasoning on top of a frozen policy: a memory module maintains mid-term subgoals, an action-conditioned world model predicts the consequences of candidate actions, VLM reasoning decides whether to keep or modify the action, and memory is updated with real observations.
 
-### 9. [GridDriver: On-Board BEV-Based Language Planning and Reasoning](https://arxiv.org/abs/2611.21924)
+### 9. [Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)
+
+**Authors:** Xinxin Liu, Anh Dao, Wenrui Bao et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.30997)
+
+The paper introduces Robo-MOPD, which trains a single 9B generalist planner for agentic robotics via multi-teacher on-policy distillation on closed-loop simulation rollouts, with frozen domain specialists providing token-level supervision; it outperforms weight merging, off-policy specialist SFT, and multi-domain online RL on LIBERO-PRO and RoboCasa365 (58.9% average success).
+
+### 10. [GridDriver: On-Board BEV-Based Language Planning and Reasoning](https://arxiv.org/abs/2611.21924)
 
 **Authors:** Katharina Winter, William Engel, Zain Alabedin Alishammat, Fabian B. Flohr
 **Venue / year:** arXiv preprint, 2026
@@ -82,7 +90,7 @@ Proposes PreAct-Nav, a city navigation agent framework that adds anticipatory re
 
 GridDriver feeds lightweight spatiotemporal BEV perception and spatially structured tokens into a shared LLM, schedules interleaved trajectory prediction and asynchronous language generation frame by frame, unifies planning, navigation language, and scene question answering, and achieves a 32.7ms on-vehicle planning latency.
 
-### 10. [Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction](https://arxiv.org/abs/2611.15651)
+### 11. [Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction](https://arxiv.org/abs/2611.15651)
 
 **Authors:** Miao Pan, Kaixiang Yao, Xiaohe Zhou et al.
 **Venue / year:** arXiv preprint, 2026
@@ -90,21 +98,13 @@ GridDriver feeds lightweight spatiotemporal BEV perception and spatially structu
 
 Proposes Embodied-Corrector: perturbations are injected at subtask boundaries of successful trajectories to construct recoverable failure data, and evaluation-first SFT plus OPD contrastive distillation trains embodied large models to localize failure causes and correct plans, improving success rates on VLA, navigation, and manipulation tasks.
 
-### 11. [AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs](https://arxiv.org/abs/2610.38744)
+### 12. [AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs](https://arxiv.org/abs/2610.38744)
 
 **Authors:** Haotian Zhai, Tianming Sha, Junnan Li
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2610.38744)
 
 AtomTree uses an LLM to hierarchically plan embodied instructions: it incrementally builds a subgoal-action tree, deciding based on the current symbolic state whether to decompose further or output low-level actions, equipped with memory and hierarchical backtracking replanning, outperforming existing LLM planners in zero-shot evaluation on ALFRED.
-
-### 12. [TESS: LLM-guided Translation, Exploration, Simulation, and Search for Embodied Task Planning](https://arxiv.org/abs/2610.25930)
-
-**Authors:** Peiran Xu, Yixiang Yang, Jinghan Li et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.25930)
-
-TESS proposes an LLM-guided search-based embodied task planning method: the LLM translates natural language instructions into formatted goal conditions, assists exploration in partially observable environments, builds a rule-based world simulator, and prunes candidate actions, achieving leading performance on VirtualHome and ALFWorld.
 
 ## Classic papers
 

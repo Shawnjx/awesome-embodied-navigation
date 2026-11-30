@@ -74,7 +74,15 @@ HEROIC proposes a decentralized open-vocabulary search framework for heterogeneo
 
 Proposes AGOS-Bench, the first aerial-ground collaborative object search benchmark, along with a 7.7k-trajectory dataset, and designs a training-free, tool-augmented AGOS-Agent that coordinates VLMs via a search-handover-verify protocol to perform UAV-UGV joint search and verification of a specified vehicle, with eight of nine VLM backbones improving success rates.
 
-### 9. [Terrain-Aware Thompson Sampling for Multi-Drone Search and Rescue](https://arxiv.org/abs/2611.14685)
+### 9. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
+
+**Authors:** Zhenzhen Jiao, Rui Tian, Zhineng Chen
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.28723)
+
+AERIN is a visual world model for UAV aerial instance navigation: action-conditioned predictions steer the UAV toward a target specified by a reference image while adjusting viewpoint for higher-quality observations, using a compact target-conditioned latent state that separately encodes fine-grained target details and scene context.
+
+### 10. [Terrain-Aware Thompson Sampling for Multi-Drone Search and Rescue](https://arxiv.org/abs/2611.14685)
 
 **Authors:** Riana Gagnon Souleiman, Giovanni Beltrame
 **Venue / year:** arXiv preprint, 2026
@@ -82,7 +90,7 @@ Proposes AGOS-Bench, the first aerial-ground collaborative object search benchma
 
 Proposes a decentralized, terrain-aware multi-agent Thompson sampling method for search and rescue: historical missing-person behavior SAR models are used to build per-cell Gaussian posteriors, UAVs sample cells accordingly while accounting for observation uncertainty from forest occlusion, …
 
-### 10. [Online Planning for Sparse Ground Target Search from a High-Altitude UAV under Partial Observability](https://arxiv.org/abs/2610.01067)
+### 11. [Online Planning for Sparse Ground Target Search from a High-Altitude UAV under Partial Observability](https://arxiv.org/abs/2610.01067)
 
 **Authors:** Ashik E Rasul, Hyung-Jin Yoon
 **Venue / year:** arXiv preprint, 2026
@@ -90,21 +98,13 @@ Proposes a decentralized, terrain-aware multi-agent Thompson sampling method for
 
 To address the difficulty of observing targets from high-altitude UAVs due to the targets' small apparent scale, the online detection sequence of a PTZ camera is modeled as a POMDP and solved with POMCP; perception reliability is conditioned on target scale and selective ensemble detection is introduced, discovering ground targets in fewer steps in realistic simulation.
 
-### 11. [Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation](https://arxiv.org/abs/2609.08164)
+### 12. [Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation](https://arxiv.org/abs/2609.08164)
 
 **Authors:** Jianqiang Xiao, Xiang Deng, Yuexuan Sun et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2609.08164)
 
 AeroBelief converts transient VLM observations into persistent spatial beliefs via a two-layer semantic-spatial belief map, where the intuition layer guides exploration and the evidence layer confirms targets; combined with temporally stable region guidance, it achieves the best SR/OSR/SPL on the UAV-ON benchmark.
-
-### 12. [UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight](https://arxiv.org/abs/2611.17163)
-
-**Authors:** Donglin Yang, Xiangyu Wang, Yantong Zhong et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2611.17163)
-
-Defines the Flow task: a UAV converts brief language instructions, first-person-view observations, and state into continuous flight actions. Constructs a benchmark with over 30,000 real-robot and 10,000 simulated trajectories, and trains FlowVLA via imitation pre-training followed by TGRPO post-training, reaching a 93.16% success rate in simulation, …
 
 ## Classic papers
 

@@ -42,7 +42,23 @@ Proposes O2C-Nav, a zero-shot VLN-CE framework that calls an MLLM only once per 
 
 LookStep combines language-centered future state modeling with event-driven rolling memory. It uses language labels to generate coarse-grained navigation progress and future states of candidate actions, autonomously decides which observations are written into limited memory, and achieves a 49.7% success rate on R2R-CE Val-Unseen while saving data and memory.
 
-### 5. [Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation](https://arxiv.org/abs/2611.19901)
+### 5. [GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900)
+
+**Authors:** Anh Dao, Quan-Dung Pham, Danh Vinh Le et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.30900)
+
+GlanceNav, a streaming VLN navigator on a hybrid MLLM, encodes each frame once with a Gated DeltaNet recurrent state plus keyframe bank for constant per-step cost, and uses Counterfactual Rewind RL to credit decisions by outcome changes, reaching 71.9% and 73.6% SR on R2R-CE and RxR-CE val-unseen.
+
+### 6. [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499)
+
+**Authors:** Guangzhao Dai, Guoxin Lian, Shuo Wang et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.27499)
+
+NavRSI is a harness-centric recursive self-improvement framework for VLN with frozen LLMs: a designer agent iteratively rewrites the navigation harness from closed-loop trajectories and failure diagnostics while co-evolving accumulated experience, reaching 85.64% SR on R2R-CE val-unseen with GPT-6-Astra and generalizing to RxR-CE, NavRAG-CE, and a real humanoid robot.
+
+### 7. [Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation](https://arxiv.org/abs/2611.19901)
 
 **Authors:** Chenhao Ding, Jizhou Han, Lixin Xiu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +66,23 @@ LookStep combines language-centered future state modeling with event-driven roll
 
 Proposes R2A, an online VLN adaptation framework that uses episodic memory to retain success/failure experiences and retrieves historical feedback by instruction, anchoring to a frozen pretrained policy to reinforce successes, suppress failures, and constrain drift, with gains on three benchmarks and five backbones.
 
-### 6. [SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](https://arxiv.org/abs/2610.23203)
+### 8. [See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space](https://arxiv.org/abs/2610.31762)
+
+**Authors:** Jiawei Chen, Yinxi Wang, Zihan Yang et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.31762)
+
+RepresentNav is a navigation foundation model that learns a self-constructed representation space over full-depth features of multiple vision foundation models and, via a JEPA-style latent 'dream' predicting the scene a moment ahead, sets new state of the art on VLNVerse, VLN-CE R2R, EVT-Bench, and point-goal benchmarks, and transfers to a physical robot.
+
+### 9. [ReInsVLN: Revisiting Historical Evidence for Training-Free Vision-and-Language Navigation](https://arxiv.org/abs/2610.26545)
+
+**Authors:** Siwei Cheng, Hao Wu, Zitong Qi et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.26545)
+
+The paper introduces ReInsBench, a diagnostic benchmark for history utilization in VLN, and ReInsVLN, a training-free framework that equips frozen navigators with coverage- and instruction-aware visual compression and forgetting-inspired history reminders, improving R2R Val-Unseen success rates while reducing prefill latency and KV cache memory, …
+
+### 10. [SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](https://arxiv.org/abs/2610.23203)
 
 **Authors:** Lingyi Hong, Weiren Cai, Jiayu Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +90,7 @@ Proposes R2A, an online VLN adaptation framework that uses episodic memory to re
 
 SimpleVLN does not modify the MLLM architecture, modeling navigation with single-turn decision-making, fixed-budget memory, and action chunking, and combines demonstration and DAgger data with progressive imitation-to-reinforcement training, substantially surpassing existing methods on R2R-CE and RxR-CE.
 
-### 7. [Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping](https://arxiv.org/abs/2610.15782)
+### 11. [Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping](https://arxiv.org/abs/2610.15782)
 
 **Authors:** Songze Li, Haoming Gu, Ziyang Gong et al.
 **Venue / year:** arXiv preprint, 2026
@@ -66,45 +98,13 @@ SimpleVLN does not modify the MLLM architecture, modeling navigation with single
 
 RSI-Nav unifies instruction following and instruction generation in a single model, processing unlabeled trajectories in segments: it generates instructions, verifies them through execution, filters samples, and self-updates in real time, so that supervision evolves along with the policy, achieving success rates of 68.6% and 72.4% on R2R-CE/RxR-CE respectively.
 
-### 8. [GuidedNav: Shaping Vision-Language Navigation Representations through Pre-action Attention and Spatial Guidance](https://arxiv.org/abs/2610.13122)
+### 12. [GuidedNav: Shaping Vision-Language Navigation Representations through Pre-action Attention and Spatial Guidance](https://arxiv.org/abs/2610.13122)
 
 **Authors:** Jingyu Guo, Jiaxin Huang, Chengxing Lin et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2610.13122)
 
 GuidedNav proposes a training-time guidance framework that uses subtask and landmark guidance to direct pre-action attention to the current instruction segment and relevant visual regions, and uses spatial guidance to align internal representations with geometric features, setting new state-of-the-art results for monocular RGB policies on R2R-CE and RxR-CE.
-
-### 9. [SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation](https://arxiv.org/abs/2609.26408)
-
-**Authors:** Quanhua Chen, Juhan Kang, Runfeng Lin et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.26408)
-
-SparseNav is a training-free VLN framework: it maintains a lightweight BEV geometric map and sparse landmark memory, with an instruction manager tracking progress and invoking open-vocabulary segmentation on demand for the active sub-instruction; …
-
-### 10. [C²Nav: Compare Before You Commit for Zero-Shot Vision-and-Language Navigation](https://arxiv.org/abs/2609.15142)
-
-**Authors:** Runtian Zheng, Congpeng Zhang, Ying Liu
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.15142)
-
-C2Nav is a training-free zero-shot VLN-CE framework in which the VLM only performs ordinal comparisons over candidate plans constructed by the controller, rather than directly outputting cardinal quantities such as waypoints and orientations. It consists of three modules—look, remember, and stop—and is validated on R2R-CE with two models along with ablations.
-
-### 11. [VerNav: Verifier-First Low-Latency Vision-and-Language Navigation](https://arxiv.org/abs/2609.00920)
-
-**Authors:** Zhixin Wang, Chengzheyi Yao, Leyuan Liu et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.00920)
-
-VerNav proposes a verifier-first, low-latency LLM vision-language navigation framework that replaces step-by-step autoregressive generation with batch action verification, invoking an adaptive generator only under high-entropy uncertainty, combined with VPO and step-level reinforcement fine-tuning; …
-
-### 12. [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598)
-
-**Authors:** Jiaxin Huang, Chengxing Lin, Xiaoyu Luo et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2611.17598)
-
-X-Nav achieves language-instructed indoor-to-outdoor long-range navigation on a humanoid robot: the RGB-only MELIOR model, paired with an agent workflow that decomposes instructions, completes tasks of about 100 meters on the real robot after digital-twin adaptation, and achieves competitive results on two embodied benchmarks.
 
 ## Classic papers
 

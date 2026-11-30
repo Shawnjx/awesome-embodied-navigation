@@ -82,7 +82,15 @@ A diffusion planner for local 3D UAV trajectories: a VLM generates a pixel-level
 
 To address UAV VIO drift in weakly textured, repetitive environments, an active environment modification framework is proposed: ground markers are dropped on demand or marks are drawn on walls via contact to create visual features online, with interventions triggered by information metrics plus hysteresis; …
 
-### 10. [Borrowed Eyes: Markerless Nano-UAV Flight with an Active Quadruped Observer](https://arxiv.org/abs/2610.09967)
+### 10. [Learning Geometry-Aware Planning Representations for Monocular Flight with Cross-Modal Supervision](https://arxiv.org/abs/2610.26508)
+
+**Authors:** Wencan Feng, Bailing Tian, Yulin Hui et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.26508)
+
+The paper proposes a monocular trajectory planning framework for MAVs that distills planning-relevant geometric features from a privileged depth expert into an RGB planner, trained in a 3D Gaussian Splatting simulator and deployed in real environments without fine-tuning, achieving obstacle avoidance at 6.5 m/s.
+
+### 11. [Borrowed Eyes: Markerless Nano-UAV Flight with an Active Quadruped Observer](https://arxiv.org/abs/2610.09967)
 
 **Authors:** Alejandro Lorite Mora, Dimitrios Arapis, Andrés Faíña
 **Venue / year:** arXiv preprint, 2026
@@ -90,21 +98,13 @@ To address UAV VIO drift in weakly textured, repetitive environments, an active 
 
 Proposes visual localization of an external markerless nano-UAV by a quadruped robot with an arm-mounted camera; a perception-first NMPC dynamically adjusts the robot body and arm to maintain line of sight, and the UAV relies solely on this external localization to fly a predefined trajectory from takeoff to landing, with a median 3D error of 59 mm.
 
-### 11. [AccelMPC: High-Rate, Low-Power FPGA-Accelerated Model Predictive Control for Tiny Drones](https://arxiv.org/abs/2609.09380)
+### 12. [AccelMPC: High-Rate, Low-Power FPGA-Accelerated Model Predictive Control for Tiny Drones](https://arxiv.org/abs/2609.09380)
 
 **Authors:** Andrea Grillo, Brian Plancher
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2609.09380)
 
 AccelMPC achieves 1 kHz onboard constrained MPC on a 35 g Crazyflie through end-to-end co-design of the algorithm, numerics, FPGA, and physical integration, solving 15.6x faster than the MCU-based solution, with a 195.4x improvement in the energy-delay product.
-
-### 12. [FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots](https://arxiv.org/abs/2611.33380)
-
-**Authors:** Mario Gomez Andreu, Carlos Martinez Cuenca, Maximum Wilder-Smith et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2611.33380) · [Code](https://github.com/leggedrobotics/foci)
-
-FOCI uniformly represents the environment and the robot as 3D Gaussian Splatting, uses the overlap integral between Gaussians as an interpretable collision criterion, and optimizes trajectories directly on the splat field. It supports legged robots, UAVs, and manipulators, and computes collision-free trajectories in seconds for scenes with hundreds of thousands of Gaussians.
 
 ## Classic papers
 

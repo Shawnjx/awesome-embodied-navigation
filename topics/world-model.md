@@ -26,7 +26,15 @@ ScanDreamer addresses quadrotor navigation with a forward-facing depth camera, p
 
 OpenNWM proposes a general navigation world model based on latent action pretraining: it learns general latent actions from 17.5 million action-free navigation videos, then aligns them with physical motion through action-conditioned post-training, achieving improvements on both in-domain and out-of-domain visual prediction and navigation tasks.
 
-### 3. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
+### 3. [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803)
+
+**Authors:** Yuheng Si, Linye Lyu, Jiawei Zhou et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.31803)
+
+SceneMemBench benchmarks scene memory in interactive video world models, contrasting seen-view recall with novel-view recovery via Continued Rollout from shared ground-truth histories and Full Rollout over complete interactions; …
+
+### 4. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
 
 **Authors:** Sheng Lu, Guangpin Tao, Tong Lu, Ying Yu Tai
 **Venue / year:** arXiv preprint, 2026
@@ -34,7 +42,7 @@ OpenNWM proposes a general navigation world model based on latent action pretrai
 
 Discovers and quantifies a 'camera height regression' failure in interactive video world models: six open-source models pull the initial camera position toward human eye height (1.1–1.5 meters) during rollout. The paper proposes the EyeHeight benchmark, which measures this drift using rendered and real multi-camera heights and scale-invariant multi-view height estimation, …
 
-### 4. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
+### 5. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
 
 **Authors:** Yong Hwi Song, Keon Myung Lee
 **Venue / year:** arXiv preprint, 2026
@@ -42,7 +50,7 @@ Discovers and quantifies a 'camera height regression' failure in interactive vid
 
 Evaluates nearest-of-m training of single-step world models on frozen DINO tokens: explains the choice of m with stochastic codebook theory and pre-registers three predictions; m=16 achieves better coverage than flow matching at 1/30 the latency, but planning success rate does not improve.
 
-### 5. [Tiresias: Towards Language-Conditioned World Models](https://arxiv.org/abs/2611.10392)
+### 6. [Tiresias: Towards Language-Conditioned World Models](https://arxiv.org/abs/2611.10392)
 
 **Authors:** Fengyi Wu, Yifei Dong, Yetong Sha et al.
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +58,7 @@ Evaluates nearest-of-m training of single-step world models on frozen DINO token
 
 The paper proposes the language-conditioned world model task LCWM and an accompanying benchmark, integrating 15 datasets from navigation, robotics, games, and driving, and uses a diffusion policy to generate candidate trajectories, a world model to imagine their visual consequences, and dual ranking to select the optimal action sequence.
 
-### 6. [Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics](https://arxiv.org/abs/2610.41330)
+### 7. [Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics](https://arxiv.org/abs/2610.41330)
 
 **Authors:** Zhidong Wang, Zirui Li, Haoran Xu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +66,7 @@ The paper proposes the language-conditioned world model task LCWM and an accompa
 
 Proposes the Hourglass architecture: an embodiment-agnostic world model and per-robot differentiable self-motion templates coupled only through camera ego-motion, learning a cross-embodiment general parameter-conditioned policy that outperforms baselines on 7 simulated robots and transfers zero-shot to a real skid-steer robot.
 
-### 7. [G²WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation](https://arxiv.org/abs/2610.16558)
+### 8. [G²WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation](https://arxiv.org/abs/2610.16558)
 
 **Authors:** Ke Gui, Chenghao Shi, Ziyue Wang et al.
 **Venue / year:** arXiv preprint, 2026
@@ -66,7 +74,7 @@ Proposes the Hourglass architecture: an embodiment-agnostic world model and per-
 
 Proposes G²WAM, which anchors current, goal, and historical frames in a unified reference frame via a learnable scene coordinate localization module, and jointly predicts future states and actions in latent space under a world-action model framework, eliminating explicit 3D reconstruction and CEM planning to achieve efficient image-goal navigation.
 
-### 8. [LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild](https://arxiv.org/abs/2610.12368)
+### 9. [LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild](https://arxiv.org/abs/2610.12368)
 
 **Authors:** Linkai Liu, Yuntian Zhang, Zhenshan Bing et al.
 **Venue / year:** arXiv preprint, 2026
@@ -74,7 +82,7 @@ Proposes G²WAM, which anchors current, goal, and historical frames in a unified
 
 LiteNWM is a lightweight latent-space navigation world model that shares visual encoding across candidate trajectories and jointly predicts multi-horizon action-conditioned future representations, selecting trajectories with a learned scorer, enabling onboard forward-looking planning and closed-loop navigation on real robots.
 
-### 9. [How Long, Not How Close: A Learned Temporal Metric for Planning in Latent World Models](https://arxiv.org/abs/2610.04988)
+### 10. [How Long, Not How Close: A Learned Temporal Metric for Planning in Latent World Models](https://arxiv.org/abs/2610.04988)
 
 **Authors:** Lama Moukheiber, Haotian Xue, Yongxin Chen
 **Venue / year:** arXiv preprint, 2026
@@ -82,7 +90,7 @@ LiteNWM is a lightweight latent-space navigation world model that shares visual 
 
 TEMPO learns a temporal distance metric in the latent space of a frozen world model, replacing latent similarity with the number of environment steps required between states to rank candidate action sequences, without rewards or labels, improving the performance of LeWM and PLDM planners on navigation and manipulation tasks across 11 simulated environments.
 
-### 10. [Keeping JEPA World Models Plannable When Little of the Frame Moves](https://arxiv.org/abs/2610.03137)
+### 11. [Keeping JEPA World Models Plannable When Little of the Frame Moves](https://arxiv.org/abs/2610.03137)
 
 **Authors:** Florian Strohm, Patrick Wagner, Jannik Schwab, Marco Huber
 **Venue / year:** arXiv preprint, 2026
@@ -90,21 +98,13 @@ TEMPO learns a temporal distance metric in the latent space of a frozen world mo
 
 This paper builds the SLIM pushing benchmark, diagnoses that the encoder latents of JEPA-style world models are nearly action-insensitive, which prevents planning, and repairs the encoder with an inverse dynamics auxiliary loss, raising the success rate from 0.003 to 0.35; …
 
-### 11. [DroneWAM: Efficient World Action Model for Drone Visual Navigation](https://arxiv.org/abs/2609.33148)
+### 12. [DroneWAM: Efficient World Action Model for Drone Visual Navigation](https://arxiv.org/abs/2609.33148)
 
 **Authors:** Liang Yao, Fan Liu, Hongbo Lu et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2609.33148) · [Code](https://github.com/1e12Leon/DroneWAM)
 
 DroneWAM is an efficient world-action model for drone visual navigation: it predicts future states in representation space with JEPA, compresses tokens with a Resampler, uses gating to adaptively allocate prediction depth, and is validated on simulation sets with 6-DoF trajectories and wind disturbances.
-
-### 12. [GLAM: Training a latent world model over global spatiotemporal memory for active exploration and navigation](https://arxiv.org/abs/2609.14561)
-
-**Authors:** I-Tak Ieong, Ruizhi Feng, Zhaoyang Lu et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.14561)
-
-GLAM trains a goal-conditioned latent-space world model on a global spatiotemporal memory, using JEPA-style latent prediction to jointly predict future map tokens and robot-centered waypoint latents, which are decoded into a navigation plan; it outperforms a reproduced BSC-Nav on HM3D ObjectNav.
 
 ## Classic papers
 

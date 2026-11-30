@@ -34,7 +34,15 @@ Proposes the WOLF framework, which uses a recurrent world model to learn observa
 
 RAVEN is a unified active SLAM framework for quadrotors: it generates a global tour path from frontier and active loop-closure candidates, quantifies exploration efficiency and localization accuracy separately via utility vectors and selects them by priority, then uses the Fisher information field to guide trajectory generation, validated by onboard real flights.
 
-### 4. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
+### 4. [GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation](https://arxiv.org/abs/2610.25261)
+
+**Authors:** Boxin Bu, Simon Boche, Haoming Zhang et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.25261) · [Code](https://github.com/Bennnoo/GOFusion)
+
+GOFusion is a real-time visual mapping system that anchors Gaussian primitives to visual-inertial SLAM occupancy submaps for geometry-appearance consistent navigation, bounds memory via active-submap 3DGS optimization, and uses an online rasterizer-integrated Fisher approximation to guide Gaussian pruning and next-best-view planning, …
+
+### 5. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
 
 **Authors:** Haohua Que, Haojia Gao, Mingkai Liu et al.
 **Venue / year:** arXiv preprint, 2026
@@ -42,7 +50,7 @@ RAVEN is a unified active SLAM framework for quadrotors: it generates a global t
 
 SenseSwarm runs a lightweight neural structure predictor on the swarm-shared occupancy map and folds predicted structure back into the shared guidance field; across 12 real floors and 1,620 simulations, non-predictive baselines required 1.3-1.9x the time to reach 80% known map.
 
-### 5. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
+### 6. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
 
 **Authors:** Yijiang Li, Bingyang Wang, Nuno Vasconcelos
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +58,15 @@ SenseSwarm runs a lightweight neural structure predictor on the swarm-shared occ
 
 ACT3D keeps the VLM's single-image input and interacts with 3D environments through actions such as moving the viewpoint; it is first fine-tuned with trajectory supervision, then uses mainly answer correctness as the RL reward, learning to actively explore according to the question, achieving an average of 53.2% across six 3D benchmarks, exceeding the base model by 22%.
 
-### 6. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
+### 7. [AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework](https://arxiv.org/abs/2611.27263)
+
+**Authors:** Mingyang Li, Xiao Cao, Yi Luo et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.27263)
+
+AELF is a lightweight terrain-aware UAV exploration framework that replaces 3D voxel maps with a 2.5D representation, eliminating blind voxels and adapting to elevation without prior height, and lifts 2D path plans to 3D for traversability-aware viewpoint costs, validated in simulation and real-world mountainous terrain.
+
+### 8. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
 
 **Authors:** Nikita Sarawgi, Omey M. Manyar, Satyandra K. Gupta
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +74,7 @@ ACT3D keeps the VLM's single-image input and interacts with 3D environments thro
 
 This paper studies next-best-view selection for active 3D reconstruction: on a frozen pretrained world model, a sensor return adapter is learned from a small amount of local calibration data to estimate measurement deficits on predicted surfaces; in real-robot experiments, higher surface coverage is achieved with 60% fewer captures.
 
-### 7. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
+### 9. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
 
 **Authors:** Duc Manh Do, Thanh Nguyen Canh, Ngoc Minh Do et al.
 **Venue / year:** arXiv preprint, 2026
@@ -66,7 +82,7 @@ This paper studies next-best-view selection for active 3D reconstruction: on a f
 
 To address the problem that Euclidean distance poorly reflects the true collision-free travel cost, this paper screens Top-N frontier candidates with a lightweight utility function, then re-ranks them by estimating feasible path cost with time-limited RRT*, and reuses the selected path for navigation; …
 
-### 8. [ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration](https://arxiv.org/abs/2610.09518)
+### 10. [ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration](https://arxiv.org/abs/2610.09518)
 
 **Authors:** Liyan Chen, Hairong Yin, Huangying Zhan et al.
 **Venue / year:** arXiv preprint, 2026
@@ -74,7 +90,7 @@ To address the problem that Euclidean distance poorly reflects the true collisio
 
 ActiveLang proposes a semantic-uncertainty-guided active exploration system that builds open-vocabulary 3D language maps online: it jointly reconstructs geometry, appearance, and semantics with a compact dual-Gaussian representation, and a planner selects informative viewpoints, completing mapping with fewer observations and lower compute, …
 
-### 9. [Return-to-Home Feasible Micro-Aerial Vehicle Exploration for 3D Gaussian Splatting Reconstruction](https://arxiv.org/abs/2610.04013)
+### 11. [Return-to-Home Feasible Micro-Aerial Vehicle Exploration for 3D Gaussian Splatting Reconstruction](https://arxiv.org/abs/2610.04013)
 
 **Authors:** Prajit Krisshnakumar, Fan Yang, Koichiro Niinuma
 **Venue / year:** arXiv preprint, 2026
@@ -82,29 +98,13 @@ ActiveLang proposes a semantic-uncertainty-guided active exploration system that
 
 This paper proposes a topology-first framework for indoor active reconstruction with MAVs: 3DGS serves as the reconstruction target and TSDF as the scaffold for collision checking and planning; Voronoi skeleton landmarks are constructed and validated online, and viewpoints are selected under flight time budget and safe-return constraints to complete exploratory reconstruction.
 
-### 10. [SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions](https://arxiv.org/abs/2609.36906)
+### 12. [SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions](https://arxiv.org/abs/2609.36906)
 
 **Authors:** Sean Hardesty Lewis, Zuyi Guo, Benwang Chen et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2609.36906)
 
 Proposes a viewpoint-aware semantic memory and active acquisition framework that retains, for each claim, the supporting viewpoints, poses, and object location estimates; selects viewpoints using a learned observability model according to expected reduction in decision loss; …
-
-### 11. [AGILE-GS: Anchor-Guided Fast Next-Best-View Selection for Active 3D Gaussian Splatting](https://arxiv.org/abs/2609.34176)
-
-**Authors:** Amirhossein Mollaei Khass, Nader Motee
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.34176)
-
-AGILE-GS optimizes virtual anchor poses via Riemannian gradient ascent on SE(3) to mark the model's most uncertain regions, then uses a greedy ridge leverage step to distill a redundancy-free shortlist of candidates, selecting the next viewpoint without per-candidate rendering or scoring; …
-
-### 12. [OpenFlyScan: A Quality-Guided Aerial Reconstruction System for Consumer Drones](https://arxiv.org/abs/2609.24253)
-
-**Authors:** Zhongrui You, Zhen Li, Junli Liu et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2609.24253)
-
-OpenFlyScan targets consumer-grade drones, using a quality model learned from 3DGS rendering errors to predict weakly reconstructed regions; a planner generates supplementary flight strips accordingly, executed via a mobile app, enabling low-cost, high-quality urban 3D asset construction.
 
 ## Classic papers
 

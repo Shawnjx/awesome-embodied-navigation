@@ -47,9 +47,9 @@ _Selected from the current snapshot. Focus areas (UAV Target Search, Aerial VLN,
 - **[SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search](https://arxiv.org/abs/2611.34485)** — [UAV Target Search](topics/uav-target-search.md) · arXiv preprint, 2026
   SkySearcher combines airborne VLM high-altitude semantic reasoning with a lightweight probabilistic map, using the camera frustum to project high-altitude cues and model a spatial belief over the target to drive information-seeking exploration, …
   [PDF](https://arxiv.org/pdf/2611.34485)
-- **[AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction](https://arxiv.org/abs/2611.26048)** — [Active Perception](topics/active-perception.md) · arXiv preprint, 2026
-  AGE-Capture is an active acquisition framework for high-fidelity reconstruction on real-world UAVs. It evaluates viewpoint utility and progress with a lightweight online state based on renderability, uses reconstruction-frontier viewpoints to guide selection and autonomous termination, …
-  [PDF](https://arxiv.org/pdf/2611.26048)
+- **[GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900)** — [Ground VLN](topics/ground-vln.md) · arXiv preprint, 2026
+  GlanceNav, a streaming VLN navigator on a hybrid MLLM, encodes each frame once with a Gated DeltaNet recurrent state plus keyframe bank for constant per-step cost, and uses Counterfactual Rewind RL to credit decisions by outcome changes, reaching 71.9% and 73.6% SR on R2R-CE and RxR-CE val-unseen.
+  [PDF](https://arxiv.org/pdf/2611.30900)
 - **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077)** — [Aerial VLN](topics/aerial-vln.md) · arXiv preprint, 2026
   AeroRSI enables UAV vision-language navigation policies to recursively self-improve from their own failures: each round anchors the current failure state, validates repair actions via continued flight, and distills them back into the policy; …
   [PDF](https://arxiv.org/pdf/2611.24077) · [Code](https://github.com/starsholic/AeroRSI)

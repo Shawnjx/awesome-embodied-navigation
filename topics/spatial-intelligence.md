@@ -18,7 +18,15 @@ _Selected by relevance, rigor, and recency; internal scores are not published._
 
 Anvil proposes a unified framework for data generation, training, and evaluation for embodied spatial intelligence, using a knowledge-reflow data flywheel, scene-aligned supervision, and multi-teacher distillation to train a 9B model, substantially surpassing same-scale baselines on seven public benchmarks.
 
-### 2. [FlowBench: Counterfactual Imagination Training for Spatial Intelligence](https://arxiv.org/abs/2611.03937)
+### 2. [$π^4$: A Foundation Model for 4D Scene Geometry and Motion](https://arxiv.org/abs/2611.23144)
+
+**Authors:** Yifan Wang, Weiguang Zhao, Ni Yang et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.23144) · [Code](https://github.com/yyfz/Pi4)
+
+π⁴ is a unified foundation model for 4D scene perception that recovers dense geometry, camera poses, and metric scale from uncalibrated RGB inputs—single images, unordered collections, or videos—along with 2D/3D point tracks and moving-object masks, via a geometry branch coupled with a geometry-conditioned motion branch in about 0.5B parameters.
+
+### 3. [FlowBench: Counterfactual Imagination Training for Spatial Intelligence](https://arxiv.org/abs/2611.03937)
 
 **Authors:** Yifan Liu, Baihan Zhang, Khai Loong Aw et al.
 **Venue / year:** arXiv preprint, 2026
@@ -26,7 +34,7 @@ Anvil proposes a unified framework for data generation, training, and evaluation
 
 FlowBench formalizes "counterfactual spatial imagination" and uses a fully automated pipeline to construct 428,000 training and evaluation samples covering simulated and real scenes, pairing each hypothetical motion with spatial questions and ground-truth optical flow, simultaneously improving VLM spatial question answering and world-model text-to-optical-flow prediction.
 
-### 3. [Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation](https://arxiv.org/abs/2609.37055)
+### 4. [Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation](https://arxiv.org/abs/2609.37055)
 
 **Authors:** Zhenyu Liu, Zhangquan Chen, Keyi Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -34,7 +42,23 @@ FlowBench formalizes "counterfactual spatial imagination" and uses a fully autom
 
 This paper proposes the label-free self-distillation framework Spatial-OPSD: the teacher model acquires spatial priors such as depth, reconstructed 3D relations, and camera geometry, while the student sees only the raw input and receives dense token-level supervision on self-sampled trajectories; …
 
-### 4. [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](https://arxiv.org/abs/2611.02026)
+### 5. [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)
+
+**Authors:** Chi Yan, Guoyang Zhao, Wentao Yuan et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.27915)
+
+StereoVLM is the first geometry-aware binocular VLM for metric 3D spatial reasoning, trained with a hierarchical paradigm spanning cross-view correspondence, disparity estimation, calibration-conditioned metric depth, and semantic spatial reasoning, and evaluated on the three-level benchmark Stereo3D-Bench, with intervention studies confirming grounding in cross-view geometry.
+
+### 6. [SpatialMind: Adaptive Multi-Level Geometric Fusion for Spatial Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2611.22415)
+
+**Authors:** Shibin Zhao, Hao Tan, Fan Yang et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.22415) · [Code](https://github.com/zhaosb-star/SpatialMind)
+
+SpatialMind enhances 3D spatial reasoning in MLLMs by adaptively fusing multi-level geometric features via a gating module GeoFus conditioned on instructions, visual semantics, and geometry, with negative-entropy regularization against gate collapse, achieving state-of-the-art 72.3 on VSI-Bench.
+
+### 7. [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](https://arxiv.org/abs/2611.02026)
 
 **Authors:** Junfei Wu, Qiuyue Wang, Xuhong Huang et al.
 **Venue / year:** arXiv preprint, 2026
@@ -42,7 +66,7 @@ This paper proposes the label-free self-distillation framework Spatial-OPSD: the
 
 The RECONSPATIAL benchmark uses multi-view 3D reconstruction as its evaluation form, requiring LVLMs to jointly predict oriented 3D boxes in a camera-anchored metric coordinate system. It diagnoses the cross-view spatial intelligence of 18 frontier models along structural and metric axes, and extends to offline navigation.
 
-### 5. [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.22356)
+### 8. [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.22356)
 
 **Authors:** Han Su, Meng Tian, Tianyu Huang et al.
 **Venue / year:** arXiv preprint, 2026
@@ -50,7 +74,7 @@ The RECONSPATIAL benchmark uses multi-view 3D reconstruction as its evaluation f
 
 DK-VLM proposes dual-core attention, which directly modulates attention using estimated 3D points and camera poses as geometric positions, and introduces reference frame composition supervision to train the model to update spatial judgments across viewpoints as the observer moves, achieving state-of-the-art performance on six spatial benchmarks including VSI-Bench.
 
-### 6. [MemAct: Streaming Spatial Understanding with Memory and Active Exploration](https://arxiv.org/abs/2610.17640)
+### 9. [MemAct: Streaming Spatial Understanding with Memory and Active Exploration](https://arxiv.org/abs/2610.17640)
 
 **Authors:** Yuxi Wei, Wei Huang, Qirui Chen et al.
 **Venue / year:** arXiv preprint, 2026
@@ -58,7 +82,7 @@ DK-VLM proposes dual-core attention, which directly modulates attention using es
 
 MemAct proposes a streaming spatial understanding framework: a shared vision-language model incrementally writes to structured memory, retrieves historical records on demand, and actively moves to capture additional viewpoints; …
 
-### 7. [Point-Level Refinable Semantic Mapping for Spatial Understanding](https://arxiv.org/abs/2610.31476)
+### 10. [Point-Level Refinable Semantic Mapping for Spatial Understanding](https://arxiv.org/abs/2610.31476)
 
 **Authors:** Taimeng Fu, Yi Du, Zitong Zhan et al.
 **Venue / year:** arXiv preprint, 2026
@@ -66,7 +90,7 @@ MemAct proposes a streaming spatial understanding framework: a shared vision-lan
 
 Proposes an online refinable semantic mapping framework that continuously revises object point clouds using probabilistic point-level confidence combined with multi-view temporal evidence, suppresses noise and stale points, and maintains instance identity via tracking and re-identification, enabling continuous refinement of object-level semantic maps.
 
-### 8. [From Views to Worlds: Active Exploration over 3D Worlds for Vision-Language Models](https://arxiv.org/abs/2610.24676)
+### 11. [From Views to Worlds: Active Exploration over 3D Worlds for Vision-Language Models](https://arxiv.org/abs/2610.24676)
 
 **Authors:** Qijian Tian, Jiayu Ying, Ke Fan et al.
 **Venue / year:** arXiv preprint, 2026
@@ -74,37 +98,13 @@ Proposes an online refinable semantic mapping framework that continuously revise
 
 Proposes the V2W framework: it reconstructs an explicit 3D world containing geometry, camera poses, and language semantics from multi-view images, and exposes it via visual and language interfaces for VLM multi-turn interaction to obtain spatial evidence, improving spatial reasoning in a training-free manner, …
 
-### 9. [Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)
+### 12. [Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)
 
 **Authors:** Qianwei Wang, Ce Zhang, Zhanpeng Luo et al.
 **Venue / year:** arXiv preprint, 2026
 **Links:** [PDF](https://arxiv.org/pdf/2610.22736)
 
 This paper automatically designs robot spatial memory using a coding agent: a designer agent iteratively writes memory construction and retrieval code based on query feedback under a fixed budget, and the frozen code is evaluated on five tasks, achieving a relative improvement of 50.9% over the strongest baseline ReMEmbR.
-
-### 10. [GeoThinker-F: Endogenous Predictive World Representations for Fast Spatial Intelligence](https://arxiv.org/abs/2610.20592)
-
-**Authors:** Haoyuan Li, Qihang Cao, Huanyuan Zhou et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.20592)
-
-GeoThinker-F transforms the hidden states of a causal MLLM into predictive latent world representations. Two-stage training first freezes the backbone and learns a latent frame prediction head from a 3D expert, then removes the external expert and integrates self-predicted priors through a spatiotemporal fusion module, …
-
-### 11. [SpatialASM: Internalizing Active Mentalization for Spatial Reasoning](https://arxiv.org/abs/2610.13832)
-
-**Authors:** Yuhong Liu, Shenxi Wu, Junyi Chi et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.13832)
-
-This paper proposes the concept of Active Spatial Mentalization (ASM) and the SpatialASM framework, which internalizes viewpoint planning and scene imagination into LVLMs through training-time spatial simulation. …
-
-### 12. [SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs](https://arxiv.org/abs/2610.06413)
-
-**Authors:** Rafael Teixeira Sousa, Vinícius Paulo Lopes de Oliveira, Elisa Ayumi Masasi de Oliveira et al.
-**Venue / year:** arXiv preprint, 2026
-**Links:** [PDF](https://arxiv.org/pdf/2610.06413) · [Code](https://github.com/spatialchain/SpatialChainBenchmark)
-
-SpatialChain builds a spatial VQA benchmark of 28,000 examples paired with scene-graph reasoning chains, and audits nine thinking-style VLMs along two axes using chain overlap and a scene-graph LLM judge, finding that some models exceed a shortcut rate of 39%, which SFT can mitigate.
 
 ## Classic papers
 
