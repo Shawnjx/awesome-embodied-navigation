@@ -1,0 +1,204 @@
+# Active Perception
+
+_Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https://aeronav-papers.pages.dev/)_
+
+Active perception, next-best-view selection, active reconstruction, online mapping, and exploration.
+
+**12 recent · 12 classic** · Data snapshot: 2026-11-30
+
+## Recent papers
+
+_Selected by relevance, rigor, and recency; internal scores are not published._
+
+### 1. [AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction](https://arxiv.org/abs/2611.26048)
+
+**Authors:** Xiaofeng Jin, Ningbo Bu, Matteo Frosi et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.26048)
+
+AGE-Capture is an active acquisition framework for high-fidelity reconstruction on real-world UAVs. It evaluates viewpoint utility and progress with a lightweight online state based on renderability, uses reconstruction-frontier viewpoints to guide selection and autonomous termination, and achieves onboard closed-loop operation in both simulated and real scenes.
+
+### 2. [WOLF: World Model Guided LiDAR Exploration with Predictive Frontiers](https://arxiv.org/abs/2609.23656)
+
+**Authors:** Yuyang Tian, Penghui Yang, Pengyuan Wu et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2609.23656)
+
+Proposes the WOLF framework, which uses a recurrent world model to learn observation dynamics from UAV exploration trajectories, combining observation history with candidate motions to predict local occupancy and visibility; …
+
+### 3. [RAVEN: A Unified Active SLAM System for Rapid Autonomous Visual Exploration with Aerial Robots under Localization Uncertainty](https://arxiv.org/abs/2610.37111)
+
+**Authors:** Xinyi Chen, Yichen Zhang, Chenxing Jiang, Shaojie Shen
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.37111)
+
+RAVEN is a unified active SLAM framework for quadrotors: it generates a global tour path from frontier and active loop-closure candidates, quantifies exploration efficiency and localization accuracy separately via utility vectors and selects them by priority, then uses the Fisher information field to guide trajectory generation, validated by onboard real flights.
+
+### 4. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
+
+**Authors:** Haohua Que, Haojia Gao, Mingkai Liu et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.22905)
+
+SenseSwarm runs a lightweight neural structure predictor on the swarm-shared occupancy map and folds predicted structure back into the shared guidance field; across 12 real floors and 1,620 simulations, non-predictive baselines required 1.3-1.9x the time to reach 80% known map.
+
+### 5. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
+
+**Authors:** Yijiang Li, Bingyang Wang, Nuno Vasconcelos
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.21783)
+
+ACT3D keeps the VLM's single-image input and interacts with 3D environments through actions such as moving the viewpoint; it is first fine-tuned with trajectory supervision, then uses mainly answer correctness as the RL reward, learning to actively explore according to the question, achieving an average of 53.2% across six 3D benchmarks, exceeding the base model by 22%.
+
+### 6. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
+
+**Authors:** Nikita Sarawgi, Omey M. Manyar, Satyandra K. Gupta
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.13229)
+
+This paper studies next-best-view selection for active 3D reconstruction: on a frozen pretrained world model, a sensor return adapter is learned from a small amount of local calibration data to estimate measurement deficits on predicted surfaces; in real-robot experiments, higher surface coverage is achieved with 60% fewer captures.
+
+### 7. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
+
+**Authors:** Duc Manh Do, Thanh Nguyen Canh, Ngoc Minh Do et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2611.09561)
+
+To address the problem that Euclidean distance poorly reflects the true collision-free travel cost, this paper screens Top-N frontier candidates with a lightweight utility function, then re-ranks them by estimating feasible path cost with time-limited RRT*, and reuses the selected path for navigation; …
+
+### 8. [ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration](https://arxiv.org/abs/2610.09518)
+
+**Authors:** Liyan Chen, Hairong Yin, Huangying Zhan et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.09518)
+
+ActiveLang proposes a semantic-uncertainty-guided active exploration system that builds open-vocabulary 3D language maps online: it jointly reconstructs geometry, appearance, and semantics with a compact dual-Gaussian representation, and a planner selects informative viewpoints, completing mapping with fewer observations and lower compute, …
+
+### 9. [Return-to-Home Feasible Micro-Aerial Vehicle Exploration for 3D Gaussian Splatting Reconstruction](https://arxiv.org/abs/2610.04013)
+
+**Authors:** Prajit Krisshnakumar, Fan Yang, Koichiro Niinuma
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2610.04013)
+
+This paper proposes a topology-first framework for indoor active reconstruction with MAVs: 3DGS serves as the reconstruction target and TSDF as the scaffold for collision checking and planning; Voronoi skeleton landmarks are constructed and validated online, and viewpoints are selected under flight time budget and safe-return constraints to complete exploratory reconstruction.
+
+### 10. [SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions](https://arxiv.org/abs/2609.36906)
+
+**Authors:** Sean Hardesty Lewis, Zuyi Guo, Benwang Chen et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2609.36906)
+
+Proposes a viewpoint-aware semantic memory and active acquisition framework that retains, for each claim, the supporting viewpoints, poses, and object location estimates; selects viewpoints using a learned observability model according to expected reduction in decision loss; …
+
+### 11. [AGILE-GS: Anchor-Guided Fast Next-Best-View Selection for Active 3D Gaussian Splatting](https://arxiv.org/abs/2609.34176)
+
+**Authors:** Amirhossein Mollaei Khass, Nader Motee
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2609.34176)
+
+AGILE-GS optimizes virtual anchor poses via Riemannian gradient ascent on SE(3) to mark the model's most uncertain regions, then uses a greedy ridge leverage step to distill a redundancy-free shortlist of candidates, selecting the next viewpoint without per-candidate rendering or scoring; …
+
+### 12. [OpenFlyScan: A Quality-Guided Aerial Reconstruction System for Consumer Drones](https://arxiv.org/abs/2609.24253)
+
+**Authors:** Zhongrui You, Zhen Li, Junli Liu et al.
+**Venue / year:** arXiv preprint, 2026
+**Links:** [PDF](https://arxiv.org/pdf/2609.24253)
+
+OpenFlyScan targets consumer-grade drones, using a quality model learned from 3DGS rendering errors to predict weakly reconstructed regions; a planner generates supplementary flight strips accordingly, executed via a mobile app, enabling low-cost, high-quality urban 3D asset construction.
+
+## Classic papers
+
+_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+
+### 1. [FUEL: Fast UAV Exploration Using Incremental Frontier Structure and Hierarchical Planning](https://doi.org/10.1109/lra.2021.3051563)
+
+**Authors:** Boyu Zhou, Yichen Zhang, Xinyi Chen, Shaojie Shen
+**Venue / year:** RA-L, 2021
+**Links:** [Code](https://github.com/HKUST-Aerial-Robotics/FUEL)
+
+FUEL uses an incrementally maintained Frontier Information Structure (FIS) to store key information for full-space exploration, and works with a hierarchical planner to sequentially generate a global coverage path, local viewpoint optimization, and a minimum-time trajectory, running 3-8 times faster than SOTA in benchmark and real-robot tests, with open-source code.
+
+### 2. [An Efficient Sampling-Based Method for Online Informative Path Planning in Unknown Environments](https://arxiv.org/abs/1909.09548)
+
+**Authors:** Lukas Schmid, Michael Pantic, Raghav Khanna et al.
+**Venue / year:** RA-L, 2020
+**Links:** [PDF](https://arxiv.org/pdf/1909.09548)
+
+Proposes an RRT*-inspired online informative path planning method that continuously expands and rewires a single trajectory tree to achieve global coverage and global utility maximization, for MAV indoor exploration and TSDF 3D reconstruction; it outperforms existing methods in simulation and is validated in real time on a physical robot.
+
+### 3. [Learning to Explore using Active Neural SLAM](https://arxiv.org/abs/2004.05155)
+
+**Authors:** Devendra Singh Chaplot, Dhiraj Gandhi, Saurabh Gupta et al.
+**Venue / year:** arXiv, 2020
+**Links:** [PDF](https://arxiv.org/pdf/2004.05155)
+
+Proposes Active Neural SLAM: a modular, hierarchical method for 3D environment exploration that combines a learned SLAM module with global and local policies and analytic path planning, outperforming previous learning-based and geometric methods in visually and physically realistic simulated environments and winning first place in the CVPR 2019 Habitat PointGoal challenge.
+
+### 4. [RACER: Rapid Collaborative Exploration With a Decentralized Multi-UAV System](https://doi.org/10.1109/tro.2023.3236945)
+
+**Authors:** Boyu Zhou, Hao Xu, Shaojie Shen
+**Venue / year:** T-RO, 2023
+
+Proposes RACER, a decentralized method for fast multi-UAV collaborative exploration: regions are allocated via pairwise interaction on online grid decomposition, workload is balanced using a capacitated vehicle routing problem, and a hierarchical planner generates minimum-time trajectories, …
+
+### 5. [A Survey on Active Simultaneous Localization and Mapping: State of the Art and New Frontiers](https://doi.org/10.1109/tro.2023.3248510)
+
+**Authors:** Julio A. Placed, Jared Strader, Henry Carrillo et al.
+**Venue / year:** T-RO, 2023
+**Links:** [PDF](https://zaguan.unizar.es/record/126293/files/texto_completo.pdf)
+
+This survey systematically reviews more than three decades of active SLAM progress, presents a unified problem formulation, organizes the modular three-stage 'identify-select-execute' pipeline, and analyzes belief-space planning, deep reinforcement learning, and multi-robot collaboration approaches as well as open challenges.
+
+### 6. [Efficient Autonomous Exploration Planning of Large-Scale 3-D Environments](https://doi.org/10.1109/lra.2019.2897343)
+
+**Authors:** Magnus Selin, Mattias Tiger, Daniel Duberg et al.
+**Venue / year:** RA-L, 2019
+
+Proposes a hierarchical autonomous exploration framework: frontier point exploration (FEP) for global planning and receding-horizon next-best-view planning (RH-NBVP) for local exploration, and introduces fast information gain estimation and cache reuse techniques to achieve efficient exploration of large-scale unknown 3D environments.
+
+### 7. [A Review on Viewpoints and Path Planning for UAV-Based 3-D Reconstruction](https://doi.org/10.1109/jstars.2023.3276427)
+
+**Authors:** Mehdi Maboudi, MohammadReza Homaei, Soohwan Song et al.
+**Venue / year:** IEEE Journal of Selected Topics in Applied Earth Observations and Rem…, 2023
+**Links:** [PDF](https://ieeexplore.ieee.org/ielx7/4609443/9973430/10124957.pdf)
+
+This paper is a survey that systematically reviews viewpoint selection and path planning methods for large-scale outdoor 3D reconstruction with a single UAV, covering both model-free and model-based categories of algorithms. …
+
+### 8. [Autonomous Exploration and Mapping System Using Heterogeneous UAVs and UGVs in GPS-Denied Environments](https://doi.org/10.1109/tvt.2018.2890416)
+
+**Authors:** Hailong Qin, Zehui Meng, Wei Meng et al.
+**Venue / year:** IEEE Transactions on Vehicular Technology, 2019
+
+Proposes a heterogeneous UAV-UGV cooperative exploration and mapping system in GPS-denied environments: the UGV performs fast coarse exploration via 2.5D active SLAM to provide a navigation reference for the UAV's fine 3D mapping, within a two-layer shared OctoMap volumetric planning framework, validated through simulation and experiments.
+
+### 9. [iSDF: Real-Time Neural Signed Distance Fields for Robot Perception](https://doi.org/10.15607/rss.2022.xviii.012)
+
+**Authors:** Joseph Ortiz, Alexander Clegg, Jing Dong et al.
+**Venue / year:** RSS, 2022
+**Links:** [PDF](https://doi.org/10.15607/rss.2022.xviii.012)
+
+iSDF continuously learns a neural network in real time from a stream of posed depth images to approximate the signed distance field, with the loss self-supervised and constructed from actively sampled query points; compared with voxel methods it offers adaptive detail, completion, and denoising, and provides more accurate collision costs and gradients for downstream planning.
+
+### 10. [Motion Primitives-based Path Planning for Fast and Agile Exploration using Aerial Robots](https://doi.org/10.1109/icra40945.2020.9196964)
+
+**Authors:** Mihir Dharmadhikari, Tung Dang, Lukas Solanka et al.
+**Venue / year:** ICRA, 2020
+
+This paper addresses large-scale exploration of unknown space by micro UAVs and proposes a motion-primitive-based path planner: it searches the configuration space using an efficient volumetric representation and generates collision-free, future-safe paths that maximize expected exploration gain; it has been validated in field tests at mines in northern Nevada.
+
+### 11. [ViewCrafter: Taming Video Diffusion Models for High-fidelity Novel View Synthesis](https://arxiv.org/abs/2409.02048)
+
+**Authors:** Wangbo Yu, Jinbo Xing, Li Yuan et al.
+**Venue / year:** T-PAMI, 2025
+**Links:** [PDF](https://arxiv.org/pdf/2409.02048)
+
+ViewCrafter leverages video diffusion priors and coarse point-cloud geometry cues to synthesize high-fidelity novel views from single or sparse images; with progressive view expansion and camera trajectory planning to handle occlusions, it can optimize 3D-GS for real-time rendering.
+
+### 12. [Photo tourism: exploring photo collections in 3D](https://doi.org/10.1145/3596711.3596766)
+
+**Authors:** Noah Snavely, Steven M. Seitz, Richard Szeliski
+**Venue / year:** ACM eBooks, 2023
+
+This system automatically estimates the camera pose of each photo in large-scale unorganized photo collections and reconstructs a sparse 3D scene model, using image-based rendering to transition smoothly between photos, enabling 3D spatial browsing, map overlay, and automatic annotation propagation.
+
+[Back to the full list](../README.md)
