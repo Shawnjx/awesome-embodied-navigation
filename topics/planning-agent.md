@@ -146,25 +146,25 @@ TESS proposes an LLM-guided search-based embodied task planning method: the LLM 
 
 _Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
-### 1. [Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents](https://arxiv.org/abs/2302.01560)
+### 1. [PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change](https://doi.org/10.52202/075280-1693)
 
-**NeurIPS, 2023** · Zihao Wang, Shaofei Cai, Guanzhou Chen et al. · [PDF](https://arxiv.org/pdf/2302.01560) · [Code](https://github.com/CraftJarvis/MC-Planner)
+**NeurIPS, 2023** · Karthik Valmeekam, Matthew Marquez, Alberto Olmo et al.
 
 <details>
 <summary>Research digest</summary>
 
-DEPS uses an LLM to interactively plan multiple open-world tasks: it describes the execution process, self-explains failures to revise the plan, and uses a trainable goal selector to rank parallel sub-goals by estimated steps, making it the first multi-task agent to complete 70+ Minecraft tasks zero-shot.
+PlanBench is an extensible benchmark suite built on automated-planning domains drawn from the International Planning Competition, systematically evaluating LLMs on plan generation and reasoning about action and change; studies show that even SOTA models fall quite short on many critical planning capabilities.
 
 </details>
 
-### 2. [PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change](https://arxiv.org/abs/2206.10498)
+### 2. [Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents](https://doi.org/10.52202/075280-1480)
 
-**NeurIPS, 2023** · Karthik Valmeekam, Matthew Marquez, Alberto Olmo et al. · [PDF](https://arxiv.org/pdf/2206.10498)
+**NeurIPS, 2023** · Zihao Wang, Shaofei Cai, Guanzhou Chen et al. · [Code](https://github.com/CraftJarvis/MC-Planner)
 
 <details>
 <summary>Research digest</summary>
 
-PlanBench is a scalable benchmark suite based on automated planning competition domains, testing large language models' capabilities in action planning, reasoning about change, and plan generation; experiments show that even state-of-the-art models remain clearly deficient in many key capabilities.
+DEPS is an interactive LLM-based planning framework for open-world multi-task embodied agents: it generates plans, describes execution, self-explains failures to correct errors, and uses a trainable goal selector to rank parallel sub-goals, achieving the first robust zero-shot agent on 70+ Minecraft tasks and generalizing to ALFWorld and tabletop manipulation.
 
 </details>
 

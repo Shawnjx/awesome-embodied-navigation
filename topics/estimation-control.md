@@ -32,7 +32,18 @@ Proposes TIO-Former, a ranging-inertial odometry for nano UAVs: it replaces came
 
 </details>
 
-### 3. [Localization Is Sufficient for GPS-Denied Aerial Navigation](https://arxiv.org/abs/2611.37888)
+### 3. [Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight](https://arxiv.org/abs/2612.00042)
+
+**arXiv preprint, 2026** · Yusuf Günel · [PDF](https://arxiv.org/pdf/2612.00042)
+
+<details>
+<summary>Research digest</summary>
+
+The paper fuses cross-view satellite-map matching with visual odometry in a particle filter for GNSS-denied UAV localization, validated on ten real survey flights (9-103 km). It reaches 8.4-24.8 m median error with over 99.7% of frames localised, self-calibrates magnetometer deviation, and shows pre-flight match rate predicts viability.
+
+</details>
+
+### 4. [Localization Is Sufficient for GPS-Denied Aerial Navigation](https://arxiv.org/abs/2611.37888)
 
 **arXiv preprint, 2026** · Rukai Gao, Michael Lanier, Eric Xing, Nathan Jacobs · [PDF](https://arxiv.org/pdf/2611.37888)
 
@@ -43,7 +54,7 @@ The paper studies GPS-denied UAV navigation from an unknown start to a known goa
 
 </details>
 
-### 4. [AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System](https://arxiv.org/abs/2611.32523)
+### 5. [AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System](https://arxiv.org/abs/2611.32523)
 
 **arXiv preprint, 2026** · Kuan Xu, Tianxin Hu, Ruofei Bai et al. · [PDF](https://arxiv.org/pdf/2611.32523)
 
@@ -54,7 +65,7 @@ AirLeg is a self-supervised visual-inertial-leg SLAM system for legged robots: v
 
 </details>
 
-### 5. [GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM](https://arxiv.org/abs/2611.32335)
+### 6. [GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM](https://arxiv.org/abs/2611.32335)
 
 **arXiv preprint, 2026** · Weicong Zhang, Yuan Huang, Yu Zheng et al. · [PDF](https://arxiv.org/pdf/2611.32335)
 
@@ -65,7 +76,7 @@ GOLD-SLAM addresses the field-of-view mismatch between panoramic cameras and LiD
 
 </details>
 
-### 6. [Continuous-Time Motion Planning and Steering with Global Convergence](https://arxiv.org/abs/2610.30607)
+### 7. [Continuous-Time Motion Planning and Steering with Global Convergence](https://arxiv.org/abs/2610.30607)
 
 **arXiv preprint, 2026** · Mohsen Amiri, Sima Didari, Davoud Ataee Tarzanagh et al. · [PDF](https://arxiv.org/pdf/2610.30607)
 
@@ -76,7 +87,7 @@ Unifies motion planning and policy steering into a continuous-time non-convex pr
 
 </details>
 
-### 7. [GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping](https://arxiv.org/abs/2610.12411)
+### 8. [GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping](https://arxiv.org/abs/2610.12411)
 
 **arXiv preprint, 2026** · Qi Zhang, Xikun Liu, Qijun Qin et al. · [PDF](https://arxiv.org/pdf/2610.12411)
 
@@ -87,7 +98,18 @@ GLIO2 is a GPU-parallel tightly coupled LiDAR-inertial-GNSS system that jointly 
 
 </details>
 
-### 8. [Towards Closing the Performance Gap in Cross-Modal Place Recognition](https://arxiv.org/abs/2611.34877)
+### 9. [AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video](https://arxiv.org/abs/2612.01640)
+
+**arXiv preprint, 2026** · Javed Ahmad, Shafiq Ahmad, Dario Amiri, Fiora Pirri · [PDF](https://arxiv.org/pdf/2612.01640)
+
+<details>
+<summary>Research digest</summary>
+
+AgroMap3D is a reliability-aware dense mapping framework for agricultural UAV video: feed-forward 3D geometry acts as a local provider, a dual-rate mechanism weights pose constraints by stability, and pose-graph optimization fuses an uncertain global pose cue to assemble a dense map, evaluated on a 22-sequence dataset and GrapeSLAM.
+
+</details>
+
+### 10. [Towards Closing the Performance Gap in Cross-Modal Place Recognition](https://arxiv.org/abs/2611.34877)
 
 **arXiv preprint, 2026** · Ofer Idan, Dan Badur, Yoli Shavit · [PDF](https://arxiv.org/pdf/2611.34877) · [Code](https://github.com/oferidan1/CrossPlace)
 
@@ -98,7 +120,7 @@ Proposes CrossPlace, a two-stage cross-modal place recognition framework: the gl
 
 </details>
 
-### 9. [DroneDiffusion: Uncertainty-Guided Diffusion Path Planner for UAV Navigation](https://arxiv.org/abs/2611.15277)
+### 11. [DroneDiffusion: Uncertainty-Guided Diffusion Path Planner for UAV Navigation](https://arxiv.org/abs/2611.15277)
 
 **arXiv preprint, 2026** · Ivan Valuev, Iana Zhura, Valerii Serpiva et al. · [PDF](https://arxiv.org/pdf/2611.15277)
 
@@ -109,7 +131,7 @@ A diffusion planner for local 3D UAV trajectories: a VLM generates a pixel-level
 
 </details>
 
-### 10. [Not Losing Your Way: Mitigating Visual-Inertial Odometry Drift through On-Demand Visual Feature Creation](https://arxiv.org/abs/2611.07687)
+### 12. [Not Losing Your Way: Mitigating Visual-Inertial Odometry Drift through On-Demand Visual Feature Creation](https://arxiv.org/abs/2611.07687)
 
 **arXiv preprint, 2026** · Simone D'Angelo, Gianmarco Corrado, Federico Esposito et al. · [PDF](https://arxiv.org/pdf/2611.07687)
 
@@ -117,28 +139,6 @@ A diffusion planner for local 3D UAV trajectories: a VLM generates a pixel-level
 <summary>Research digest</summary>
 
 To address UAV VIO drift in weakly textured, repetitive environments, an active environment modification framework is proposed: ground markers are dropped on demand or marks are drawn on walls via contact to create visual features online, with interventions triggered by information metrics plus hysteresis; …
-
-</details>
-
-### 11. [Learning Geometry-Aware Planning Representations for Monocular Flight with Cross-Modal Supervision](https://arxiv.org/abs/2610.26508)
-
-**arXiv preprint, 2026** · Wencan Feng, Bailing Tian, Yulin Hui et al. · [PDF](https://arxiv.org/pdf/2610.26508)
-
-<details>
-<summary>Research digest</summary>
-
-The paper proposes a monocular trajectory planning framework for MAVs that distills planning-relevant geometric features from a privileged depth expert into an RGB planner, trained in a 3D Gaussian Splatting simulator and deployed in real environments without fine-tuning, achieving obstacle avoidance at 6.5 m/s.
-
-</details>
-
-### 12. [Borrowed Eyes: Markerless Nano-UAV Flight with an Active Quadruped Observer](https://arxiv.org/abs/2610.09967)
-
-**arXiv preprint, 2026** · Alejandro Lorite Mora, Dimitrios Arapis, Andrés Faíña · [PDF](https://arxiv.org/pdf/2610.09967)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes visual localization of an external markerless nano-UAV by a quadruped robot with an arm-mounted camera; a perception-first NMPC dynamically adjusts the robot body and arm to maintain line of sight, and the UAV relies solely on this external localization to fly a predefined trajectory from takeoff to landing, with a median 3D error of 59 mm.
 
 </details>
 

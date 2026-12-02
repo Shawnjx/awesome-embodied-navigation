@@ -267,14 +267,14 @@ MME is the first comprehensive evaluation benchmark for multimodal large languag
 
 </details>
 
-### 12. [LlaVA-CoT: Let Vision Language Models Reason Step-By-Step](https://arxiv.org/abs/2411.10440)
+### 12. [Video-R1: Reinforcing Video Reasoning in MLLMs](https://doi.org/10.52202/085713-3310)
 
-**ICCV, 2025** · Guowei Xu, Peng Jin, Ziang Wu et al. · [PDF](https://arxiv.org/pdf/2411.10440) · [Code](https://github.com/PKU-YuanGroup/LLaVA-CoT)
+**NeurIPS, 2025** · Kaituo Feng, Kaixiong Gong, Bohao Li et al. · [Code](https://github.com/tulerfeng/Video-R1)
 
 <details>
 <summary>Research digest</summary>
 
-LLaVA-CoT is a vision-language model with autonomous multi-stage reasoning, proceeding through four stages: summary, visual interpretation, logical reasoning, and conclusion generation. It is trained with 100,000 structured data samples and equipped with test-time backtrack search, …
+Video-R1 is the first systematic attempt to apply the R1-style rule-based reinforcement learning paradigm to video reasoning in MLLMs, proposing T-GRPO to exploit temporal information and mixing image-reasoning data to counter data scarcity, with large gains on VSI-Bench and general video benchmarks.
 
 </details>
 

@@ -98,7 +98,18 @@ Proposes AGOS-Bench, the first aerial-ground collaborative object search benchma
 
 </details>
 
-### 9. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
+### 9. [UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation](https://arxiv.org/abs/2612.01021)
+
+**arXiv preprint, 2026** · Jianqiang Xiao, Haoxiang Shi, Guangyang Li et al. · [PDF](https://arxiv.org/pdf/2612.01021)
+
+<details>
+<summary>Research digest</summary>
+
+UAV-ON 2.0 is a realistic aerial object-goal navigation benchmark with 4,000 language-conditioned episodes spanning open-visible, occluded, and dynamic-target settings, a modular execution framework linking high-level navigation decisions to local trajectory planning and flight execution, and execution-aware evaluation protocols with baseline results.
+
+</details>
+
+### 10. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
 
 **arXiv preprint, 2026** · Wonjeong Ryu, Cholmin Kang, Junyong Kang, Hyunjung Shim · [PDF](https://arxiv.org/pdf/2611.39376)
 
@@ -109,7 +120,7 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 
 </details>
 
-### 10. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
+### 11. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
 
 **arXiv preprint, 2026** · Zhenzhen Jiao, Rui Tian, Zhineng Chen · [PDF](https://arxiv.org/pdf/2611.28723)
 
@@ -120,7 +131,7 @@ AERIN is a visual world model for UAV aerial instance navigation: action-conditi
 
 </details>
 
-### 11. [Terrain-Aware Thompson Sampling for Multi-Drone Search and Rescue](https://arxiv.org/abs/2611.14685)
+### 12. [Terrain-Aware Thompson Sampling for Multi-Drone Search and Rescue](https://arxiv.org/abs/2611.14685)
 
 **arXiv preprint, 2026** · Riana Gagnon Souleiman, Giovanni Beltrame · [PDF](https://arxiv.org/pdf/2611.14685)
 
@@ -128,17 +139,6 @@ AERIN is a visual world model for UAV aerial instance navigation: action-conditi
 <summary>Research digest</summary>
 
 Proposes a decentralized, terrain-aware multi-agent Thompson sampling method for search and rescue: historical missing-person behavior SAR models are used to build per-cell Gaussian posteriors, UAVs sample cells accordingly while accounting for observation uncertainty from forest occlusion, …
-
-</details>
-
-### 12. [Online Planning for Sparse Ground Target Search from a High-Altitude UAV under Partial Observability](https://arxiv.org/abs/2610.01067)
-
-**arXiv preprint, 2026** · Ashik E Rasul, Hyung-Jin Yoon · [PDF](https://arxiv.org/pdf/2610.01067)
-
-<details>
-<summary>Research digest</summary>
-
-To address the difficulty of observing targets from high-altitude UAVs due to the targets' small apparent scale, the online detection sequence of a PTZ camera is modeled as a POMDP and solved with POMCP; perception reliability is conditioned on target scale and selective ensemble detection is introduced, discovering ground targets in fewer steps in realistic simulation.
 
 </details>
 
@@ -179,7 +179,18 @@ Proposes adaptive variable-speed Q-learning (ACSQL), which divides UAV search an
 
 </details>
 
-### 4. [Distributed Stochastic Algorithm Based on Enhanced Genetic Algorithm for Path Planning of Multi-UAV Cooperative Area Search](https://doi.org/10.1109/tits.2023.3258482)
+### 4. [Collaborative Multi-Robot Search and Rescue: Planning, Coordination, Perception, and Active Vision](https://doi.org/10.1109/access.2020.3030190)
+
+**IEEE Access, 2020** · Jorge Peña Queralta, Jussi Taipalmaa, Bilge Can Pullinen et al. · [PDF](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09220149.pdf)
+
+<details>
+<summary>Research digest</summary>
+
+This survey reviews multi-robot systems supporting search and rescue, covering planning, coordination, perception, and active vision across heterogeneous ground, aerial, surface, and underwater robots in maritime, urban, wilderness, and post-disaster environments, and discusses open challenges including sim-to-real transfer and shared autonomy.
+
+</details>
+
+### 5. [Distributed Stochastic Algorithm Based on Enhanced Genetic Algorithm for Path Planning of Multi-UAV Cooperative Area Search](https://doi.org/10.1109/tits.2023.3258482)
 
 **IEEE Transactions on Intelligent Transportation Systems, 2023** · Jibin Zheng, Minghui Ding, Lu Sun, Hongwei Liu
 
@@ -190,7 +201,7 @@ To address insufficient collaboration in multi-UAV cooperative area search, this
 
 </details>
 
-### 5. [LSAR: Multi-UAV Collaboration for Search and Rescue Missions](https://doi.org/10.1109/access.2019.2912306)
+### 6. [LSAR: Multi-UAV Collaboration for Search and Rescue Missions](https://doi.org/10.1109/access.2019.2912306)
 
 **IEEE Access, 2019** · Ebtehal Turki Saho Alotaibi, Shahad Alqefari, Anis Koubâa · [PDF](https://ieeexplore.ieee.org/ielx7/6287639/8600701/08695011.pdf)
 
@@ -201,7 +212,7 @@ LSAR hierarchically allocates search-and-rescue tasks to multiple UAVs. In simul
 
 </details>
 
-### 6. [Unsupervised Human Detection with an Embedded Vision System on a Fully Autonomous UAV for Search and Rescue Operations](https://doi.org/10.3390/s19163542)
+### 7. [Unsupervised Human Detection with an Embedded Vision System on a Fully Autonomous UAV for Search and Rescue Operations](https://doi.org/10.3390/s19163542)
 
 **Sensors, 2019** · Eleftherios Lygouras, Nicholas Santavas, Anastasios Taitzoglou et al. · [PDF](https://www.mdpi.com/1424-8220/19/16/3542/pdf?version=1565756710)
 
@@ -212,7 +223,7 @@ This paper proposes an onboard embedded vision system for a fully autonomous res
 
 </details>
 
-### 7. [OWRT-DETR: A Novel Real-Time Transformer Network for Small-Object Detection in Open-Water Search and Rescue From UAV Aerial Imagery](https://doi.org/10.1109/tgrs.2025.3560928)
+### 8. [OWRT-DETR: A Novel Real-Time Transformer Network for Small-Object Detection in Open-Water Search and Rescue From UAV Aerial Imagery](https://doi.org/10.1109/tgrs.2025.3560928)
 
 **TGRS, 2025** · Shuai Ma, Yihong Zhang, Ling Peng et al. · [Code](https://github.com/mshauima/OWRT-DETR)
 
@@ -223,7 +234,7 @@ Proposes OWRT-DETR, a real-time Transformer detection network for UAV open-water
 
 </details>
 
-### 8. [University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization](https://arxiv.org/abs/2002.12186)
+### 9. [University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization](https://arxiv.org/abs/2002.12186)
 
 **ACM International Conference on Multimedia (ACM MM), 2020** · Zhedong Zheng, Yunchao Wei, Yi Ping Yang · [PDF](https://arxiv.org/pdf/2002.12186)
 
@@ -234,7 +245,7 @@ Releases University-1652, the first UAV geo-localization benchmark, collecting U
 
 </details>
 
-### 9. [SeaDronesSee: A Maritime Benchmark for Detecting Humans in Open Water](https://arxiv.org/abs/2105.01922)
+### 10. [SeaDronesSee: A Maritime Benchmark for Detecting Humans in Open Water](https://arxiv.org/abs/2105.01922)
 
 **IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2022** · Leon Amadeus Varga, Benjamin Kiefer, Martin Messmer, Andreas Zell · [PDF](https://arxiv.org/pdf/2105.01922)
 
@@ -245,7 +256,7 @@ SeaDronesSee is a UAV vision benchmark for maritime search and rescue: over 54,0
 
 </details>
 
-### 10. [Deep-Reinforcement-Learning-Based Autonomous UAV Navigation With Sparse Rewards](https://doi.org/10.1109/jiot.2020.2973193)
+### 11. [Deep-Reinforcement-Learning-Based Autonomous UAV Navigation With Sparse Rewards](https://doi.org/10.1109/jiot.2020.2973193)
 
 **IEEE Internet of Things Journal, 2020** · Chao Wang, Jian Wang, Jingjing Wang, Xudong Zhang
 
@@ -256,7 +267,7 @@ Models autonomous UAV navigation in large-scale complex environments as a sparse
 
 </details>
 
-### 11. [Drone Deep Reinforcement Learning: A Review](https://doi.org/10.3390/electronics10090999)
+### 12. [Drone Deep Reinforcement Learning: A Review](https://doi.org/10.3390/electronics10090999)
 
 **Electronics, 2021** · Ahmad Taher Azar, Anis Koubâa, Nada Ali Mohamed et al. · [PDF](https://www.mdpi.com/2079-9292/10/9/999/pdf?version=1619079649)
 
@@ -264,17 +275,6 @@ Models autonomous UAV navigation in large-scale complex environments as a sparse
 <summary>Research digest</summary>
 
 This paper surveys deep reinforcement learning techniques for UAV autonomy, covering guidance, navigation, and control (GNC), with applications such as inspection, surveillance, search and rescue, and ISTAR. It notes that most methods rely on simulation-based training to achieve smooth navigation, …
-
-</details>
-
-### 12. [Strategies for Optimized UAV Surveillance in Various Tasks and Scenarios: A Review](https://doi.org/10.3390/drones8050193)
-
-**Drones, 2024** · Zixuan Fang, Andrey V. Savkin
-
-<details>
-<summary>Research digest</summary>
-
-This survey systematically reviews optimization strategies for UAVs in surveillance-related tasks, covering path planning, infrastructure inspection, security, search and rescue, and environmental monitoring, and looks ahead to future trends such as collaborative surveillance networks.
 
 </details>
 

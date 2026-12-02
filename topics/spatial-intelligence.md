@@ -131,14 +131,14 @@ MemAct proposes a streaming spatial understanding framework: a shared vision-lan
 
 </details>
 
-### 12. [Point-Level Refinable Semantic Mapping for Spatial Understanding](https://arxiv.org/abs/2610.31476)
+### 12. [Do Large VLMs Understand Spatial Relations? Benchmarking Omni-relation Spatial Understanding](https://arxiv.org/abs/2612.02015)
 
-**arXiv preprint, 2026** · Taimeng Fu, Yi Du, Zitong Zhan et al. · [PDF](https://arxiv.org/pdf/2610.31476)
+**arXiv preprint, 2026** · Jiajing Zhou, Guoqing Ma, Shangpin Peng et al. · [PDF](https://arxiv.org/pdf/2612.02015) · [Code](https://github.com/zhouzjj/CoSpatial-Bench)
 
 <details>
 <summary>Research digest</summary>
 
-Proposes an online refinable semantic mapping framework that continuously revises object point clouds using probabilistic point-level confidence combined with multi-view temporal evidence, suppresses noise and stale points, and maintains instance identity via tracking and re-identification, enabling continuous refinement of object-level semantic maps.
+CoSpatial-Bench evaluates relational completeness in VLMs: selecting all and only valid spatial-relation descriptions of one target across reference objects and frames. Across 13 VLMs, top exact-match accuracy reaches only 33.13%; analyses of omission and false-selection patterns motivate the PEFC reward, which improves complete-set recognition under GRPO training.
 
 </details>
 
@@ -157,7 +157,18 @@ Proposes 3D Dynamic Scene Graphs (DSG), a hierarchical representation of concept
 
 </details>
 
-### 2. [Metric3D: Towards Zero-shot Metric 3D Prediction from A Single Image](https://arxiv.org/abs/2307.10984)
+### 2. [3D-LLM: Injecting the 3D World into Large Language Models](https://doi.org/10.52202/075280-0900)
+
+**NeurIPS, 2023** · Yining Hong, Haoyu Zhen, Peihao Chen et al.
+
+<details>
+<summary>Research digest</summary>
+
+3D-LLM injects 3D point-cloud features, extracted from rendered multi-view images, into 2D VLM backbones with a 3D localization mechanism; trained on 300k 3D-language data, it unifies 3D captioning, question answering, grounding, task decomposition, dialog, and navigation, outperforming baselines on ScanQA.
+
+</details>
+
+### 3. [Metric3D: Towards Zero-shot Metric 3D Prediction from A Single Image](https://arxiv.org/abs/2307.10984)
 
 **ICCV, 2023** · Wei Yin, Chi Zhang, Hao Chen et al. · [PDF](https://arxiv.org/pdf/2307.10984) · [Code](https://github.com/YvanYin/Metric3D)
 
@@ -168,7 +179,7 @@ Proposes a canonical camera space transform module that explicitly resolves mono
 
 </details>
 
-### 3. [Spatial-MLLM: Boosting MLLM Capabilities in Visual-based Spatial Intelligence](https://doi.org/10.52202/085713-0457)
+### 4. [Spatial-MLLM: Boosting MLLM Capabilities in Visual-based Spatial Intelligence](https://doi.org/10.52202/085713-0457)
 
 **NeurIPS, 2025** · Diankun Wu, Fangfu Liu, Yi‐Hsin Hung, Yueqi Duan
 
@@ -179,7 +190,7 @@ Proposes Spatial-MLLM, a spatial reasoning framework that relies solely on 2D in
 
 </details>
 
-### 4. [MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence](https://arxiv.org/abs/2505.23764)
+### 5. [MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence](https://arxiv.org/abs/2505.23764)
 
 **ICLR, 2026** · Sihan Yang, Runsen Xu, Yiman Xie et al. · [PDF](https://proceedings.iclr.cc/paper_files/paper/2026/file/fe5d4bd3e2af823701b5d8f70a3c7602-Paper-Conference.pdf)
 
@@ -190,7 +201,7 @@ A VQA benchmark for multi-image spatial intelligence: six 3D vision researchers 
 
 </details>
 
-### 5. [Is A Picture Worth A Thousand Words? Delving Into Spatial Reasoning for Vision Language Models](https://doi.org/10.52202/079017-2400)
+### 6. [Is A Picture Worth A Thousand Words? Delving Into Spatial Reasoning for Vision Language Models](https://doi.org/10.52202/079017-2400)
 
 **NeurIPS, 2024** · Jiayu Wang, Yifei Ming, Zhenmei Shi et al.
 
@@ -201,7 +212,7 @@ Proposes SpatialEval, a spatial reasoning benchmark that systematically evaluate
 
 </details>
 
-### 6. [SpatialBot: Precise Spatial Understanding with Vision Language Models](https://doi.org/10.1109/icra55743.2025.11128671)
+### 7. [SpatialBot: Precise Spatial Understanding with Vision Language Models](https://doi.org/10.1109/icra55743.2025.11128671)
 
 **Preprint, 2025** · Wenxiao Cai, Iaroslav Ponomarenko, Jianhao Yuan et al. · [Code](https://github.com/BAAI-DCAI/SpatialBot)
 
@@ -212,7 +223,7 @@ Proposes SpatialBot, a vision-language model fusing RGB and depth images, and co
 
 </details>
 
-### 7. [Cambrian-S: Towards Spatial Supersensing in Video](https://arxiv.org/abs/2511.04670)
+### 8. [Cambrian-S: Towards Spatial Supersensing in Video](https://arxiv.org/abs/2511.04670)
 
 **ICLR, 2026** · Shusheng Yang, Jihan Yang, Pinzhi Huang et al. · [PDF](https://proceedings.iclr.cc/paper_files/paper/2026/file/7e3dcf772fa2e8d9087b599c7c07d4cf-Paper-Conference.pdf)
 
@@ -223,7 +234,7 @@ Proposes a four-stage framework for spatial hyper-perception (semantic perceptio
 
 </details>
 
-### 8. [Visual Language Maps for Robot Navigation](https://doi.org/10.1109/icra48891.2023.10160969)
+### 9. [Visual Language Maps for Robot Navigation](https://doi.org/10.1109/icra48891.2023.10160969)
 
 **Preprint, 2023** · Chenguang Huang, Oier Mees, Andy Zeng, Wolfram Burgard
 
@@ -234,7 +245,7 @@ VLMaps proposes fusing pretrained vision-language features directly into a spati
 
 </details>
 
-### 9. [Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation](https://arxiv.org/abs/2404.15506)
+### 10. [Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation](https://arxiv.org/abs/2404.15506)
 
 **T-PAMI, 2024** · Mu Hu, Wei Yin, Chi Zhang et al. · [PDF](https://arxiv.org/pdf/2404.15506)
 
@@ -245,7 +256,7 @@ Proposes Metric3D v2, a monocular geometry foundation model that uses a canonica
 
 </details>
 
-### 10. [Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation](https://arxiv.org/abs/2403.17846)
+### 11. [Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation](https://arxiv.org/abs/2403.17846)
 
 **Preprint, 2024** · Abdelrhman Werby, Chenguang Huang, Martin Büchner et al. · [PDF](https://arxiv.org/pdf/2403.17846)
 
@@ -256,7 +267,7 @@ HOV-SG uses vision foundation models to build a floor/room/object hierarchical o
 
 </details>
 
-### 11. [ULIP-2: Towards Scalable Multimodal Pre-Training for 3D Understanding](https://arxiv.org/abs/2305.08275)
+### 12. [ULIP-2: Towards Scalable Multimodal Pre-Training for 3D Understanding](https://arxiv.org/abs/2305.08275)
 
 **CVPR, 2024** · Le Xue, Ning Yu, Shu Zhang et al. · [PDF](https://arxiv.org/pdf/2305.08275) · [Code](https://github.com/salesforce/ULIP)
 
@@ -264,17 +275,6 @@ HOV-SG uses vision foundation models to build a floor/room/object hierarchical o
 <summary>Research digest</summary>
 
 ULIP-2 proposes a point cloud-image-language tri-modal pretraining framework that uses large multimodal models to automatically generate language descriptions for 3D shapes, enabling scaling to large datasets such as Objaverse without manual annotation, and achieves SOTA on zero-shot 3D classification, fine-tuned classification, and 3D captioning.
-
-</details>
-
-### 12. [3D Dynamic Scene Graphs: Actionable Spatial Perception with Places, Objects, and Humans](https://arxiv.org/abs/2002.06289)
-
-**RSS, 2020** · Antoni Rosinol, Arjun Gupta, Marcus Abate et al. · [PDF](https://arxiv.org/pdf/2002.06289)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes 3D dynamic scene graphs as a unified representation for actionable spatial perception, using entities such as objects, rooms, and people as nodes and relations such as containment/adjacency as edges, and presents SPIN, the first spatial perception engine that fully automatically constructs scene graphs from visual-inertial data, …
 
 </details>
 
