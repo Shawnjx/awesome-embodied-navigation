@@ -144,7 +144,7 @@ TEMPO learns a temporal distance metric in the latent space of a frozen world mo
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [Navigation World Models](https://arxiv.org/abs/2412.03572)
 

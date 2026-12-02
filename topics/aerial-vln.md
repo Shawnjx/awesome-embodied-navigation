@@ -144,7 +144,7 @@ LightVLN proposes a lightweight framework for UAV aerial VLN: a 0.5B language ba
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [AerialVLN: Vision-and-Language Navigation for UAVs](https://arxiv.org/abs/2308.06735)
 

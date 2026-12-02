@@ -93,7 +93,7 @@ _15 selected recent papers from the current snapshot — focus areas prioritised
 
 ## Foundational Papers
 
-_12 selected foundational papers from across the directions — at most 2 per direction for breadth. Citation counts are OpenAlex-indexed as of the snapshot and are not a selection criterion. More classics on each direction page._
+_12 selected foundational papers from across the directions — at most 2 per direction for breadth. Citation counts are OpenAlex-indexed as of the snapshot; they are not the primary selection criterion. More classics on each direction page._
 
 | Direction | Paper | Year · Venue | Citations | Links |
 | --- | --- | --- | --- | --- |
@@ -128,7 +128,7 @@ The export is deterministic and rule-based. No LLM or paper-search API is called
 
 - **Reviewed records only.** A record must have both a relevance and a rigor review. Unreviewed fallback records are excluded.
 - **Recent papers.** The highest-scoring recent records per direction, within a 180-day window of the data snapshot, capped at 12.
-- **Classic papers.** The highest-scoring classic records per direction, with citation count as a tie-breaker, capped at 12. Citation count alone is never the criterion.
+- **Classic papers.** The highest-scoring classic records per direction, with citation count as a tie-breaker, capped at 12. Citation counts are not the primary selection criterion.
 - **Foundational papers (this page).** The highest-scoring classics across all directions, at most 2 per direction, capped at 12.
 - **Deduplication.** A paper appears at most once per direction page. Recent entries take precedence when a daily and a classic record refer to the same paper.
 - **No invented metadata.** Titles, authors, years, venues, and links come from the stored public metadata. Venue strings are normalised to common abbreviations when the indexed name matches, and a few mathematical titles use Unicode superscripts for readability. Unverified venue strings are shown as indexed; preprints are labelled as arXiv preprints.

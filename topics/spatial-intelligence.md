@@ -144,7 +144,7 @@ Proposes an online refinable semantic mapping framework that continuously revise
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [Kimera: From SLAM to spatial perception with 3D dynamic scene graphs](https://arxiv.org/abs/2101.06894)
 

@@ -144,7 +144,7 @@ Proposes visual localization of an external markerless nano-UAV by a quadruped r
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [FAST-LIO: A Fast, Robust LiDAR-Inertial Odometry Package by Tightly-Coupled Iterated Kalman Filter](https://arxiv.org/abs/2010.08196)
 

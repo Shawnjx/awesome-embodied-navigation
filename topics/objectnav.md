@@ -144,7 +144,7 @@ CLOSER treats ObjectNav stopping as closed-loop evidence acquisition: a fine-tun
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation](https://arxiv.org/abs/2312.03275)
 

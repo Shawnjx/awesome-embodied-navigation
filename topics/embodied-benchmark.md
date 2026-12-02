@@ -144,7 +144,7 @@ Proposes the HM3D-M3 benchmark, which combines multi-agent, multi-modal, and mul
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [Habitat: A Platform for Embodied AI Research](https://arxiv.org/abs/1904.01201)
 

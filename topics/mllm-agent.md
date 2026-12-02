@@ -144,7 +144,7 @@ The paper reveals that the gains of OPSD/OPD mainly come from physical state rol
 
 ## Classic papers
 
-_Selected by relevance, rigor, and citation signal. This is not a citation ranking._
+_Selected by relevance and rigor; citation counts are not the primary selection criterion._
 
 ### 1. [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/abs/2310.03744)
 
@@ -256,7 +256,18 @@ Proposes PaLM-E, an embodied multimodal large model that encodes sensor modaliti
 
 </details>
 
-### 11. [LlaVA-CoT: Let Vision Language Models Reason Step-By-Step](https://arxiv.org/abs/2411.10440)
+### 11. [MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models](https://doi.org/10.52202/085713-4899)
+
+**NeurIPS, 2025** · Chaoyou Fu, Peixian Chen, Yunhang Shen et al. · [Code](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation)
+
+<details>
+<summary>Research digest</summary>
+
+MME is the first comprehensive evaluation benchmark for multimodal large language models, measuring perception and cognition across 14 subtasks with manually designed instruction-answer pairs to avoid data leakage, and systematically evaluating 30 advanced MLLMs, revealing substantial room for improvement and potential optimization directions.
+
+</details>
+
+### 12. [LlaVA-CoT: Let Vision Language Models Reason Step-By-Step](https://arxiv.org/abs/2411.10440)
 
 **ICCV, 2025** · Guowei Xu, Peng Jin, Ziang Wu et al. · [PDF](https://arxiv.org/pdf/2411.10440) · [Code](https://github.com/PKU-YuanGroup/LLaVA-CoT)
 
@@ -264,17 +275,6 @@ Proposes PaLM-E, an embodied multimodal large model that encodes sensor modaliti
 <summary>Research digest</summary>
 
 LLaVA-CoT is a vision-language model with autonomous multi-stage reasoning, proceeding through four stages: summary, visual interpretation, logical reasoning, and conclusion generation. It is trained with 100,000 structured data samples and equipped with test-time backtrack search, …
-
-</details>
-
-### 12. [What matters when building vision-language models?](https://arxiv.org/abs/2405.02246)
-
-**NeurIPS, 2024** · Hugo Laurençon, Léo Tronchon, Matthieu Cord, Victor Sanh · [PDF](https://arxiv.org/pdf/2405.02246)
-
-<details>
-<summary>Research digest</summary>
-
-This paper systematically examines unfounded design decisions in building vision-language models, running extensive experiments on pretrained models, architecture, data, and training methods, and releases an 8-billion-parameter efficient foundation model, Idefics2, which achieves state-of-the-art results on multimodal benchmarks at the same scale, with open weights and data.
 
 </details>
 
