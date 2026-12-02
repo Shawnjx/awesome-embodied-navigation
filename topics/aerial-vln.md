@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Language-guided navigation in 3D aerial environments, including instruction following, waypoint prediction, and closed-loop UAV flight.
 
-**12 recent · 2 classic** · Data snapshot: 2026-12-01
+**12 recent · 1 classic** · Data snapshot: 2026-12-02
 
 ## Recent papers
 
@@ -154,17 +154,6 @@ _Selected by relevance and rigor; citation counts are not the primary selection 
 <summary>Research digest</summary>
 
 Proposes AerialVLN, an outdoor vision-and-language navigation task for UAVs, and builds a near-photorealistic 3D simulator containing 25 city-level scenes, supporting continuous navigation and scene extension configurations; it also provides a baseline model based on cross-modal alignment (CMA), which shows a significant gap from human performance.
-
-</details>
-
-### 2. [LM-Nav: Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action](https://arxiv.org/abs/2207.04429)
-
-**arXiv, 2022** · Dhruv Shah, Błażej Osiński, Brian Ichter, Sergey Levine · [PDF](https://arxiv.org/pdf/2207.04429)
-
-<details>
-<summary>Research digest</summary>
-
-LM-Nav requires no fine-tuning or language-annotated data, combining three pretrained modules—the navigation model ViNG, image-text alignment CLIP, and GPT-3—to achieve natural-language instruction-driven long-horizon navigation on real outdoor mobile robots.
 
 </details>
 

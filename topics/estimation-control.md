@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 SLAM, odometry, state estimation, localization, trajectory planning, motion planning, and control for aerial and ground robots.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-01
+**12 recent · 12 classic** · Data snapshot: 2026-12-02
 
 ## Recent papers
 

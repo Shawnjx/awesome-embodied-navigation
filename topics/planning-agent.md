@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 LLM and foundation-model planners, language agents, task decomposition, and long-horizon planning for embodied systems.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-01
+**12 recent · 12 classic** · Data snapshot: 2026-12-02
 
 ## Recent papers
 
@@ -21,18 +21,7 @@ Releases EmbodiedWorld-200K, an embodied navigation planning dataset of 200,000 
 
 </details>
 
-### 2. [CHIME: Credit-Aware Hierarchical Memory Evolution for Long-Horizon Agentic Planning](https://arxiv.org/abs/2609.02074)
-
-**arXiv preprint, 2026** · Yongshi Ye, Tian Lan, Feihu Jiang et al. · [PDF](https://arxiv.org/pdf/2609.02074) · [Code](https://github.com/ATH-MaaS/Marco-DeepResearch)
-
-<details>
-<summary>Research digest</summary>
-
-CHIME addresses the credit assignment problem in self-evolving memory by first attributing task outcomes to planning or execution, and then updating the planning library and execution library separately, consistently surpassing the strongest training and memory baselines on four long-horizon agent benchmarks.
-
-</details>
-
-### 3. [SLoSa: Small, Low-Power, and Safe Foundation Models for Robotic Task Planning](https://arxiv.org/abs/2610.28955)
+### 2. [SLoSa: Small, Low-Power, and Safe Foundation Models for Robotic Task Planning](https://arxiv.org/abs/2610.28955)
 
 **arXiv preprint, 2026** · Weizhe Xu, Jialiang Fan, Essien Taylor et al. · [PDF](https://arxiv.org/pdf/2610.28955)
 
@@ -43,7 +32,7 @@ SLoSa proposes a neuro-symbolic compression and fine-tuning framework: it first 
 
 </details>
 
-### 4. [BT-Agent: Deploying Onboard Robot Agents with Behavior Trees and Multi-Fidelity Evaluation](https://arxiv.org/abs/2610.13862)
+### 3. [BT-Agent: Deploying Onboard Robot Agents with Behavior Trees and Multi-Fidelity Evaluation](https://arxiv.org/abs/2610.13862)
 
 **arXiv preprint, 2026** · Fabio Hübel, Adam Lilja, Yue Yin et al. · [PDF](https://arxiv.org/pdf/2610.13862)
 
@@ -54,7 +43,7 @@ Proposes the BT-Agent onboard architecture, in which an LLM handles task decisio
 
 </details>
 
-### 5. [OntoPlan: An Ontology-Grounded Scene Representation and Agentic Framework for Scalable Robot Task Planning](https://arxiv.org/abs/2610.07649)
+### 4. [OntoPlan: An Ontology-Grounded Scene Representation and Agentic Framework for Scalable Robot Task Planning](https://arxiv.org/abs/2610.07649)
 
 **arXiv preprint, 2026** · Hyeongwoo Nam, Woongje Cho, Juwon Kim, Jongeun Choi · [PDF](https://arxiv.org/pdf/2610.07649) · [Code](https://github.com/namhyeongwoo/OntoPlan)
 
@@ -65,7 +54,7 @@ OntoPlan uses an ontology to unify a symbolic vocabulary for objects, spaces, re
 
 </details>
 
-### 6. [CIRRA: Dual-Level Continual Instruction Reconciliation with Ongoing Execution for Embodied Robot Agents in Interactive Household Tasks](https://arxiv.org/abs/2610.08862)
+### 5. [CIRRA: Dual-Level Continual Instruction Reconciliation with Ongoing Execution for Embodied Robot Agents in Interactive Household Tasks](https://arxiv.org/abs/2610.08862)
 
 **arXiv preprint, 2026** · Zhang Ci, Enfu Nan, Arman Akbari et al. · [PDF](https://arxiv.org/pdf/2610.08862)
 
@@ -76,7 +65,7 @@ CIRRA proposes a two-level continual instruction reconciliation framework that c
 
 </details>
 
-### 7. [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761)
+### 6. [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761)
 
 **arXiv preprint, 2026** · Vivek Khatana, Zijian Song, Naira Hovakimyan, Petros Voulgaris · [PDF](https://arxiv.org/pdf/2610.12761)
 
@@ -87,7 +76,7 @@ Proposes verifier-mediated multi-LLM collaboration: each robot's LLM independent
 
 </details>
 
-### 8. [PreAct-Nav: Agentic Reasoning Before Action for Urban Navigation](https://arxiv.org/abs/2610.04916)
+### 7. [PreAct-Nav: Agentic Reasoning Before Action for Urban Navigation](https://arxiv.org/abs/2610.04916)
 
 **arXiv preprint, 2026** · Jing Xie, Shouwei Ruan, Yubin Wang et al. · [PDF](https://arxiv.org/pdf/2610.04916)
 
@@ -98,7 +87,7 @@ Proposes PreAct-Nav, a city navigation agent framework that adds anticipatory re
 
 </details>
 
-### 9. [Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)
+### 8. [Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)
 
 **arXiv preprint, 2026** · Xinxin Liu, Anh Dao, Wenrui Bao et al. · [PDF](https://arxiv.org/pdf/2611.30997)
 
@@ -109,7 +98,7 @@ The paper introduces Robo-MOPD, which trains a single 9B generalist planner for 
 
 </details>
 
-### 10. [GridDriver: On-Board BEV-Based Language Planning and Reasoning](https://arxiv.org/abs/2611.21924)
+### 9. [GridDriver: On-Board BEV-Based Language Planning and Reasoning](https://arxiv.org/abs/2611.21924)
 
 **arXiv preprint, 2026** · Katharina Winter, William Engel, Zain Alabedin Alishammat, Fabian B. Flohr · [PDF](https://arxiv.org/pdf/2611.21924)
 
@@ -120,7 +109,7 @@ GridDriver feeds lightweight spatiotemporal BEV perception and spatially structu
 
 </details>
 
-### 11. [Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction](https://arxiv.org/abs/2611.15651)
+### 10. [Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction](https://arxiv.org/abs/2611.15651)
 
 **arXiv preprint, 2026** · Miao Pan, Kaixiang Yao, Xiaohe Zhou et al. · [PDF](https://arxiv.org/pdf/2611.15651)
 
@@ -131,7 +120,7 @@ Proposes Embodied-Corrector: perturbations are injected at subtask boundaries of
 
 </details>
 
-### 12. [AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs](https://arxiv.org/abs/2610.38744)
+### 11. [AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs](https://arxiv.org/abs/2610.38744)
 
 **arXiv preprint, 2026** · Haotian Zhai, Tianming Sha, Junnan Li · [PDF](https://arxiv.org/pdf/2610.38744)
 
@@ -139,6 +128,17 @@ Proposes Embodied-Corrector: perturbations are injected at subtask boundaries of
 <summary>Research digest</summary>
 
 AtomTree uses an LLM to hierarchically plan embodied instructions: it incrementally builds a subgoal-action tree, deciding based on the current symbolic state whether to decompose further or output low-level actions, equipped with memory and hierarchical backtracking replanning, outperforming existing LLM planners in zero-shot evaluation on ALFRED.
+
+</details>
+
+### 12. [TESS: LLM-guided Translation, Exploration, Simulation, and Search for Embodied Task Planning](https://arxiv.org/abs/2610.25930)
+
+**arXiv preprint, 2026** · Peiran Xu, Yixiang Yang, Jinghan Li et al. · [PDF](https://arxiv.org/pdf/2610.25930)
+
+<details>
+<summary>Research digest</summary>
+
+TESS proposes an LLM-guided search-based embodied task planning method: the LLM translates natural language instructions into formatted goal conditions, assists exploration in partially observable environments, builds a rule-based world simulator, and prunes candidate actions, achieving leading performance on VirtualHome and ALFWorld.
 
 </details>
 

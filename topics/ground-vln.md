@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Vision-and-language navigation for ground agents, including instruction following, route alignment, and embodied dialogue.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-01
+**12 recent · 12 classic** · Data snapshot: 2026-12-02
 
 ## Recent papers
 
@@ -43,18 +43,7 @@ Proposes O2C-Nav, a zero-shot VLN-CE framework that calls an MLLM only once per 
 
 </details>
 
-### 4. [LookStep: Efficient Vision-Language Navigation with Linguistic Foresight and Event Driven Memory](https://arxiv.org/abs/2609.02350)
-
-**arXiv preprint, 2026** · Kun-Yang Yu, Yingzhe Li, Hongyu Xu et al. · [PDF](https://arxiv.org/pdf/2609.02350) · [Code](https://github.com/kunyang-YU/LookStep)
-
-<details>
-<summary>Research digest</summary>
-
-LookStep combines language-centered future state modeling with event-driven rolling memory. It uses language labels to generate coarse-grained navigation progress and future states of candidate actions, autonomously decides which observations are written into limited memory, and achieves a 49.7% success rate on R2R-CE Val-Unseen while saving data and memory.
-
-</details>
-
-### 5. [GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900)
+### 4. [GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900)
 
 **arXiv preprint, 2026** · Anh Dao, Quan-Dung Pham, Danh Vinh Le et al. · [PDF](https://arxiv.org/pdf/2611.30900)
 
@@ -65,7 +54,7 @@ GlanceNav, a streaming VLN navigator on a hybrid MLLM, encodes each frame once w
 
 </details>
 
-### 6. [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499)
+### 5. [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499)
 
 **arXiv preprint, 2026** · Guangzhao Dai, Guoxin Lian, Shuo Wang et al. · [PDF](https://arxiv.org/pdf/2611.27499)
 
@@ -76,7 +65,7 @@ NavRSI is a harness-centric recursive self-improvement framework for VLN with fr
 
 </details>
 
-### 7. [Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation](https://arxiv.org/abs/2611.19901)
+### 6. [Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation](https://arxiv.org/abs/2611.19901)
 
 **arXiv preprint, 2026** · Chenhao Ding, Jizhou Han, Lixin Xiu et al. · [PDF](https://arxiv.org/pdf/2611.19901)
 
@@ -87,7 +76,7 @@ Proposes R2A, an online VLN adaptation framework that uses episodic memory to re
 
 </details>
 
-### 8. [See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space](https://arxiv.org/abs/2610.31762)
+### 7. [See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space](https://arxiv.org/abs/2610.31762)
 
 **arXiv preprint, 2026** · Jiawei Chen, Yinxi Wang, Zihan Yang et al. · [PDF](https://arxiv.org/pdf/2610.31762)
 
@@ -98,7 +87,7 @@ RepresentNav is a navigation foundation model that learns a self-constructed rep
 
 </details>
 
-### 9. [ReInsVLN: Revisiting Historical Evidence for Training-Free Vision-and-Language Navigation](https://arxiv.org/abs/2610.26545)
+### 8. [ReInsVLN: Revisiting Historical Evidence for Training-Free Vision-and-Language Navigation](https://arxiv.org/abs/2610.26545)
 
 **arXiv preprint, 2026** · Siwei Cheng, Hao Wu, Zitong Qi et al. · [PDF](https://arxiv.org/pdf/2610.26545)
 
@@ -109,7 +98,7 @@ The paper introduces ReInsBench, a diagnostic benchmark for history utilization 
 
 </details>
 
-### 10. [SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](https://arxiv.org/abs/2610.23203)
+### 9. [SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](https://arxiv.org/abs/2610.23203)
 
 **arXiv preprint, 2026** · Lingyi Hong, Weiren Cai, Jiayu Chen et al. · [PDF](https://arxiv.org/pdf/2610.23203)
 
@@ -120,7 +109,7 @@ SimpleVLN does not modify the MLLM architecture, modeling navigation with single
 
 </details>
 
-### 11. [Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping](https://arxiv.org/abs/2610.15782)
+### 10. [Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping](https://arxiv.org/abs/2610.15782)
 
 **arXiv preprint, 2026** · Songze Li, Haoming Gu, Ziyang Gong et al. · [PDF](https://arxiv.org/pdf/2610.15782)
 
@@ -131,7 +120,7 @@ RSI-Nav unifies instruction following and instruction generation in a single mod
 
 </details>
 
-### 12. [GuidedNav: Shaping Vision-Language Navigation Representations through Pre-action Attention and Spatial Guidance](https://arxiv.org/abs/2610.13122)
+### 11. [GuidedNav: Shaping Vision-Language Navigation Representations through Pre-action Attention and Spatial Guidance](https://arxiv.org/abs/2610.13122)
 
 **arXiv preprint, 2026** · Jingyu Guo, Jiaxin Huang, Chengxing Lin et al. · [PDF](https://arxiv.org/pdf/2610.13122)
 
@@ -139,6 +128,17 @@ RSI-Nav unifies instruction following and instruction generation in a single mod
 <summary>Research digest</summary>
 
 GuidedNav proposes a training-time guidance framework that uses subtask and landmark guidance to direct pre-action attention to the current instruction segment and relevant visual regions, and uses spatial guidance to align internal representations with geometric features, setting new state-of-the-art results for monocular RGB policies on R2R-CE and RxR-CE.
+
+</details>
+
+### 12. [SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation](https://arxiv.org/abs/2609.26408)
+
+**arXiv preprint, 2026** · Quanhua Chen, Juhan Kang, Runfeng Lin et al. · [PDF](https://arxiv.org/pdf/2609.26408)
+
+<details>
+<summary>Research digest</summary>
+
+SparseNav is a training-free VLN framework: it maintains a lightweight BEV geometric map and sparse landmark memory, with an instruction manager tracking progress and invoking open-vocabulary segmentation on demand for the active sub-instruction; …
 
 </details>
 

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://aeronav-papers.pages.dev/"><img src="https://img.shields.io/badge/website-aeronav--papers.pages.dev-16849a" alt="AeroNav Papers website" /></a>
   <a href="#research-topic-directory"><img src="https://img.shields.io/badge/directions-12-176b88" alt="12 research directions" /></a>
-  <img src="https://img.shields.io/badge/data_snapshot-2026--12--01-155173" alt="Data snapshot 2026-12-01" />
+  <img src="https://img.shields.io/badge/data_snapshot-2026--12--02-155173" alt="Data snapshot 2026-12-02" />
   <a href="https://aeronav-papers.pages.dev/?lang=zh"><img src="https://img.shields.io/badge/digests-EN%20%7C%20%E4%B8%AD%E6%96%87-0f3a55" alt="Bilingual research digests" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-657689" alt="CC BY 4.0" /></a>
 </p>
@@ -24,7 +24,7 @@
 
 > **Scope** — UAV target search · aerial & ground VLN · ObjectNav · spatial intelligence · world models · MLLM & agents · planning agents · embodied benchmarks · Sim2Real · active perception · estimation & control.
 >
-> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-01**; the companion website refreshes several times a day.
+> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-02**; the companion website refreshes several times a day.
 
 ## About
 
@@ -47,7 +47,7 @@ Each direction has its own page with recent and classic papers and collapsible r
 | Direction | Scope | Recent | Classic |
 | --- | --- | --- | --- |
 | **[UAV Target Search](topics/uav-target-search.md)** ★ | Aerial search, active search, search-and-rescue, coverage, and target acquisition with unmanned aerial vehicles. | 12 | 12 |
-| **[Aerial VLN](topics/aerial-vln.md)** ★ | Language-guided navigation in 3D aerial environments, including instruction following, waypoint prediction, and closed-loop UAV flight. | 12 | 2 |
+| **[Aerial VLN](topics/aerial-vln.md)** ★ | Language-guided navigation in 3D aerial environments, including instruction following, waypoint prediction, and closed-loop UAV flight. | 12 | 1 |
 
 ### Ground Navigation
 
@@ -79,6 +79,7 @@ _15 selected recent papers from the current snapshot — focus areas prioritised
 | [World Models](topics/world-model.md) | [What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience](https://arxiv.org/abs/2611.37301) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.37301) |
 | [Ground VLN](topics/ground-vln.md) | [Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation](https://arxiv.org/abs/2611.34249) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34249) · [Code](https://github.com/MarsLab-Navigent/Navigent) |
 | [UAV Target Search](topics/uav-target-search.md) | [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34115) |
+| [UAV Target Search](topics/uav-target-search.md) | [SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search](https://arxiv.org/abs/2611.34485) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34485) |
 | [Aerial VLN](topics/aerial-vln.md) | [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.24077) · [Code](https://github.com/starsholic/AeroRSI) |
 | [ObjectNav](topics/objectnav.md) | [CSG-Nav: Confidence-Aware Semantic-Geometric Fusion for Robust Exploration and Accurate Zero-Shot Object-Goal Navigation](https://arxiv.org/abs/2611.11978) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.11978) |
 | [World Models](topics/world-model.md) | [ScanDreamer: A Map-Grounded World Model for Quadrotor Navigation](https://arxiv.org/abs/2611.11605) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.11605) · [Code](https://github.com/WANGSHUAIzzzz/ScanDreamer) |
@@ -89,7 +90,6 @@ _15 selected recent papers from the current snapshot — focus areas prioritised
 | [ObjectNav](topics/objectnav.md) | [SOR-Nav: Search or Relocate? Context-Gated Exploration and Cross-Region Relocation for Object Navigation](https://arxiv.org/abs/2609.34707) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2609.34707) |
 | [Aerial VLN](topics/aerial-vln.md) | [ForeFly: A Dual-Horizon World Action Model for Aerial Vision-Language Navigation](https://arxiv.org/abs/2609.33581) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2609.33581) · [Code](https://github.com/kunhuiW/ForeFly) |
 | [Ground VLN](topics/ground-vln.md) | [One MLLM, One Call: Efficient Zero-Shot Vision-and-Language Navigation via Spatial-Aware Waypoints](https://arxiv.org/abs/2609.06476) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2609.06476) · [Code](https://github.com/kkpsq/O2C-Nav-Code) |
-| [Ground VLN](topics/ground-vln.md) | [LookStep: Efficient Vision-Language Navigation with Linguistic Foresight and Event Driven Memory](https://arxiv.org/abs/2609.02350) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2609.02350) · [Code](https://github.com/kunyang-YU/LookStep) |
 
 ## Foundational Papers
 
