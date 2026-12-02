@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="AeroNav Papers logo">
+  <rect width="256" height="256" rx="52" fill="#112d43"/>
+  <g transform="translate(128 116)">
+    <circle r="86" fill="none" stroke="#8de0e7" stroke-opacity="0.28" stroke-width="2"/>
+    <circle r="56" fill="none" stroke="#8de0e7" stroke-opacity="0.38" stroke-width="2"/>
+    <circle r="26" fill="none" stroke="#8de0e7" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="-86" y1="0" x2="86" y2="0" stroke="#8de0e7" stroke-opacity="0.15"/>
+    <line x1="0" y1="-86" x2="0" y2="86" stroke="#8de0e7" stroke-opacity="0.15"/>
+    <path d="M0 0 L0 -86 A86 86 0 0 1 74.5 -43 Z" fill="#8de0e7" fill-opacity="0.14"/>
+    <line x1="0" y1="0" x2="74.5" y2="-43" stroke="#8de0e7" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M0 -44 L16 18 L0 8 L-16 18 Z" fill="#ffffff"/>
+    <circle cx="34" cy="-42" r="5" fill="#8de0e7"/>
+  </g>
+  <text x="128" y="234" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="21" letter-spacing="6" fill="#8de0e7">AERONAV</text>
+</svg>

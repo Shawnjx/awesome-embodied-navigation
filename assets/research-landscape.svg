@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="830" viewBox="0 0 1600 830" role="img" aria-label="Research landscape: 12 directions in three groups">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2135"/>
+      <stop offset="0.6" stop-color="#10293e"/>
+      <stop offset="1" stop-color="#123a55"/>
+    </linearGradient>
+    <pattern id="lgrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="830" fill="url(#lbg)"/>
+  <rect width="1600" height="830" fill="url(#lgrid)"/>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="64" y="76" font-size="36" font-weight="700" fill="#ffffff">Research Landscape</text>
+    <text x="64" y="108" font-size="18" fill="#9db8c6">12 directions · 3 groups · curated by AeroNav Papers</text>
+    <line x1="64" y1="132" x2="1536" y2="132" stroke="#2b8db8" stroke-opacity="0.4"/>
+
+    <!-- Aerial Autonomy -->
+    <rect x="64" y="152" width="10" height="26" rx="3" fill="#8de0e7"/>
+    <text x="88" y="172" font-size="19" letter-spacing="4" font-weight="600" fill="#8de0e7">AERIAL AUTONOMY</text>
+    <rect x="64" y="190" width="736" height="118" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="92" y="234" font-size="25" font-weight="600" fill="#ffffff">UAV Target Search <tspan fill="#8de0e7">★</tspan></text>
+    <text x="92" y="268" font-size="16" fill="#9db8c6">Aerial search, coverage, and target acquisition with UAVs.</text>
+    <rect x="800" y="190" width="736" height="118" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="828" y="234" font-size="25" font-weight="600" fill="#ffffff">Aerial VLN <tspan fill="#8de0e7">★</tspan></text>
+    <text x="828" y="268" font-size="16" fill="#9db8c6">Language-guided navigation and closed-loop UAV flight.</text>
+
+    <!-- Ground Navigation -->
+    <rect x="64" y="336" width="10" height="26" rx="3" fill="#8de0e7"/>
+    <text x="88" y="356" font-size="19" letter-spacing="4" font-weight="600" fill="#8de0e7">GROUND NAVIGATION</text>
+    <rect x="64" y="374" width="736" height="118" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="92" y="418" font-size="25" font-weight="600" fill="#ffffff">ObjectNav <tspan fill="#8de0e7">★</tspan></text>
+    <text x="92" y="452" font-size="16" fill="#9db8c6">Finding specified objects from semantic or visual goals.</text>
+    <rect x="800" y="374" width="736" height="118" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="828" y="418" font-size="25" font-weight="600" fill="#ffffff">Ground VLN</text>
+    <text x="828" y="452" font-size="16" fill="#9db8c6">Instruction following and route alignment for ground agents.</text>
+
+    <!-- Foundation Capabilities -->
+    <rect x="64" y="520" width="10" height="26" rx="3" fill="#8de0e7"/>
+    <text x="88" y="540" font-size="19" letter-spacing="4" font-weight="600" fill="#8de0e7">FOUNDATION CAPABILITIES</text>
+    <text x="1536" y="540" font-size="15" text-anchor="end" fill="#657689">shared capabilities that underpin the mission groups above</text>
+
+    <rect x="64" y="558" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="92" y="616" font-size="21" font-weight="600" fill="#ffffff">Spatial Intelligence <tspan fill="#8de0e7">★</tspan></text>
+    <rect x="444" y="558" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="472" y="616" font-size="21" font-weight="600" fill="#ffffff">World Models <tspan fill="#8de0e7">★</tspan></text>
+    <rect x="824" y="558" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="852" y="616" font-size="21" font-weight="600" fill="#ffffff">MLLM &amp; Agents</text>
+    <rect x="1204" y="558" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="1232" y="616" font-size="21" font-weight="600" fill="#ffffff">Planning Agents</text>
+
+    <rect x="64" y="682" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="92" y="740" font-size="21" font-weight="600" fill="#ffffff">Embodied Benchmarks</text>
+    <rect x="444" y="682" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="472" y="740" font-size="21" font-weight="600" fill="#ffffff">Real-World &amp; Sim2Real</text>
+    <rect x="824" y="682" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="852" y="740" font-size="21" font-weight="600" fill="#ffffff">Active Perception</text>
+    <rect x="1204" y="682" width="356" height="104" rx="16" fill="#0f3a55" stroke="#1c5a7d" stroke-width="1.5"/>
+    <text x="1232" y="740" font-size="21" font-weight="600" fill="#ffffff">Estimation &amp; Control</text>
+
+    <text x="64" y="812" font-size="15" fill="#657689">★ AeroNav focus area — prioritised in highlights and curation</text>
+  </g>
+</svg>
