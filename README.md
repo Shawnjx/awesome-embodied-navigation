@@ -75,11 +75,11 @@ _15 selected recent papers from the current snapshot — focus areas prioritised
 
 | Direction | Paper | Year · Venue | Links |
 | --- | --- | --- | --- |
+| [Active Perception](topics/active-perception.md) | [ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait](https://arxiv.org/abs/2612.04350) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.04350) |
 | [World Models](topics/world-model.md) | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.41729) |
 | [Aerial VLN](topics/aerial-vln.md) | [PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation](https://arxiv.org/abs/2611.38696) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.38696) |
 | [World Models](topics/world-model.md) | [What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience](https://arxiv.org/abs/2611.37301) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.37301) |
 | [Ground VLN](topics/ground-vln.md) | [Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation](https://arxiv.org/abs/2611.34249) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34249) · [Code](https://github.com/MarsLab-Navigent/Navigent) |
-| [UAV Target Search](topics/uav-target-search.md) | [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34115) |
 | [Aerial VLN](topics/aerial-vln.md) | [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.24077) · [Code](https://github.com/starsholic/AeroRSI) |
 | [ObjectNav](topics/objectnav.md) | [CSG-Nav: Confidence-Aware Semantic-Geometric Fusion for Robust Exploration and Accurate Zero-Shot Object-Goal Navigation](https://arxiv.org/abs/2611.11978) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.11978) |
 | [World Models](topics/world-model.md) | [ScanDreamer: A Map-Grounded World Model for Quadrotor Navigation](https://arxiv.org/abs/2611.11605) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.11605) · [Code](https://github.com/WANGSHUAIzzzz/ScanDreamer) |

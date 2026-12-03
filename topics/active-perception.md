@@ -10,7 +10,18 @@ Active perception, next-best-view selection, active reconstruction, online mappi
 
 _Selected by relevance, rigor, and recency; internal scores are not published._
 
-### 1. [AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction](https://arxiv.org/abs/2611.26048)
+### 1. [ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait](https://arxiv.org/abs/2612.04350)
+
+**arXiv preprint, 2026** · Liming Kuang, Yordanka Velikova, Luca Collorone et al. · [PDF](https://arxiv.org/pdf/2612.04350)
+
+<details>
+<summary>Research digest</summary>
+
+ActiveBench is a simulation benchmark for indoor active 3D reconstruction that removes favorable assumptions: scenes have unknown bounds, sensing follows explicit contracts, distractors move, and a shared live clock keeps the world, sensors, and drone active during compute and flight; the RGB-IMU-only reference system RAUM plans while flying and tops 648 budget-matched flights.
+
+</details>
+
+### 2. [AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction](https://arxiv.org/abs/2611.26048)
 
 **arXiv preprint, 2026** · Xiaofeng Jin, Ningbo Bu, Matteo Frosi et al. · [PDF](https://arxiv.org/pdf/2611.26048)
 
@@ -21,7 +32,7 @@ AGE-Capture is an active acquisition framework for high-fidelity reconstruction 
 
 </details>
 
-### 2. [WOLF: World Model Guided LiDAR Exploration with Predictive Frontiers](https://arxiv.org/abs/2609.23656)
+### 3. [WOLF: World Model Guided LiDAR Exploration with Predictive Frontiers](https://arxiv.org/abs/2609.23656)
 
 **arXiv preprint, 2026** · Yuyang Tian, Penghui Yang, Pengyuan Wu et al. · [PDF](https://arxiv.org/pdf/2609.23656)
 
@@ -32,7 +43,7 @@ Proposes the WOLF framework, which uses a recurrent world model to learn observa
 
 </details>
 
-### 3. [RAVEN: A Unified Active SLAM System for Rapid Autonomous Visual Exploration with Aerial Robots under Localization Uncertainty](https://arxiv.org/abs/2610.37111)
+### 4. [RAVEN: A Unified Active SLAM System for Rapid Autonomous Visual Exploration with Aerial Robots under Localization Uncertainty](https://arxiv.org/abs/2610.37111)
 
 **arXiv preprint, 2026** · Xinyi Chen, Yichen Zhang, Chenxing Jiang, Shaojie Shen · [PDF](https://arxiv.org/pdf/2610.37111)
 
@@ -43,7 +54,7 @@ RAVEN is a unified active SLAM framework for quadrotors: it generates a global t
 
 </details>
 
-### 4. [Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306)
+### 5. [Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306)
 
 **arXiv preprint, 2026** · Sangoh Lee, Sangwoo Mo, Wook-Shin Han · [PDF](https://arxiv.org/pdf/2612.03306)
 
@@ -54,7 +65,7 @@ A frozen VLM selects camera and interaction commands and decides when to answer,
 
 </details>
 
-### 5. [GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation](https://arxiv.org/abs/2610.25261)
+### 6. [GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation](https://arxiv.org/abs/2610.25261)
 
 **arXiv preprint, 2026** · Boxin Bu, Simon Boche, Haoming Zhang et al. · [PDF](https://arxiv.org/pdf/2610.25261) · [Code](https://github.com/Bennnoo/GOFusion)
 
@@ -65,7 +76,7 @@ GOFusion is a real-time visual mapping system that anchors Gaussian primitives t
 
 </details>
 
-### 6. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
+### 7. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
 
 **arXiv preprint, 2026** · Haohua Que, Haojia Gao, Mingkai Liu et al. · [PDF](https://arxiv.org/pdf/2610.22905)
 
@@ -76,7 +87,7 @@ SenseSwarm runs a lightweight neural structure predictor on the swarm-shared occ
 
 </details>
 
-### 7. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
+### 8. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
 
 **arXiv preprint, 2026** · Yijiang Li, Bingyang Wang, Nuno Vasconcelos · [PDF](https://arxiv.org/pdf/2610.21783)
 
@@ -87,7 +98,7 @@ ACT3D keeps the VLM's single-image input and interacts with 3D environments thro
 
 </details>
 
-### 8. [Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes](https://arxiv.org/abs/2611.36923)
+### 9. [Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes](https://arxiv.org/abs/2611.36923)
 
 **arXiv preprint, 2026** · Suyun Lee, Minsoo Choi, Jihwan Gong et al. · [PDF](https://arxiv.org/pdf/2611.36923)
 
@@ -98,7 +109,7 @@ DiVE learns decomposed visibility maps—view-resolvable and push-resolvable—t
 
 </details>
 
-### 9. [AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework](https://arxiv.org/abs/2611.27263)
+### 10. [AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework](https://arxiv.org/abs/2611.27263)
 
 **arXiv preprint, 2026** · Mingyang Li, Xiao Cao, Yi Luo et al. · [PDF](https://arxiv.org/pdf/2611.27263)
 
@@ -109,7 +120,7 @@ AELF is a lightweight terrain-aware UAV exploration framework that replaces 3D v
 
 </details>
 
-### 10. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
+### 11. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
 
 **arXiv preprint, 2026** · Nikita Sarawgi, Omey M. Manyar, Satyandra K. Gupta · [PDF](https://arxiv.org/pdf/2611.13229)
 
@@ -120,7 +131,7 @@ This paper studies next-best-view selection for active 3D reconstruction: on a f
 
 </details>
 
-### 11. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
+### 12. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
 
 **arXiv preprint, 2026** · Duc Manh Do, Thanh Nguyen Canh, Ngoc Minh Do et al. · [PDF](https://arxiv.org/pdf/2611.09561)
 
@@ -128,17 +139,6 @@ This paper studies next-best-view selection for active 3D reconstruction: on a f
 <summary>Research digest</summary>
 
 To address the problem that Euclidean distance poorly reflects the true collision-free travel cost, this paper screens Top-N frontier candidates with a lightweight utility function, then re-ranks them by estimating feasible path cost with time-limited RRT*, and reuses the selected path for navigation; …
-
-</details>
-
-### 12. [ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration](https://arxiv.org/abs/2610.09518)
-
-**arXiv preprint, 2026** · Liyan Chen, Hairong Yin, Huangying Zhan et al. · [PDF](https://arxiv.org/pdf/2610.09518)
-
-<details>
-<summary>Research digest</summary>
-
-ActiveLang proposes a semantic-uncertainty-guided active exploration system that builds open-vocabulary 3D language maps online: it jointly reconstructs geometry, appearance, and semantics with a compact dual-Gaussian representation, and a planner selects informative viewpoints, completing mapping with fewer observations and lower compute, …
 
 </details>
 
