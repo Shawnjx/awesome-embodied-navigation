@@ -98,7 +98,18 @@ Proposes AGOS-Bench, the first aerial-ground collaborative object search benchma
 
 </details>
 
-### 9. [UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation](https://arxiv.org/abs/2612.01021)
+### 9. [WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation](https://arxiv.org/abs/2612.03100)
+
+**arXiv preprint, 2026** · Yunkai Yang, Leyuan Fang, Wei Fu, Yinglong Yan · [PDF](https://arxiv.org/pdf/2612.03100)
+
+<details>
+<summary>Research digest</summary>
+
+WAVE-Nav is a weather-aware world model for UAV object navigation that predicts future scene and weather conditions under candidate actions and evaluates actions accordingly, introducing the AW-UON dataset (25,000+ trajectories, 19 environments); it improves navigation success and reduces collisions over baselines, with real-world UAV tests showing practical potential.
+
+</details>
+
+### 10. [UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation](https://arxiv.org/abs/2612.01021)
 
 **arXiv preprint, 2026** · Jianqiang Xiao, Haoxiang Shi, Guangyang Li et al. · [PDF](https://arxiv.org/pdf/2612.01021)
 
@@ -109,7 +120,7 @@ UAV-ON 2.0 is a realistic aerial object-goal navigation benchmark with 4,000 lan
 
 </details>
 
-### 10. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
+### 11. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
 
 **arXiv preprint, 2026** · Wonjeong Ryu, Cholmin Kang, Junyong Kang, Hyunjung Shim · [PDF](https://arxiv.org/pdf/2611.39376)
 
@@ -120,7 +131,7 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 
 </details>
 
-### 11. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
+### 12. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
 
 **arXiv preprint, 2026** · Zhenzhen Jiao, Rui Tian, Zhineng Chen · [PDF](https://arxiv.org/pdf/2611.28723)
 
@@ -128,17 +139,6 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 <summary>Research digest</summary>
 
 AERIN is a visual world model for UAV aerial instance navigation: action-conditioned predictions steer the UAV toward a target specified by a reference image while adjusting viewpoint for higher-quality observations, using a compact target-conditioned latent state that separately encodes fine-grained target details and scene context.
-
-</details>
-
-### 12. [Terrain-Aware Thompson Sampling for Multi-Drone Search and Rescue](https://arxiv.org/abs/2611.14685)
-
-**arXiv preprint, 2026** · Riana Gagnon Souleiman, Giovanni Beltrame · [PDF](https://arxiv.org/pdf/2611.14685)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes a decentralized, terrain-aware multi-agent Thompson sampling method for search and rescue: historical missing-person behavior SAR models are used to build per-cell Gaussian posteriors, UAVs sample cells accordingly while accounting for observation uncertainty from forest occlusion, …
 
 </details>
 
