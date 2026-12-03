@@ -43,7 +43,18 @@ SOR-Nav is a hierarchical object-goal navigation system: a semantic exploration 
 
 </details>
 
-### 4. [ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth](https://arxiv.org/abs/2611.17730)
+### 4. [Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation](https://arxiv.org/abs/2611.39285)
+
+**arXiv preprint, 2026** · Jiaming Zhao, Ting Huang, Qingxiang Liu et al. · [PDF](https://arxiv.org/pdf/2611.39285)
+
+<details>
+<summary>Research digest</summary>
+
+Nav3R turns streaming scene reconstruction into controlled memory for embodied navigation: a geometry-hint-conditioned causal reconstruction front end, bounded memory protecting goal evidence, and a confidence gate that injects persistent verified goal clusters into a frozen MTU3D policy, raising HM3D ObjectNav-v2 success from 65.4% to 69.0%.
+
+</details>
+
+### 5. [ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth](https://arxiv.org/abs/2611.17730)
 
 **arXiv preprint, 2026** · Shunyang Huang, Shuo Wang, Wenyuan Xie et al. · [PDF](https://arxiv.org/pdf/2611.17730)
 
@@ -54,7 +65,7 @@ ERA is a training-free goal navigation system that replaces depth sensors with d
 
 </details>
 
-### 5. [HGWM: Hierarchical Graph-Guided World Model for Zero-Shot Object Navigation via Graph Matching](https://arxiv.org/abs/2610.32554)
+### 6. [HGWM: Hierarchical Graph-Guided World Model for Zero-Shot Object Navigation via Graph Matching](https://arxiv.org/abs/2610.32554)
 
 **arXiv preprint, 2026** · I-tak Ieong, Hao Tang · [PDF](https://arxiv.org/pdf/2610.32554)
 
@@ -65,7 +76,7 @@ HGWM is a hierarchical graph-guided world model for zero-shot object navigation 
 
 </details>
 
-### 6. [Have You Seen It Clearly? Uncertainty-Guided Belief Refinement for Zero-Shot Object Navigation](https://arxiv.org/abs/2610.15375)
+### 7. [Have You Seen It Clearly? Uncertainty-Guided Belief Refinement for Zero-Shot Object Navigation](https://arxiv.org/abs/2610.15375)
 
 **arXiv preprint, 2026** · Jingzhi Huang, Junkai Huang, Yuhang Peng et al. · [PDF](https://arxiv.org/pdf/2610.15375)
 
@@ -76,7 +87,7 @@ For zero-shot object navigation, proposes an uncertainty-guided belief map, RefB
 
 </details>
 
-### 7. [LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation](https://arxiv.org/abs/2610.15362)
+### 8. [LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation](https://arxiv.org/abs/2610.15362)
 
 **arXiv preprint, 2026** · Jingzhi Huang, Junkai Huang, Yuhang Peng et al. · [PDF](https://arxiv.org/pdf/2610.15362)
 
@@ -87,7 +98,7 @@ LERR-Nav targets object navigation in unknown environments, using a learned high
 
 </details>
 
-### 8. [MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation](https://arxiv.org/abs/2610.06510)
+### 9. [MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation](https://arxiv.org/abs/2610.06510)
 
 **arXiv preprint, 2026** · Jincheng Wang, Chi Pui Chan, Wei Zeng et al. · [PDF](https://arxiv.org/pdf/2610.06510)
 
@@ -98,7 +109,7 @@ MarvisNav visualizes exploration memory as route choice: it projects topological
 
 </details>
 
-### 9. [OmniNav: Robust Long-Horizon Target Navigation in Dynamic Environments](https://arxiv.org/abs/2609.08159)
+### 10. [OmniNav: Robust Long-Horizon Target Navigation in Dynamic Environments](https://arxiv.org/abs/2609.08159)
 
 **arXiv preprint, 2026** · Yujie Tang, Meiling Wang, Jinhao Jiang et al. · [PDF](https://arxiv.org/pdf/2609.08159)
 
@@ -109,7 +120,7 @@ OmniNav formulates long-horizon target navigation as continual inference over a 
 
 </details>
 
-### 10. [Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation](https://arxiv.org/abs/2611.23774)
+### 11. [Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation](https://arxiv.org/abs/2611.23774)
 
 **arXiv preprint, 2026** · Yang Li, Ziju Han, Aming WU et al. · [PDF](https://arxiv.org/pdf/2611.23774)
 
@@ -120,7 +131,7 @@ Proposes RPSI-Nav, a recursive policy self-improvement framework for zero-shot o
 
 </details>
 
-### 11. [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://arxiv.org/abs/2611.15093)
+### 12. [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://arxiv.org/abs/2611.15093)
 
 **arXiv preprint, 2026** · Yuxuan Feng, Fujing Xie, Sören Schwertfeger, Hermann Blum · [PDF](https://arxiv.org/pdf/2611.15093)
 
@@ -128,17 +139,6 @@ Proposes RPSI-Nav, a recursive policy self-improvement framework for zero-shot o
 <summary>Research digest</summary>
 
 PreNav targets zero-shot open-vocabulary object navigation in semi-static environments, generating a global search reference once before movement: an LLM converts object–furniture co-occurrence into a spatial prior, a diffusion model combines persistent structures to generate banded centerlines, and the robot detects and approaches the target along the lines.
-
-</details>
-
-### 12. [CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation](https://arxiv.org/abs/2610.28476)
-
-**arXiv preprint, 2026** · Pengying Wu, Mingye Jiang, Yunze Hu et al. · [PDF](https://arxiv.org/pdf/2610.28476)
-
-<details>
-<summary>Research digest</summary>
-
-CLOSER treats ObjectNav stopping as closed-loop evidence acquisition: a fine-tuned VLM labels each tracked view of a candidate as target, non-target, or uncertain, a diversity gate selects and fuses complementary views, and a diffusion policy actively approaches ambiguous candidates until the decision is decisive, lifting SR and SPL on Gibson and HM3D.
 
 </details>
 

@@ -131,14 +131,14 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 
 </details>
 
-### 12. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
+### 12. [Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation](https://arxiv.org/abs/2611.38564)
 
-**arXiv preprint, 2026** · Zhenzhen Jiao, Rui Tian, Zhineng Chen · [PDF](https://arxiv.org/pdf/2611.28723)
+**arXiv preprint, 2026** · Jiacong Zhou, Jiaxu Miao, 林有润 et al. · [PDF](https://arxiv.org/pdf/2611.38564)
 
 <details>
 <summary>Research digest</summary>
 
-AERIN is a visual world model for UAV aerial instance navigation: action-conditioned predictions steer the UAV toward a target specified by a reference image while adjusting viewpoint for higher-quality observations, using a compact target-conditioned latent state that separately encodes fine-grained target details and scene context.
+OctMem-Agent equips aerial ObjectNav with an adaptive octree memory that incrementally fuses RGB-D observations into a hierarchical 3D map encoding explored regions and frontiers, plus an instruction-guided query that retrieves task-relevant scene and exploration tokens, improving success rate by 7.5% on the UAV-ON benchmark.
 
 </details>
 
