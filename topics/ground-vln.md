@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Vision-and-language navigation for ground agents, including instruction following, route alignment, and embodied dialogue.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-02
+**12 recent · 12 classic** · Data snapshot: 2026-12-03
 
 ## Recent papers
 
