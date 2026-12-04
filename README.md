@@ -98,17 +98,17 @@ _12 selected foundational papers from across the directions — at most 2 per di
 | Direction | Paper | Year · Venue | Citations | Links |
 | --- | --- | --- | --- | --- |
 | [Ground VLN](topics/ground-vln.md) | [REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments](https://arxiv.org/abs/1904.10151) | CVPR · 2020 | 572 | [PDF](https://arxiv.org/pdf/1904.10151) · [Code](https://github.com/YuankaiQi/REVERIE) |
-| [Embodied Benchmarks](topics/embodied-benchmark.md) | [Habitat: A Platform for Embodied AI Research](https://arxiv.org/abs/1904.01201) | ICCV · 2019 | 2,551 | [PDF](https://arxiv.org/pdf/1904.01201) |
-| [Estimation & Control](topics/estimation-control.md) | [FAST-LIO: A Fast, Robust LiDAR-Inertial Odometry Package by Tightly-Coupled Iterated Kalman Filter](https://arxiv.org/abs/2010.08196) | RA-L · 2021 | 1,484 | [PDF](https://arxiv.org/pdf/2010.08196) |
+| [Embodied Benchmarks](topics/embodied-benchmark.md) | [Habitat: A Platform for Embodied AI Research](https://arxiv.org/abs/1904.01201) | ICCV · 2019 | 2,600 | [PDF](https://arxiv.org/pdf/1904.01201) |
+| [Estimation & Control](topics/estimation-control.md) | [FAST-LIO: A Fast, Robust LiDAR-Inertial Odometry Package by Tightly-Coupled Iterated Kalman Filter](https://arxiv.org/abs/2010.08196) | RA-L · 2021 | 1,498 | [PDF](https://arxiv.org/pdf/2010.08196) |
 | [Ground VLN](topics/ground-vln.md) | [NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models](https://doi.org/10.1609/aaai.v38i7.28597) | AAAI · 2024 | 514 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/download/28597/29161) · [Code](https://github.com/GengzeZhou/NavGPT) |
 | [ObjectNav](topics/objectnav.md) | [VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation](https://arxiv.org/abs/2312.03275) | ICRA · 2024 | 469 | [PDF](https://arxiv.org/pdf/2312.03275) |
 | [ObjectNav](topics/objectnav.md) | [L3MVN: Leveraging Large Language Models for Visual Target Navigation](https://doi.org/10.1109/iros55552.2023.10342512) | IROS · 2023 | 328 | — |
-| [Estimation & Control](topics/estimation-control.md) | [FAST-LIO2: Fast Direct LiDAR-Inertial Odometry](https://arxiv.org/abs/2107.06829) | T-RO · 2022 | 2,416 | [PDF](https://arxiv.org/pdf/2107.06829) |
+| [Estimation & Control](topics/estimation-control.md) | [FAST-LIO2: Fast Direct LiDAR-Inertial Odometry](https://arxiv.org/abs/2107.06829) | T-RO · 2022 | 2,452 | [PDF](https://arxiv.org/pdf/2107.06829) |
 | [World Models](topics/world-model.md) | [Navigation World Models](https://arxiv.org/abs/2412.03572) | CVPR · 2025 | 422 | [PDF](https://arxiv.org/pdf/2412.03572) |
 | [Active Perception](topics/active-perception.md) | [FUEL: Fast UAV Exploration Using Incremental Frontier Structure and Hierarchical Planning](https://doi.org/10.1109/lra.2021.3051563) | RA-L · 2021 | 418 | [Code](https://github.com/HKUST-Aerial-Robotics/FUEL) |
 | [Aerial VLN](topics/aerial-vln.md) | [AerialVLN: Vision-and-Language Navigation for UAVs](https://arxiv.org/abs/2308.06735) | ICCV · 2023 | 281 | [PDF](https://arxiv.org/pdf/2308.06735) · [Code](https://github.com/AirVLN/AirVLN) |
-| [MLLM & Agents](topics/mllm-agent.md) | [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/abs/2310.03744) | CVPR · 2024 | 7,136 | [PDF](https://arxiv.org/pdf/2310.03744) |
-| [MLLM & Agents](topics/mllm-agent.md) | [Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs](https://arxiv.org/abs/2401.06209) | CVPR · 2024 | 1,272 | [PDF](https://arxiv.org/pdf/2401.06209) |
+| [MLLM & Agents](topics/mllm-agent.md) | [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/abs/2310.03744) | CVPR · 2024 | 7,295 | [PDF](https://arxiv.org/pdf/2310.03744) |
+| [MLLM & Agents](topics/mllm-agent.md) | [Eyes Wide Shut? Exploring the Visual Shortcomings of Multimodal LLMs](https://arxiv.org/abs/2401.06209) | CVPR · 2024 | 1,306 | [PDF](https://arxiv.org/pdf/2401.06209) |
 
 ## Companion Website
 
