@@ -201,7 +201,18 @@ This paper proposes PREVALENT, the first pretraining-fine-tuning paradigm in the
 
 </details>
 
-### 6. [Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation](https://arxiv.org/abs/2202.11742)
+### 6. [ETPNav: Evolving Topological Planning for Vision-Language Navigation in Continuous Environments](https://arxiv.org/abs/2304.03047)
+
+**T-PAMI, 2024** · Dong Un An, Hanqing Wang, Wenguan Wang et al. · [PDF](https://arxiv.org/pdf/2304.03047)
+
+<details>
+<summary>Research digest</summary>
+
+ETPNav targets vision-language navigation in continuous environments (VLN-CE) via online topological mapping that self-organizes predicted waypoints, a transformer-based cross-modal planner for high-level plans, and a trial-and-error obstacle-avoiding controller, surpassing prior state of the art by over 10% on R2R-CE and 20% on RxR-CE.
+
+</details>
+
+### 7. [Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation](https://arxiv.org/abs/2202.11742)
 
 **CVPR, 2022** · Shizhe Chen, Pierre-Louis Guhur, Makarand Tapaswi et al. · [PDF](https://arxiv.org/pdf/2202.11742)
 
@@ -209,17 +220,6 @@ This paper proposes PREVALENT, the first pretraining-fine-tuning paradigm in the
 <summary>Research digest</summary>
 
 Proposes a dual-scale graph Transformer (DUET) that builds a topological map online to support efficient exploration of the global action space, dynamically fusing fine-grained encoding of local observations with coarse-grained encoding of the global graph, balancing long-horizon action planning and fine-grained cross-modal understanding, …
-
-</details>
-
-### 7. [ETPNav: Evolving Topological Planning for Vision-Language Navigation in Continuous Environments](https://doi.org/10.1109/tpami.2024.3386695)
-
-**T-PAMI, 2024** · Dong An, Hanqing Wang, Wenguan Wang et al.
-
-<details>
-<summary>Research digest</summary>
-
-ETPNav addresses Vision-and-Language Navigation in Continuous Environments (VLN-CE) by self-organizing waypoints online to build a topological map, and decouples navigation into transformer-based cross-modal high-level planning and trial-and-error heuristic obstacle-avoidance control, achieving improvements of over 10% and 20% on R2R-CE and RxR-CE respectively.
 
 </details>
 
