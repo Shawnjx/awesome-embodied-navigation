@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Predictive and generative world models used for navigation, planning, mental simulation, and embodied decision making.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-03
+**12 recent · 12 classic** · Data snapshot: 2026-12-04
 
 ## Recent papers
 
@@ -54,7 +54,29 @@ OpenNWM proposes a general navigation world model based on latent action pretrai
 
 </details>
 
-### 5. [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
+### 5. [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
+
+**arXiv preprint, 2026** · Yingnan Guo, Jintao Kong, Zedong Chu et al. · [PDF](https://arxiv.org/pdf/2612.05977)
+
+<details>
+<summary>Research digest</summary>
+
+NaviX-WAM is a navigation world action model that addresses the Visual-Action Consistency Gap by learning within-sample consistency via anchor-based sequence completion (TCAC) and ego-motion alignment between freely generated videos and action trajectories (VISTA), with a shared diffusion backbone adapted across ground robots, UAVs, and autonomous vehicles.
+
+</details>
+
+### 6. [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)
+
+**arXiv preprint, 2026** · Kaining Ying, Hengrui Hu, Siyu Ren et al. · [PDF](https://arxiv.org/pdf/2612.05396)
+
+<details>
+<summary>Research digest</summary>
+
+WBench-Long benchmarks interactive world models on 840 first-person navigation sessions across 120 environments lasting one minute to one hour; among 17 open-weight models, sustained generation, rotation consistency, and revisit-based spatial memory all degrade with duration, revealing failure modes missed by short-session benchmarks.
+
+</details>
+
+### 7. [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
 
 **arXiv preprint, 2026** · Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi et al. · [PDF](https://arxiv.org/pdf/2612.01651)
 
@@ -65,7 +87,7 @@ SAM-WM is an action-conditioned world model that learns forward dynamics over fr
 
 </details>
 
-### 6. [Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models](https://arxiv.org/abs/2611.39990)
+### 8. [Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models](https://arxiv.org/abs/2611.39990)
 
 **arXiv preprint, 2026** · Junyi Hu, Zhewen He, Shuaihang Yuan et al. · [PDF](https://arxiv.org/pdf/2611.39990)
 
@@ -76,7 +98,7 @@ The paper reinterprets the prediction objective of joint-embedding world models 
 
 </details>
 
-### 7. [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803)
+### 9. [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803)
 
 **arXiv preprint, 2026** · Yuheng Si, Linye Lyu, Jiawei Zhou et al. · [PDF](https://arxiv.org/pdf/2611.31803)
 
@@ -87,7 +109,7 @@ SceneMemBench benchmarks scene memory in interactive video world models, contras
 
 </details>
 
-### 8. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
+### 10. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
 
 **arXiv preprint, 2026** · Sheng Lu, Guangpin Tao, Tong Lu, Ying Yu Tai · [PDF](https://arxiv.org/pdf/2611.21782)
 
@@ -98,7 +120,7 @@ Discovers and quantifies a 'camera height regression' failure in interactive vid
 
 </details>
 
-### 9. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
+### 11. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
 
 **arXiv preprint, 2026** · Yong Hwi Song, Keon Myung Lee · [PDF](https://arxiv.org/pdf/2611.11887)
 
@@ -109,7 +131,7 @@ Evaluates nearest-of-m training of single-step world models on frozen DINO token
 
 </details>
 
-### 10. [Tiresias: Towards Language-Conditioned World Models](https://arxiv.org/abs/2611.10392)
+### 12. [Tiresias: Towards Language-Conditioned World Models](https://arxiv.org/abs/2611.10392)
 
 **arXiv preprint, 2026** · Fengyi Wu, Yifei Dong, Yetong Sha et al. · [PDF](https://arxiv.org/pdf/2611.10392)
 
@@ -117,28 +139,6 @@ Evaluates nearest-of-m training of single-step world models on frozen DINO token
 <summary>Research digest</summary>
 
 The paper proposes the language-conditioned world model task LCWM and an accompanying benchmark, integrating 15 datasets from navigation, robotics, games, and driving, and uses a diffusion policy to generate candidate trajectories, a world model to imagine their visual consequences, and dual ranking to select the optimal action sequence.
-
-</details>
-
-### 11. [Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics](https://arxiv.org/abs/2610.41330)
-
-**arXiv preprint, 2026** · Zhidong Wang, Zirui Li, Haoran Xu et al. · [PDF](https://arxiv.org/pdf/2610.41330)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes the Hourglass architecture: an embodiment-agnostic world model and per-robot differentiable self-motion templates coupled only through camera ego-motion, learning a cross-embodiment general parameter-conditioned policy that outperforms baselines on 7 simulated robots and transfers zero-shot to a real skid-steer robot.
-
-</details>
-
-### 12. [G²WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation](https://arxiv.org/abs/2610.16558)
-
-**arXiv preprint, 2026** · Ke Gui, Chenghao Shi, Ziyue Wang et al. · [PDF](https://arxiv.org/pdf/2610.16558)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes G²WAM, which anchors current, goal, and historical frames in a unified reference frame via a learnable scene coordinate localization module, and jointly predicts future states and actions in latent space under a world-action model framework, eliminating explicit 3D reconstruction and CEM planning to achieve efficient image-goal navigation.
 
 </details>
 

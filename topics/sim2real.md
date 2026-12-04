@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Real-world deployment, sim-to-real transfer, domain adaptation, and hardware validation for embodied navigation systems.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-03
+**12 recent · 12 classic** · Data snapshot: 2026-12-04
 
 ## Recent papers
 
@@ -120,7 +120,18 @@ Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that 
 
 </details>
 
-### 11. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
+### 11. [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193)
+
+**arXiv preprint, 2026** · Zhitao Yu, Ebrahim Aleem, Aiqi Hu et al. · [PDF](https://arxiv.org/pdf/2612.05193)
+
+<details>
+<summary>Research digest</summary>
+
+PalmEV performs fully autonomous confined-space navigation on a 56.9 g palm-sized quadrotor by combining a monocular event camera with an NPU microcontroller, estimating depth from ternary event masks via an encoder-decoder network at about 10 Hz onboard and steering toward greater depth, achieving 100% success on corridor turns of 45-135 degrees.
+
+</details>
+
+### 12. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
 
 **arXiv preprint, 2026** · Moaiz Saeed, Marah Saleh, Mounis Shawgi, Mohamed Al Musleh · [PDF](https://arxiv.org/pdf/2611.24800)
 
@@ -128,17 +139,6 @@ Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that 
 <summary>Research digest</summary>
 
 On matched Gazebo simulation and a 1/10-scale Quanser QCar physical vehicle, combinations of two planners (Hybrid A* and NavFn) with three geometric tracking controllers were evaluated: controller rankings were consistent across domains (Spearman 0.77-0.94), but planner-induced differences in commanded angular acceleration and velocity appeared only on the physical vehicle.
-
-</details>
-
-### 12. [Training-Independent Validation of a Learning-Based Controller for Stunt Maneuvers](https://arxiv.org/abs/2611.07516)
-
-**arXiv preprint, 2026** · Kiruthiga Chandra Shekar, Aliasghar Arab, Jingang Yi · [PDF](https://arxiv.org/pdf/2611.07516)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes a training-independent validation approach: uses a Sim2Real2Sim closed loop and automotive safety coverage testing to validate the stunt maneuver learning controller G-Maneuver; real-vehicle experiments show that kinematic metrics are consistent with simulation, while force and roll metrics are not.
 
 </details>
 

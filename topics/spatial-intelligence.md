@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Spatial reasoning, 3D scene understanding, spatial memory, and geometry-grounded representations for embodied agents.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-03
+**12 recent · 12 classic** · Data snapshot: 2026-12-04
 
 ## Recent papers
 
@@ -54,7 +54,18 @@ This paper proposes the label-free self-distillation framework Spatial-OPSD: the
 
 </details>
 
-### 5. [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423)
+### 5. [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871)
+
+**arXiv preprint, 2026** · Fan Yang, Yipu Wang, Han Wang et al. · [PDF](https://arxiv.org/pdf/2612.05871)
+
+<details>
+<summary>Research digest</summary>
+
+GenesisPi builds 4B/9B/27B embodied spatial reasoning models on Qwen3.5. Primitive Bidirectional Attention extends coordinate-level bidirectionality to Gated DeltaNet layers for one-step parallel primitive decoding, and Spatial Multi-Teacher On-Policy Distillation unifies heterogeneous task formats; …
+
+</details>
+
+### 6. [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423)
 
 **arXiv preprint, 2026** · Ming-Ming Yu, Yu Bai, Yanghong Mei et al. · [PDF](https://arxiv.org/pdf/2611.41423)
 
@@ -65,7 +76,7 @@ MURIS introduces a map-centric benchmark and instruction dataset (186,646 exampl
 
 </details>
 
-### 6. [VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction](https://arxiv.org/abs/2611.37268)
+### 7. [VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction](https://arxiv.org/abs/2611.37268)
 
 **arXiv preprint, 2026** · Qiuchen Wang, Shunyu Liu, Junjie Zhang et al. · [PDF](https://arxiv.org/pdf/2611.37268) · [Code](https://github.com/AtomRecur/VimRobo)
 
@@ -76,7 +87,7 @@ VimRobo enables spatio-temporal reasoning over long-horizon embodied experience 
 
 </details>
 
-### 7. [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)
+### 8. [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)
 
 **arXiv preprint, 2026** · Chi Yan, Guoyang Zhao, Wentao Yuan et al. · [PDF](https://arxiv.org/pdf/2611.27915)
 
@@ -87,7 +98,7 @@ StereoVLM is the first geometry-aware binocular VLM for metric 3D spatial reason
 
 </details>
 
-### 8. [SpatialMind: Adaptive Multi-Level Geometric Fusion for Spatial Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2611.22415)
+### 9. [SpatialMind: Adaptive Multi-Level Geometric Fusion for Spatial Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2611.22415)
 
 **arXiv preprint, 2026** · Shibin Zhao, Hao Tan, Fan Yang et al. · [PDF](https://arxiv.org/pdf/2611.22415) · [Code](https://github.com/zhaosb-star/SpatialMind)
 
@@ -98,7 +109,7 @@ SpatialMind enhances 3D spatial reasoning in MLLMs by adaptively fusing multi-le
 
 </details>
 
-### 9. [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](https://arxiv.org/abs/2611.02026)
+### 10. [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](https://arxiv.org/abs/2611.02026)
 
 **arXiv preprint, 2026** · Junfei Wu, Qiuyue Wang, Xuhong Huang et al. · [PDF](https://arxiv.org/pdf/2611.02026)
 
@@ -109,7 +120,7 @@ The RECONSPATIAL benchmark uses multi-view 3D reconstruction as its evaluation f
 
 </details>
 
-### 10. [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.22356)
+### 11. [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.22356)
 
 **arXiv preprint, 2026** · Han Su, Meng Tian, Tianyu Huang et al. · [PDF](https://arxiv.org/pdf/2610.22356)
 
@@ -120,7 +131,7 @@ DK-VLM proposes dual-core attention, which directly modulates attention using es
 
 </details>
 
-### 11. [MemAct: Streaming Spatial Understanding with Memory and Active Exploration](https://arxiv.org/abs/2610.17640)
+### 12. [MemAct: Streaming Spatial Understanding with Memory and Active Exploration](https://arxiv.org/abs/2610.17640)
 
 **arXiv preprint, 2026** · Yuxi Wei, Wei Huang, Qirui Chen et al. · [PDF](https://arxiv.org/pdf/2610.17640)
 
@@ -128,17 +139,6 @@ DK-VLM proposes dual-core attention, which directly modulates attention using es
 <summary>Research digest</summary>
 
 MemAct proposes a streaming spatial understanding framework: a shared vision-language model incrementally writes to structured memory, retrieves historical records on demand, and actively moves to capture additional viewpoints; …
-
-</details>
-
-### 12. [Do Large VLMs Understand Spatial Relations? Benchmarking Omni-relation Spatial Understanding](https://arxiv.org/abs/2612.02015)
-
-**arXiv preprint, 2026** · Jiajing Zhou, Guoqing Ma, Shangpin Peng et al. · [PDF](https://arxiv.org/pdf/2612.02015) · [Code](https://github.com/zhouzjj/CoSpatial-Bench)
-
-<details>
-<summary>Research digest</summary>
-
-CoSpatial-Bench evaluates relational completeness in VLMs: selecting all and only valid spatial-relation descriptions of one target across reference objects and frames. Across 13 VLMs, top exact-match accuracy reaches only 33.13%; analyses of omission and false-selection patterns motivate the PEFC reward, which improves complete-set recognition under GRPO training.
 
 </details>
 

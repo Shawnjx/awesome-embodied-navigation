@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Multimodal large language models, vision-language models, and agentic systems that perceive, reason, and act in embodied settings.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-03
+**12 recent · 12 classic** · Data snapshot: 2026-12-04
 
 ## Recent papers
 

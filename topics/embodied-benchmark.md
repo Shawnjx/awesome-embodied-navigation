@@ -4,24 +4,13 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Benchmarks, evaluation protocols, simulation suites, and systematic comparisons for embodied navigation and agents.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-03
+**12 recent · 12 classic** · Data snapshot: 2026-12-04
 
 ## Recent papers
 
 _Selected by relevance, rigor, and recency; internal scores are not published._
 
-### 1. [NavArena: Automated Construction of Goal-Oriented Navigation Benchmarks from 3D Gaussian Splatting Reconstructions](https://arxiv.org/abs/2609.04602)
-
-**arXiv preprint, 2026** · Junhui Wang, Wei Yang, Xinyao Li et al. · [PDF](https://arxiv.org/pdf/2609.04602)
-
-<details>
-<summary>Research digest</summary>
-
-NavArena automatically converts fixed 3DGS reconstructions into goal-oriented navigation benchmarks: frozen 3DGS renders RGB-D, occupancy cost maps are generated from Gaussian density and height statistics, semantic goals are extracted from open-vocabulary masks, …
-
-</details>
-
-### 2. [WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics](https://arxiv.org/abs/2611.34130)
+### 1. [WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics](https://arxiv.org/abs/2611.34130)
 
 **arXiv preprint, 2026** · Ziyuan Chu, Mingzhi Zheng, Kaiyue Zhang et al. · [PDF](https://arxiv.org/pdf/2611.34130) · [Code](https://github.com/chuziyuan139/)
 
@@ -32,7 +21,7 @@ WorldPhy evaluates the fine-grained physical plausibility of robot world models:
 
 </details>
 
-### 3. [JRDB-AVR: An Active Visual Reasoning Benchmark for Embodied Agents in Real-World Environments](https://arxiv.org/abs/2609.35032)
+### 2. [JRDB-AVR: An Active Visual Reasoning Benchmark for Embodied Agents in Real-World Environments](https://arxiv.org/abs/2609.35032)
 
 **arXiv preprint, 2026** · Zhixi Cai, Fucai Ke, Sukai Huang et al. · [PDF](https://arxiv.org/pdf/2609.35032) · [Code](https://github.com/ControlNet/JRDB-AVR)
 
@@ -43,7 +32,7 @@ An active visual reasoning benchmark built from real JRDB robot data: the agent 
 
 </details>
 
-### 4. [OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents](https://arxiv.org/abs/2609.23407)
+### 3. [OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents](https://arxiv.org/abs/2609.23407)
 
 **arXiv preprint, 2026** · Ruixun Liu, Yuxuan Wang, Jiacheng Xie et al. · [PDF](https://arxiv.org/pdf/2609.23407) · [Code](https://github.com/PKU-VaLuE-Lab/OmniEcho/tree/main)
 
@@ -54,7 +43,7 @@ This paper proposes the unified benchmark OmniEchoBench, covering 197 real-world
 
 </details>
 
-### 5. [Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN](https://arxiv.org/abs/2611.36423)
+### 4. [Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN](https://arxiv.org/abs/2611.36423)
 
 **arXiv preprint, 2026** · Josh Qixuan Sun, Xiaoying Xing, Yurun Chen et al. · [PDF](https://arxiv.org/pdf/2611.36423)
 
@@ -65,7 +54,7 @@ LandMarkVLN is a 7,228-sample evaluation dataset built from VLN benchmarks, pair
 
 </details>
 
-### 6. [Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning](https://arxiv.org/abs/2611.31215)
+### 5. [Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning](https://arxiv.org/abs/2611.31215)
 
 **arXiv preprint, 2026** · Xiwei Liu, Yulong Li, Xuhui Li et al. · [PDF](https://arxiv.org/pdf/2611.31215)
 
@@ -76,7 +65,7 @@ ActSpace-Bench evaluates purposeful active exploration of vision-language models
 
 </details>
 
-### 7. [RSLiveBench-UAV: A Continually Evolving Vision-Language Benchmark for Aerial Spatial Intelligence](https://arxiv.org/abs/2611.14953)
+### 6. [RSLiveBench-UAV: A Continually Evolving Vision-Language Benchmark for Aerial Spatial Intelligence](https://arxiv.org/abs/2611.14953)
 
 **arXiv preprint, 2026** · Yue Zhou, Jiawei Liu, Jue Chen et al. · [PDF](https://arxiv.org/pdf/2611.14953)
 
@@ -87,7 +76,7 @@ This work builds a continuously evolving aerial spatial intelligence benchmark: 
 
 </details>
 
-### 8. [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453)
+### 7. [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453)
 
 **arXiv preprint, 2026** · Milan Bulat, Gino Ardelean, Ellington Kirby · [PDF](https://arxiv.org/pdf/2611.06453)
 
@@ -98,7 +87,7 @@ To address the problem that the CARLA driving score conflates conservative stopp
 
 </details>
 
-### 9. [SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception](https://arxiv.org/abs/2610.38405)
+### 8. [SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception](https://arxiv.org/abs/2610.38405)
 
 **arXiv preprint, 2026** · Chenglong Shi, Zekai Yuan, Yue Song et al. · [PDF](https://arxiv.org/pdf/2610.38405)
 
@@ -109,7 +98,7 @@ SpaceAct is an interactive benchmark that evaluates 3D spatiotemporal reasoning 
 
 </details>
 
-### 10. [Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?](https://arxiv.org/abs/2610.34149)
+### 9. [Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?](https://arxiv.org/abs/2610.34149)
 
 **arXiv preprint, 2026** · Tianchen Guo, Tengyue Zhang, Chen Cecilia Liu et al. · [PDF](https://arxiv.org/pdf/2610.34149)
 
@@ -120,7 +109,7 @@ SATE-Bench evaluates MLLMs' visual self-perception and active exocentric explora
 
 </details>
 
-### 11. [AirPlayground: Benchmarking Aerial Navigation across Diverse Reconstructed Environments](https://arxiv.org/abs/2610.29699)
+### 10. [AirPlayground: Benchmarking Aerial Navigation across Diverse Reconstructed Environments](https://arxiv.org/abs/2610.29699)
 
 **arXiv preprint, 2026** · Rangya Zhang, Yujing Shang, Zhuoyuan Yu et al. · [PDF](https://arxiv.org/pdf/2610.29699)
 
@@ -131,7 +120,7 @@ Constructs 94 photorealistic 3DGS environments with aligned collision geometry, 
 
 </details>
 
-### 12. [HM3D-M3: A Benchmark for Multi-Agent, Multi-Modal, Multi-Object Goal Navigation](https://arxiv.org/abs/2610.20121)
+### 11. [HM3D-M3: A Benchmark for Multi-Agent, Multi-Modal, Multi-Object Goal Navigation](https://arxiv.org/abs/2610.20121)
 
 **arXiv preprint, 2026** · Hongyu Ding, Kanyu Xu, Mingjia Chen et al. · [PDF](https://arxiv.org/pdf/2610.20121)
 
@@ -139,6 +128,17 @@ Constructs 94 photorealistic 3DGS environments with aligned collision geometry, 
 <summary>Research digest</summary>
 
 Proposes the HM3D-M3 benchmark, which combines multi-agent, multi-modal, and multi-goal navigation into a single episode: K robots search from dispersed starting points for M open-vocabulary goals specified by category, image, or description, with 1,000 validation episodes, training samples, team-level metrics, and two baselines, plus real-robot deployment.
+
+</details>
+
+### 12. [I2O2I-Nav: A Benchmark with a Modular Agent for Long-Horizon Indoor-to-Outdoor-to-Indoor Navigation](https://arxiv.org/abs/2610.18307)
+
+**arXiv preprint, 2026** · Zhengjie Shu, Wanyu Li, Di Xiao et al. · [PDF](https://arxiv.org/pdf/2610.18307)
+
+<details>
+<summary>Research digest</summary>
+
+I2O2I-Nav is a physics simulation benchmark for indoor-outdoor-indoor long-range navigation, covering 20 real composite scenes spanning over 115,000 square meters, with three-level evaluation and stage-conditional metrics, and it proposes MODULAR-Agent, which coordinates frozen policies through completion verification, stage handover, and constrained recovery.
 
 </details>
 
