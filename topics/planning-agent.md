@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 LLM and foundation-model planners, language agents, task decomposition, and long-horizon planning for embodied systems.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-04
+**12 recent · 12 classic** · Data snapshot: 2026-12-05
 
 ## Recent papers
 
