@@ -256,7 +256,18 @@ This paper explores using a pretrained large language model to zero-shot decompo
 
 </details>
 
-### 11. [Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks](https://arxiv.org/abs/2503.09572)
+### 11. [RoCo: Dialectic Multi-Robot Collaboration with Large Language Models](https://arxiv.org/abs/2307.04738)
+
+**ICRA, 2024** · Zhao Mandi, Shreeya Jain, Shuran Song · [PDF](https://arxiv.org/pdf/2307.04738)
+
+<details>
+<summary>Research digest</summary>
+
+RoCo equips multiple robots with LLM agents that dialectically discuss task strategies, generate sub-task plans and task-space waypoints for a multi-arm motion planner, and refine them in-context using environment feedback; it introduces RoCoBench, a 6-task benchmark, plus a text-only agent reasoning dataset and real-world human-in-the-loop experiments.
+
+</details>
+
+### 12. [Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks](https://arxiv.org/abs/2503.09572)
 
 **arXiv, 2025** · Lutfi Eren Erdogan, Nicholas Lee, Sehoon Kim et al. · [PDF](https://arxiv.org/pdf/2503.09572)
 
@@ -264,17 +275,6 @@ This paper explores using a pretrained large language model to zero-shot decompo
 <summary>Research digest</summary>
 
 Proposes the Plan-and-Act framework, which splits an LLM agent into two modules—a planner that generates structured high-level plans and an executor—and trains the planner with a synthetic data method that annotates ground-truth trajectories with feasible plans, achieving SOTA success rates on the WebArena-Lite and WebVoyager web navigation benchmarks.
-
-</details>
-
-### 12. [SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning](https://arxiv.org/abs/2307.06135)
-
-**arXiv, 2023** · Krishan Rana, Jesse Haviland, Sourav Garg et al. · [PDF](https://arxiv.org/pdf/2307.06135)
-
-<details>
-<summary>Research digest</summary>
-
-SayPlan uses a hierarchical 3D scene graph to let an LLM semantically search for task-relevant subgraphs, combines this with a classical path planner to shorten the planning horizon, and performs iterative replanning using scene graph simulator feedback, enabling large-scale long-horizon robot task planning across multiple rooms and floors.
 
 </details>
 
