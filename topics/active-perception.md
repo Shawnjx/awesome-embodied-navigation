@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Active perception, next-best-view selection, active reconstruction, online mapping, and exploration.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-05
+**12 recent · 12 classic** · Data snapshot: 2026-12-06
 
 ## Recent papers
 

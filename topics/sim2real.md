@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Real-world deployment, sim-to-real transfer, domain adaptation, and hardware validation for embodied navigation systems.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-05
+**12 recent · 12 classic** · Data snapshot: 2026-12-06
 
 ## Recent papers
 

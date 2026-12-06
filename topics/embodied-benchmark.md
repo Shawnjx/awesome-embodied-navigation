@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Benchmarks, evaluation protocols, simulation suites, and systematic comparisons for embodied navigation and agents.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-05
+**12 recent · 12 classic** · Data snapshot: 2026-12-06
 
 ## Recent papers
 
