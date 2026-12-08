@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Object-goal navigation: finding a specified object or instance in indoor and outdoor environments from semantic or visual goals.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-07
+**12 recent · 12 classic** · Data snapshot: 2026-12-08
 
 ## Recent papers
 
@@ -109,18 +109,7 @@ MarvisNav visualizes exploration memory as route choice: it projects topological
 
 </details>
 
-### 10. [OmniNav: Robust Long-Horizon Target Navigation in Dynamic Environments](https://arxiv.org/abs/2609.08159)
-
-**arXiv preprint, 2026** · Yujie Tang, Meiling Wang, Jinhao Jiang et al. · [PDF](https://arxiv.org/pdf/2609.08159)
-
-<details>
-<summary>Research digest</summary>
-
-OmniNav formulates long-horizon target navigation as continual inference over a factorized task-state posterior, combining updatable 3D scene memory, Bayesian belief revision, and interaction-feasible endpoint selection, achieving the best success rates on ObjectNav and instance navigation benchmarks and on real robots.
-
-</details>
-
-### 11. [Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation](https://arxiv.org/abs/2611.23774)
+### 10. [Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation](https://arxiv.org/abs/2611.23774)
 
 **arXiv preprint, 2026** · Yang Li, Ziju Han, Aming WU et al. · [PDF](https://arxiv.org/pdf/2611.23774)
 
@@ -131,7 +120,7 @@ Proposes RPSI-Nav, a recursive policy self-improvement framework for zero-shot o
 
 </details>
 
-### 12. [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://arxiv.org/abs/2611.15093)
+### 11. [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://arxiv.org/abs/2611.15093)
 
 **arXiv preprint, 2026** · Yuxuan Feng, Fujing Xie, Sören Schwertfeger, Hermann Blum · [PDF](https://arxiv.org/pdf/2611.15093)
 
@@ -139,6 +128,17 @@ Proposes RPSI-Nav, a recursive policy self-improvement framework for zero-shot o
 <summary>Research digest</summary>
 
 PreNav targets zero-shot open-vocabulary object navigation in semi-static environments, generating a global search reference once before movement: an LLM converts object–furniture co-occurrence into a spatial prior, a diffusion model combines persistent structures to generate banded centerlines, and the robot detects and approaches the target along the lines.
+
+</details>
+
+### 12. [CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation](https://arxiv.org/abs/2610.28476)
+
+**arXiv preprint, 2026** · Pengying Wu, Mingye Jiang, Yunze Hu et al. · [PDF](https://arxiv.org/pdf/2610.28476)
+
+<details>
+<summary>Research digest</summary>
+
+CLOSER treats ObjectNav stopping as closed-loop evidence acquisition: a fine-tuned VLM labels each tracked view of a candidate as target, non-target, or uncertain, a diversity gate selects and fuses complementary views, and a diffusion policy actively approaches ambiguous candidates until the decision is decisive, lifting SR and SPL on Gibson and HM3D.
 
 </details>
 
