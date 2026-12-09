@@ -120,7 +120,18 @@ Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that 
 
 </details>
 
-### 11. [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193)
+### 11. [HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2612.12609)
+
+**arXiv preprint, 2026** · Wei Zhu, Zhongkai Gu, Irfan Tito Kurniawan, Mitsuhiro Hayashibe · [PDF](https://arxiv.org/pdf/2612.12609)
+
+<details>
+<summary>Research digest</summary>
+
+HU2NUT presents a two-stage, four-pipeline hierarchical deep reinforcement learning framework for human-aware humanoid navigation over uneven terrain: an imitation-based locomotion teacher is distilled into a proprioceptive student, while the high-level navigation policy learns directly from sequential LiDAR and is refined on the full-body model, …
+
+</details>
+
+### 12. [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193)
 
 **arXiv preprint, 2026** · Zhitao Yu, Ebrahim Aleem, Aiqi Hu et al. · [PDF](https://arxiv.org/pdf/2612.05193)
 
@@ -128,17 +139,6 @@ Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that 
 <summary>Research digest</summary>
 
 PalmEV performs fully autonomous confined-space navigation on a 56.9 g palm-sized quadrotor by combining a monocular event camera with an NPU microcontroller, estimating depth from ternary event masks via an encoder-decoder network at about 10 Hz onboard and steering toward greater depth, achieving 100% success on corridor turns of 45-135 degrees.
-
-</details>
-
-### 12. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
-
-**arXiv preprint, 2026** · Moaiz Saeed, Marah Saleh, Mounis Shawgi, Mohamed Al Musleh · [PDF](https://arxiv.org/pdf/2611.24800)
-
-<details>
-<summary>Research digest</summary>
-
-On matched Gazebo simulation and a 1/10-scale Quanser QCar physical vehicle, combinations of two planners (Hybrid A* and NavFn) with three geometric tracking controllers were evaluated: controller rankings were consistent across domains (Spearman 0.77-0.94), but planner-induced differences in commanded angular acceleration and velocity appeared only on the physical vehicle.
 
 </details>
 
