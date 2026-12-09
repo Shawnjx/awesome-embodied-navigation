@@ -201,7 +201,18 @@ A VQA benchmark for multi-image spatial intelligence: six 3D vision researchers 
 
 </details>
 
-### 6. [Is A Picture Worth A Thousand Words? Delving Into Spatial Reasoning for Vision Language Models](https://doi.org/10.52202/079017-2400)
+### 6. [RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics](https://doi.org/10.52202/085713-0957)
+
+**NeurIPS, 2025** · Enshen Zhou, Jingkun An, Cheng Chi et al.
+
+<details>
+<summary>Research digest</summary>
+
+RoboRefer is a 3D-aware vision-language model that gains precise spatial understanding through supervised fine-tuning with a dedicated depth encoder and multi-step spatial reasoning through reinforcement fine-tuning with metric-sensitive process rewards, backed by the RefSpatial dataset and RefSpatial-Bench benchmark, …
+
+</details>
+
+### 7. [Is A Picture Worth A Thousand Words? Delving Into Spatial Reasoning for Vision Language Models](https://doi.org/10.52202/079017-2400)
 
 **NeurIPS, 2024** · Jiayu Wang, Yifei Ming, Zhenmei Shi et al.
 
@@ -212,7 +223,7 @@ Proposes SpatialEval, a spatial reasoning benchmark that systematically evaluate
 
 </details>
 
-### 7. [SpatialBot: Precise Spatial Understanding with Vision Language Models](https://doi.org/10.1109/icra55743.2025.11128671)
+### 8. [SpatialBot: Precise Spatial Understanding with Vision Language Models](https://doi.org/10.1109/icra55743.2025.11128671)
 
 **Preprint, 2025** · Wenxiao Cai, Iaroslav Ponomarenko, Jianhao Yuan et al. · [Code](https://github.com/BAAI-DCAI/SpatialBot)
 
@@ -223,7 +234,7 @@ Proposes SpatialBot, a vision-language model fusing RGB and depth images, and co
 
 </details>
 
-### 8. [Cambrian-S: Towards Spatial Supersensing in Video](https://arxiv.org/abs/2511.04670)
+### 9. [Cambrian-S: Towards Spatial Supersensing in Video](https://arxiv.org/abs/2511.04670)
 
 **ICLR, 2026** · Shusheng Yang, Jihan Yang, Pinzhi Huang et al. · [PDF](https://proceedings.iclr.cc/paper_files/paper/2026/file/7e3dcf772fa2e8d9087b599c7c07d4cf-Paper-Conference.pdf)
 
@@ -234,7 +245,7 @@ Proposes a four-stage framework for spatial hyper-perception (semantic perceptio
 
 </details>
 
-### 9. [Visual Language Maps for Robot Navigation](https://doi.org/10.1109/icra48891.2023.10160969)
+### 10. [Visual Language Maps for Robot Navigation](https://doi.org/10.1109/icra48891.2023.10160969)
 
 **Preprint, 2023** · Chenguang Huang, Oier Mees, Andy Zeng, Wolfram Burgard
 
@@ -245,7 +256,7 @@ VLMaps proposes fusing pretrained vision-language features directly into a spati
 
 </details>
 
-### 10. [Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation](https://arxiv.org/abs/2404.15506)
+### 11. [Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation](https://arxiv.org/abs/2404.15506)
 
 **T-PAMI, 2024** · Mu Hu, Wei Yin, Chi Zhang et al. · [PDF](https://arxiv.org/pdf/2404.15506)
 
@@ -256,7 +267,7 @@ Proposes Metric3D v2, a monocular geometry foundation model that uses a canonica
 
 </details>
 
-### 11. [Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation](https://arxiv.org/abs/2403.17846)
+### 12. [Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation](https://arxiv.org/abs/2403.17846)
 
 **Preprint, 2024** · Abdelrhman Werby, Chenguang Huang, Martin Büchner et al. · [PDF](https://arxiv.org/pdf/2403.17846)
 
@@ -264,17 +275,6 @@ Proposes Metric3D v2, a monocular geometry foundation model that uses a canonica
 <summary>Research digest</summary>
 
 HOV-SG uses vision foundation models to build a floor/room/object hierarchical open-vocabulary 3D scene graph, supports language navigation in multi-story buildings via a cross-floor Voronoi graph, surpasses baselines in semantic accuracy, reduces the representation by 75%, and completes long-horizon navigation in a real multi-story environment.
-
-</details>
-
-### 12. [ULIP-2: Towards Scalable Multimodal Pre-Training for 3D Understanding](https://arxiv.org/abs/2305.08275)
-
-**CVPR, 2024** · Le Xue, Ning Yu, Shu Zhang et al. · [PDF](https://arxiv.org/pdf/2305.08275) · [Code](https://github.com/salesforce/ULIP)
-
-<details>
-<summary>Research digest</summary>
-
-ULIP-2 proposes a point cloud-image-language tri-modal pretraining framework that uses large multimodal models to automatically generate language descriptions for 3D shapes, enabling scaling to large datasets such as Objaverse without manual annotation, and achieves SOTA on zero-shot 3D classification, fine-tuned classification, and 3D captioning.
 
 </details>
 

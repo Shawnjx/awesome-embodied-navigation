@@ -256,7 +256,18 @@ This paper addresses large-scale exploration of unknown space by micro UAVs and 
 
 </details>
 
-### 11. [ViewCrafter: Taming Video Diffusion Models for High-fidelity Novel View Synthesis](https://arxiv.org/abs/2409.02048)
+### 11. [An informative path planning framework for UAV-based terrain monitoring](https://doi.org/10.1007/s10514-020-09903-2)
+
+**Autonomous Robots, 2020** · Marija Popović, Teresa Vidal‐Calleja, Gregory Hitz et al. · [PDF](https://link.springer.com/content/pdf/10.1007/s10514-020-09903-2.pdf)
+
+<details>
+<summary>Research digest</summary>
+
+The paper presents a general informative path planning framework for UAV terrain monitoring that adaptively focuses on regions of interest, maps discrete or continuous terrain variables online from variable-resolution probabilistic sensor data, and plans information-rich trajectories in continuous 3-D space, …
+
+</details>
+
+### 12. [ViewCrafter: Taming Video Diffusion Models for High-fidelity Novel View Synthesis](https://arxiv.org/abs/2409.02048)
 
 **T-PAMI, 2025** · Wangbo Yu, Jinbo Xing, Li Yuan et al. · [PDF](https://arxiv.org/pdf/2409.02048)
 
@@ -264,17 +275,6 @@ This paper addresses large-scale exploration of unknown space by micro UAVs and 
 <summary>Research digest</summary>
 
 ViewCrafter leverages video diffusion priors and coarse point-cloud geometry cues to synthesize high-fidelity novel views from single or sparse images; with progressive view expansion and camera trajectory planning to handle occlusions, it can optimize 3D-GS for real-time rendering.
-
-</details>
-
-### 12. [Photo tourism: exploring photo collections in 3D](https://doi.org/10.1145/3596711.3596766)
-
-**ACM eBooks, 2023** · Noah Snavely, Steven M. Seitz, Richard Szeliski
-
-<details>
-<summary>Research digest</summary>
-
-This system automatically estimates the camera pose of each photo in large-scale unorganized photo collections and reconstructs a sparse 3D scene model, using image-based rendering to transition smoothly between photos, enabling 3D spatial browsing, map overlay, and automatic annotation propagation.
 
 </details>
 

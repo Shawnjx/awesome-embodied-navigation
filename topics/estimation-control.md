@@ -267,14 +267,14 @@ MegaSaM builds on a deep visual SLAM framework and, through careful modification
 
 </details>
 
-### 12. [BALM: Bundle Adjustment for Lidar Mapping](https://arxiv.org/abs/2010.08215)
+### 12. [LAMP: Large-Scale Autonomous Mapping and Positioning for Exploration of Perceptually-Degraded Subterranean Environments](https://arxiv.org/abs/2003.01744)
 
-**RA-L, 2021** · Zheng Liu, Fu Zhang · [PDF](https://arxiv.org/pdf/2010.08215) · [Code](https://github.com/hku-mars/BALM)
+**ICRA, 2020** · Kamak Ebadi, Yun Chang, Matteo Palieri et al. · [PDF](https://arxiv.org/pdf/2003.01744)
 
 <details>
 <summary>Research digest</summary>
 
-BALM formulates LiDAR BA as minimizing the distance from feature points to matched edges/planes, marginalizes the features out of the optimization via analytic solving so that BA depends only on scan poses, and uses adaptive voxels to accelerate correspondence search. As a LOAM backend, it runs in real time at 10 Hz and significantly reduces drift.
+LAMP is a lidar-based multi-robot SLAM system for large-scale, unknown, perceptually-degraded subterranean environments, pairing an accurate lidar front-end resilient to off-nominal sensing with a robust back-end that automatically rejects spurious loop closures, and is validated extensively in real tunnels including the DARPA Subterranean Challenge Tunnel Circuit.
 
 </details>
 
