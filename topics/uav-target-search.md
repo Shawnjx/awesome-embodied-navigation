@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Aerial search, active search, search-and-rescue, coverage, and target acquisition with unmanned aerial vehicles.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-08
+**12 recent · 12 classic** · Data snapshot: 2026-12-09
 
 ## Recent papers
 
