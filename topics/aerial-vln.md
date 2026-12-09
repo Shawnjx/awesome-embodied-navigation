@@ -32,7 +32,18 @@ ForeFly proposes a dual-horizon latent world action model for aerial vision-and-
 
 </details>
 
-### 3. [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683)
+### 3. [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)
+
+**arXiv preprint, 2026** · Yucong Wang, Zichen Yan, Yichao Gao et al. · [PDF](https://arxiv.org/pdf/2612.12981)
+
+<details>
+<summary>Research digest</summary>
+
+AeroWAM is a progress-aware world action model for long-horizon aerial vision-language navigation that conditions a diffusion transformer on compressed temporal visual memory and jointly predicts actions, termination, and future states, improving long-horizon success by 26.27 points on IndoorUAV and enabling onboard real-time flight on a Jetson Orin NX.
+
+</details>
+
+### 4. [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683)
 
 **arXiv preprint, 2026** · Guangdao Zhu, Xu Chen, Shuhong Hou et al. · [PDF](https://arxiv.org/pdf/2612.11683)
 
@@ -43,7 +54,7 @@ STEMFly is a unified UAV vision-language navigation framework that grounds multi
 
 </details>
 
-### 4. [AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition](https://arxiv.org/abs/2612.09613)
+### 5. [AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition](https://arxiv.org/abs/2612.09613)
 
 **arXiv preprint, 2026** · Shizhou Zhang, Zequan Wang, Yinghui Xing et al. · [PDF](https://arxiv.org/pdf/2612.09613)
 
@@ -54,7 +65,7 @@ AeroPilot is a unified agent framework for aerial vision-language navigation tha
 
 </details>
 
-### 5. [PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation](https://arxiv.org/abs/2611.38696)
+### 6. [PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation](https://arxiv.org/abs/2611.38696)
 
 **arXiv preprint, 2026** · Hengxing Cai, Jinhan Dong, Changhao Nai et al. · [PDF](https://arxiv.org/pdf/2611.38696)
 
@@ -65,7 +76,7 @@ PAWN couples a policy head and a world model head on a shared vision-language ba
 
 </details>
 
-### 6. [A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments](https://arxiv.org/abs/2611.23930)
+### 7. [A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments](https://arxiv.org/abs/2611.23930)
 
 **arXiv preprint, 2026** · Yuze Wu, Mo Zhu, Xingxing Li et al. · [PDF](https://arxiv.org/pdf/2611.23930)
 
@@ -76,7 +87,7 @@ VLN-AR is a hierarchical onboard VLN framework for UAVs: it decouples multimodal
 
 </details>
 
-### 7. [Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation](https://arxiv.org/abs/2611.24247)
+### 8. [Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation](https://arxiv.org/abs/2611.24247)
 
 **arXiv preprint, 2026** · Haotian Xu, Yue Hu, Zhengqiu Zhu et al. · [PDF](https://arxiv.org/pdf/2611.24247)
 
@@ -87,7 +98,7 @@ Proposes the dual-frame vision-language-action model CityNav-VLA, which combines
 
 </details>
 
-### 8. [Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.11510)
+### 9. [Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.11510)
 
 **arXiv preprint, 2026** · Ningbo Li, Kebin Liu, Jingcan Chen et al. · [PDF](https://arxiv.org/pdf/2611.11510)
 
@@ -98,7 +109,7 @@ Finds that aerial-domain VLN navigators generally reach the landmark but stop at
 
 </details>
 
-### 9. [Beyond Trial-and-Error: A Geospatial-Guided Active Reasoning Framework for Robust Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2610.41446)
+### 10. [Beyond Trial-and-Error: A Geospatial-Guided Active Reasoning Framework for Robust Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2610.41446)
 
 **arXiv preprint, 2026** · Jiawei Ge, Wenkang Gong, Jiuxin Cao et al. · [PDF](https://arxiv.org/pdf/2610.41446)
 
@@ -109,7 +120,7 @@ GeoReasoner shifts aerial VLN from passive trial-and-error to geospatially guide
 
 </details>
 
-### 10. [X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation](https://arxiv.org/abs/2610.21450)
+### 11. [X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation](https://arxiv.org/abs/2610.21450)
 
 **arXiv preprint, 2026** · Ruibin Ju, Ruifeng Cai, Min Xu, Lin Wang · [PDF](https://arxiv.org/pdf/2610.21450)
 
@@ -120,7 +131,7 @@ X-Fly targets full-chunk-execution aerial vision-language navigation: it first u
 
 </details>
 
-### 11. [BGC-Nav: Cross-Altitude Multi-UAV Collaborative Navigation via Belief-Guided Coupling](https://arxiv.org/abs/2610.14702)
+### 12. [BGC-Nav: Cross-Altitude Multi-UAV Collaborative Navigation via Belief-Guided Coupling](https://arxiv.org/abs/2610.14702)
 
 **arXiv preprint, 2026** · Jiuwu Hao, Yueyang Wu, Liguo Sun et al. · [PDF](https://arxiv.org/pdf/2610.14702) · [Code](https://github.com/uestchjw/BGC-Nav)
 
@@ -128,17 +139,6 @@ X-Fly targets full-chunk-execution aerial vision-language navigation: it first u
 <summary>Research digest</summary>
 
 BGC-Nav proposes a training-free cross-altitude multi-UAV collaborative navigation framework: a high-altitude UAV maintains a global belief memory and, via local exhaustive memory, local attraction augmentation, and directional belief priors, guides low-altitude UAVs' autonomous decision-making as suggestive biases, …
-
-</details>
-
-### 12. [AirGroundVLN: A Large-Scale Benchmark for Goal-Oriented Air-Ground Collaborative Vision-and-Language Navigation](https://arxiv.org/abs/2610.10421)
-
-**arXiv preprint, 2026** · Zhenxuan Zeng, Qingle Wu, Wei Suo et al. · [PDF](https://arxiv.org/pdf/2610.10421)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes AirGroundVLN, a large-scale air-ground collaborative object-oriented VLN benchmark covering 19 Unreal environments with 10281 navigation episodes and 955 target instances, and presents the AG-CoNAV reference framework, which achieves collaborative navigation through cross-platform spatio-temporal anchored memory and aerial-guided planning.
 
 </details>
 
