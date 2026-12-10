@@ -54,7 +54,18 @@ OpenNWM proposes a general navigation world model based on latent action pretrai
 
 </details>
 
-### 5. [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
+### 5. [FAWN: Future-Aligned World-Model Navigation](https://arxiv.org/abs/2612.14854)
+
+**arXiv preprint, 2026** · Shunmei Dong, Kristjan Jurij Tarantelli, Simone Ferrari et al. · [PDF](https://arxiv.org/pdf/2612.14854)
+
+<details>
+<summary>Research digest</summary>
+
+FAWN is a future-aligned world model for image-goal navigation: a goal-conditioned transition model and an autoregressive forward model predict future latent states, which a decoder maps directly to waypoints, avoiding RGB reconstruction and candidate trajectory evaluation; it outperforms RAE-NWM on Habitat MP3D while running roughly 8,300x faster.
+
+</details>
+
+### 6. [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
 
 **arXiv preprint, 2026** · Yingnan Guo, Jintao Kong, Zedong Chu et al. · [PDF](https://arxiv.org/pdf/2612.05977)
 
@@ -65,7 +76,7 @@ NaviX-WAM is a navigation world action model that addresses the Visual-Action Co
 
 </details>
 
-### 6. [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)
+### 7. [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)
 
 **arXiv preprint, 2026** · Kaining Ying, Hengrui Hu, Siyu Ren et al. · [PDF](https://arxiv.org/pdf/2612.05396)
 
@@ -76,7 +87,7 @@ WBench-Long benchmarks interactive world models on 840 first-person navigation s
 
 </details>
 
-### 7. [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
+### 8. [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
 
 **arXiv preprint, 2026** · Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi et al. · [PDF](https://arxiv.org/pdf/2612.01651)
 
@@ -87,7 +98,7 @@ SAM-WM is an action-conditioned world model that learns forward dynamics over fr
 
 </details>
 
-### 8. [Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models](https://arxiv.org/abs/2611.39990)
+### 9. [Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models](https://arxiv.org/abs/2611.39990)
 
 **arXiv preprint, 2026** · Junyi Hu, Zhewen He, Shuaihang Yuan et al. · [PDF](https://arxiv.org/pdf/2611.39990)
 
@@ -98,7 +109,7 @@ The paper reinterprets the prediction objective of joint-embedding world models 
 
 </details>
 
-### 9. [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803)
+### 10. [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803)
 
 **arXiv preprint, 2026** · Yuheng Si, Linye Lyu, Jiawei Zhou et al. · [PDF](https://arxiv.org/pdf/2611.31803)
 
@@ -109,7 +120,7 @@ SceneMemBench benchmarks scene memory in interactive video world models, contras
 
 </details>
 
-### 10. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
+### 11. [Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models](https://arxiv.org/abs/2611.21782)
 
 **arXiv preprint, 2026** · Sheng Lu, Guangpin Tao, Tong Lu, Ying Yu Tai · [PDF](https://arxiv.org/pdf/2611.21782)
 
@@ -120,7 +131,7 @@ Discovers and quantifies a 'camera height regression' failure in interactive vid
 
 </details>
 
-### 11. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
+### 12. [How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens](https://arxiv.org/abs/2611.11887)
 
 **arXiv preprint, 2026** · Yong Hwi Song, Keon Myung Lee · [PDF](https://arxiv.org/pdf/2611.11887)
 
@@ -128,17 +139,6 @@ Discovers and quantifies a 'camera height regression' failure in interactive vid
 <summary>Research digest</summary>
 
 Evaluates nearest-of-m training of single-step world models on frozen DINO tokens: explains the choice of m with stochastic codebook theory and pre-registers three predictions; m=16 achieves better coverage than flow matching at 1/30 the latency, but planning success rate does not improve.
-
-</details>
-
-### 12. [Tiresias: Towards Language-Conditioned World Models](https://arxiv.org/abs/2611.10392)
-
-**arXiv preprint, 2026** · Fengyi Wu, Yifei Dong, Yetong Sha et al. · [PDF](https://arxiv.org/pdf/2611.10392)
-
-<details>
-<summary>Research digest</summary>
-
-The paper proposes the language-conditioned world model task LCWM and an accompanying benchmark, integrating 15 datasets from navigation, robotics, games, and driving, and uses a diffusion policy to generate candidate trajectories, a world model to imagine their visual consequences, and dual ranking to select the optimal action sequence.
 
 </details>
 
