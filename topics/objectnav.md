@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Object-goal navigation: finding a specified object or instance in indoor and outdoor environments from semantic or visual goals.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-09
+**12 recent · 12 classic** · Data snapshot: 2026-12-10
 
 ## Recent papers
 
