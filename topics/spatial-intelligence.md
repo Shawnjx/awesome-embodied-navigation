@@ -54,7 +54,18 @@ This paper proposes the label-free self-distillation framework Spatial-OPSD: the
 
 </details>
 
-### 5. [FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots](https://arxiv.org/abs/2612.11304)
+### 5. [Follow the BEEP: Belief over Entities for Embodied Spatial Perception](https://arxiv.org/abs/2612.14252)
+
+**arXiv preprint, 2026** · Daniel Wang, Lan Wang, Yu-Jhe Li et al. · [PDF](https://arxiv.org/pdf/2612.14252)
+
+<details>
+<summary>Research digest</summary>
+
+BEEP is a spatial model that predicts scene state as a belief over entities from RGB views, estimating metric 3D attribute distributions (position, size, orientation) for queried objects or rooms, including partially or fully unseen ones; a frozen VLM uses this belief for spatial reasoning and active exploration, and the model leads 12 of 13 benchmarks.
+
+</details>
+
+### 6. [FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots](https://arxiv.org/abs/2612.11304)
 
 **arXiv preprint, 2026** · Zhenhao Chen, Shuo Yang, Dawei Li, Hao Xu · [PDF](https://arxiv.org/pdf/2612.11304)
 
@@ -65,7 +76,18 @@ FM-RAG Fusion is an online RGB-D system that builds a globally consistent open-v
 
 </details>
 
-### 6. [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871)
+### 7. [DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments](https://arxiv.org/abs/2612.06469)
+
+**arXiv preprint, 2026** · Juexiao Zhang, Luca Macesanu, Yanheng Zhu et al. · [PDF](https://arxiv.org/pdf/2612.06469)
+
+<details>
+<summary>Research digest</summary>
+
+DejaVenu is a metric-free dynamic spatial memory built solely from RGB, consolidating visual experience into graph-structured semantic place cells that support localized recall, update, and forgetting; evaluated on the new DejaZoo benchmark, GOAT-Bench, and real-robot navigation, it beats eleven geometric and topological memories.
+
+</details>
+
+### 8. [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871)
 
 **arXiv preprint, 2026** · Fan Yang, Yipu Wang, Han Wang et al. · [PDF](https://arxiv.org/pdf/2612.05871)
 
@@ -76,7 +98,7 @@ GenesisPi builds 4B/9B/27B embodied spatial reasoning models on Qwen3.5. Primiti
 
 </details>
 
-### 7. [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423)
+### 9. [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423)
 
 **arXiv preprint, 2026** · Ming-Ming Yu, Yu Bai, Yanghong Mei et al. · [PDF](https://arxiv.org/pdf/2611.41423)
 
@@ -87,7 +109,7 @@ MURIS introduces a map-centric benchmark and instruction dataset (186,646 exampl
 
 </details>
 
-### 8. [VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction](https://arxiv.org/abs/2611.37268)
+### 10. [VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction](https://arxiv.org/abs/2611.37268)
 
 **arXiv preprint, 2026** · Qiuchen Wang, Shunyu Liu, Junjie Zhang et al. · [PDF](https://arxiv.org/pdf/2611.37268) · [Code](https://github.com/AtomRecur/VimRobo)
 
@@ -98,7 +120,7 @@ VimRobo enables spatio-temporal reasoning over long-horizon embodied experience 
 
 </details>
 
-### 9. [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)
+### 11. [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)
 
 **arXiv preprint, 2026** · Chi Yan, Guoyang Zhao, Wentao Yuan et al. · [PDF](https://arxiv.org/pdf/2611.27915)
 
@@ -109,7 +131,7 @@ StereoVLM is the first geometry-aware binocular VLM for metric 3D spatial reason
 
 </details>
 
-### 10. [SpatialMind: Adaptive Multi-Level Geometric Fusion for Spatial Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2611.22415)
+### 12. [SpatialMind: Adaptive Multi-Level Geometric Fusion for Spatial Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2611.22415)
 
 **arXiv preprint, 2026** · Shibin Zhao, Hao Tan, Fan Yang et al. · [PDF](https://arxiv.org/pdf/2611.22415) · [Code](https://github.com/zhaosb-star/SpatialMind)
 
@@ -117,28 +139,6 @@ StereoVLM is the first geometry-aware binocular VLM for metric 3D spatial reason
 <summary>Research digest</summary>
 
 SpatialMind enhances 3D spatial reasoning in MLLMs by adaptively fusing multi-level geometric features via a gating module GeoFus conditioned on instructions, visual semantics, and geometry, with negative-entropy regularization against gate collapse, achieving state-of-the-art 72.3 on VSI-Bench.
-
-</details>
-
-### 11. [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](https://arxiv.org/abs/2611.02026)
-
-**arXiv preprint, 2026** · Junfei Wu, Qiuyue Wang, Xuhong Huang et al. · [PDF](https://arxiv.org/pdf/2611.02026)
-
-<details>
-<summary>Research digest</summary>
-
-The RECONSPATIAL benchmark uses multi-view 3D reconstruction as its evaluation form, requiring LVLMs to jointly predict oriented 3D boxes in a camera-anchored metric coordinate system. It diagnoses the cross-view spatial intelligence of 18 frontier models along structural and metric axes, and extends to offline navigation.
-
-</details>
-
-### 12. [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.22356)
-
-**arXiv preprint, 2026** · Han Su, Meng Tian, Tianyu Huang et al. · [PDF](https://arxiv.org/pdf/2610.22356)
-
-<details>
-<summary>Research digest</summary>
-
-DK-VLM proposes dual-core attention, which directly modulates attention using estimated 3D points and camera poses as geometric positions, and introduces reference frame composition supervision to train the model to update spatial judgments across viewpoints as the observer moves, achieving state-of-the-art performance on six spatial benchmarks including VSI-Bench.
 
 </details>
 
