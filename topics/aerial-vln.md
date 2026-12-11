@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Language-guided navigation in 3D aerial environments, including instruction following, waypoint prediction, and closed-loop UAV flight.
 
-**12 recent · 1 classic** · Data snapshot: 2026-12-10
+**12 recent · 1 classic** · Data snapshot: 2026-12-11
 
 ## Recent papers
 

@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Spatial reasoning, 3D scene understanding, spatial memory, and geometry-grounded representations for embodied agents.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-10
+**12 recent · 12 classic** · Data snapshot: 2026-12-11
 
 ## Recent papers
 

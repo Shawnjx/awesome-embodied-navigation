@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://aeronav-papers.pages.dev/"><img src="https://img.shields.io/badge/website-aeronav--papers.pages.dev-16849a" alt="AeroNav Papers website" /></a>
   <a href="#research-topic-directory"><img src="https://img.shields.io/badge/directions-12-176b88" alt="12 research directions" /></a>
-  <img src="https://img.shields.io/badge/data_snapshot-2026--12--10-155173" alt="Data snapshot 2026-12-10" />
+  <img src="https://img.shields.io/badge/data_snapshot-2026--12--11-155173" alt="Data snapshot 2026-12-11" />
   <a href="https://aeronav-papers.pages.dev/?lang=zh"><img src="https://img.shields.io/badge/digests-EN%20%7C%20%E4%B8%AD%E6%96%87-0f3a55" alt="Bilingual research digests" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-657689" alt="CC BY 4.0" /></a>
 </p>
@@ -24,7 +24,7 @@
 
 > **Scope** — UAV target search · aerial & ground VLN · ObjectNav · spatial intelligence · world models · MLLM & agents · planning agents · embodied benchmarks · Sim2Real · active perception · estimation & control.
 >
-> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-10**; the companion website refreshes several times a day.
+> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-11**; the companion website refreshes several times a day.
 
 ## About
 

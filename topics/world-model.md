@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Predictive and generative world models used for navigation, planning, mental simulation, and embodied decision making.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-10
+**12 recent · 12 classic** · Data snapshot: 2026-12-11
 
 ## Recent papers
 
