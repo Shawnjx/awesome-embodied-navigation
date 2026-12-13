@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Real-world deployment, sim-to-real transfer, domain adaptation, and hardware validation for embodied navigation systems.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-11
+**12 recent · 12 classic** · Data snapshot: 2026-12-13
 
 ## Recent papers
 
@@ -109,18 +109,7 @@ This study addresses the deployment gap when transferring released autonomous dr
 
 </details>
 
-### 10. [Learning Multi-Agent Task Assignment and Navigation in the Factory: from Simulation to Real Robots](https://arxiv.org/abs/2609.14567)
-
-**arXiv preprint, 2026** · Abdalwhab Bakheet Mohamed Abdalwhab, Giovanni Beltrame, David St-Onge · [PDF](https://arxiv.org/pdf/2609.14567)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes FMAPPO, a decentralized multi-agent reinforcement learning method that fuses 2D LiDAR with task states, for task allocation and safe navigation in multi-robot machine tool tending in factories, and completes full deployment validation from high-fidelity simulation to real robots.
-
-</details>
-
-### 11. [HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2612.12609)
+### 10. [HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2612.12609)
 
 **arXiv preprint, 2026** · Wei Zhu, Zhongkai Gu, Irfan Tito Kurniawan, Mitsuhiro Hayashibe · [PDF](https://arxiv.org/pdf/2612.12609)
 
@@ -131,7 +120,7 @@ HU2NUT presents a two-stage, four-pipeline hierarchical deep reinforcement learn
 
 </details>
 
-### 12. [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193)
+### 11. [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193)
 
 **arXiv preprint, 2026** · Zhitao Yu, Ebrahim Aleem, Aiqi Hu et al. · [PDF](https://arxiv.org/pdf/2612.05193)
 
@@ -139,6 +128,17 @@ HU2NUT presents a two-stage, four-pipeline hierarchical deep reinforcement learn
 <summary>Research digest</summary>
 
 PalmEV performs fully autonomous confined-space navigation on a 56.9 g palm-sized quadrotor by combining a monocular event camera with an NPU microcontroller, estimating depth from ternary event masks via an encoder-decoder network at about 10 Hz onboard and steering toward greater depth, achieving 100% success on corridor turns of 45-135 degrees.
+
+</details>
+
+### 12. [Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark](https://arxiv.org/abs/2611.24800)
+
+**arXiv preprint, 2026** · Moaiz Saeed, Marah Saleh, Mounis Shawgi, Mohamed Al Musleh · [PDF](https://arxiv.org/pdf/2611.24800)
+
+<details>
+<summary>Research digest</summary>
+
+On matched Gazebo simulation and a 1/10-scale Quanser QCar physical vehicle, combinations of two planners (Hybrid A* and NavFn) with three geometric tracking controllers were evaluated: controller rankings were consistent across domains (Spearman 0.77-0.94), but planner-induced differences in commanded angular acceleration and velocity appeared only on the physical vehicle.
 
 </details>
 

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://aeronav-papers.pages.dev/"><img src="https://img.shields.io/badge/website-aeronav--papers.pages.dev-16849a" alt="AeroNav Papers website" /></a>
   <a href="#research-topic-directory"><img src="https://img.shields.io/badge/directions-12-176b88" alt="12 research directions" /></a>
-  <img src="https://img.shields.io/badge/data_snapshot-2026--12--11-155173" alt="Data snapshot 2026-12-11" />
+  <img src="https://img.shields.io/badge/data_snapshot-2026--12--13-155173" alt="Data snapshot 2026-12-13" />
   <a href="https://aeronav-papers.pages.dev/?lang=zh"><img src="https://img.shields.io/badge/digests-EN%20%7C%20%E4%B8%AD%E6%96%87-0f3a55" alt="Bilingual research digests" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-657689" alt="CC BY 4.0" /></a>
 </p>
@@ -24,7 +24,7 @@
 
 > **Scope** — UAV target search · aerial & ground VLN · ObjectNav · spatial intelligence · world models · MLLM & agents · planning agents · embodied benchmarks · Sim2Real · active perception · estimation & control.
 >
-> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-11**; the companion website refreshes several times a day.
+> **Freshness** — this list is regenerated automatically from the AeroNav Papers data snapshot of **2026-12-13**; the companion website refreshes several times a day.
 
 ## About
 
@@ -75,11 +75,11 @@ _15 selected recent papers from the current snapshot — focus areas prioritised
 
 | Direction | Paper | Year · Venue | Links |
 | --- | --- | --- | --- |
+| [Aerial VLN](topics/aerial-vln.md) | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.17206) |
 | [Aerial VLN](topics/aerial-vln.md) | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.12981) |
 | [Aerial VLN](topics/aerial-vln.md) | [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.11683) |
 | [Aerial VLN](topics/aerial-vln.md) | [AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition](https://arxiv.org/abs/2612.09613) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.09613) |
 | [Ground VLN](topics/ground-vln.md) | [LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.08956) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.08956) |
-| [ObjectNav](topics/objectnav.md) | [SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation](https://arxiv.org/abs/2612.08660) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2612.08660) |
 | [Ground VLN](topics/ground-vln.md) | [Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation](https://arxiv.org/abs/2611.34249) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.34249) · [Code](https://github.com/MarsLab-Navigent/Navigent) |
 | [Aerial VLN](topics/aerial-vln.md) | [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.24077) · [Code](https://github.com/starsholic/AeroRSI) |
 | [ObjectNav](topics/objectnav.md) | [CSG-Nav: Confidence-Aware Semantic-Geometric Fusion for Robust Exploration and Accurate Zero-Shot Object-Goal Navigation](https://arxiv.org/abs/2611.11978) | arXiv preprint · 2026 | [PDF](https://arxiv.org/pdf/2611.11978) |

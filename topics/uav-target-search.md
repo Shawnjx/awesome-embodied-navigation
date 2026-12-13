@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Aerial search, active search, search-and-rescue, coverage, and target acquisition with unmanned aerial vehicles.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-11
+**12 recent · 12 classic** · Data snapshot: 2026-12-13
 
 ## Recent papers
 
@@ -87,7 +87,18 @@ HEROIC proposes a decentralized open-vocabulary search framework for heterogeneo
 
 </details>
 
-### 8. [WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation](https://arxiv.org/abs/2612.03100)
+### 8. [SOPAN: Turning Scene Understanding into Aerial Object Navigation](https://arxiv.org/abs/2612.16723)
+
+**arXiv preprint, 2026** · Yanjin Wu, Jianqiang Xiao, Xiang Deng et al. · [PDF](https://arxiv.org/pdf/2612.16723)
+
+<details>
+<summary>Research digest</summary>
+
+SOPAN turns scene understanding into purposeful investigation for aerial object-goal navigation: evidence-grounded hypotheses give scene cues explicit spatial support and observation purposes, and intent-conditioned construction yields flight and viewing goals that frozen VLMs compare, achieving 45.84% SR and 32.89% SPL on UAV-ON.
+
+</details>
+
+### 9. [WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation](https://arxiv.org/abs/2612.03100)
 
 **arXiv preprint, 2026** · Yunkai Yang, Leyuan Fang, Wei Fu, Yinglong Yan · [PDF](https://arxiv.org/pdf/2612.03100)
 
@@ -98,7 +109,7 @@ WAVE-Nav is a weather-aware world model for UAV object navigation that predicts 
 
 </details>
 
-### 9. [UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation](https://arxiv.org/abs/2612.01021)
+### 10. [UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation](https://arxiv.org/abs/2612.01021)
 
 **arXiv preprint, 2026** · Jianqiang Xiao, Haoxiang Shi, Guangyang Li et al. · [PDF](https://arxiv.org/pdf/2612.01021)
 
@@ -109,7 +120,7 @@ UAV-ON 2.0 is a realistic aerial object-goal navigation benchmark with 4,000 lan
 
 </details>
 
-### 10. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
+### 11. [Alt-UAV: Altitude-Aware Agent for UAV Navigation](https://arxiv.org/abs/2611.39376)
 
 **arXiv preprint, 2026** · Wonjeong Ryu, Cholmin Kang, Junyong Kang, Hyunjung Shim · [PDF](https://arxiv.org/pdf/2611.39376)
 
@@ -120,7 +131,7 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 
 </details>
 
-### 11. [Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation](https://arxiv.org/abs/2611.38564)
+### 12. [Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation](https://arxiv.org/abs/2611.38564)
 
 **arXiv preprint, 2026** · Jiacong Zhou, Jiaxu Miao, 林有润 et al. · [PDF](https://arxiv.org/pdf/2611.38564)
 
@@ -128,17 +139,6 @@ Alt-UAV is a training-free UAV agent for language-guided target search that expl
 <summary>Research digest</summary>
 
 OctMem-Agent equips aerial ObjectNav with an adaptive octree memory that incrementally fuses RGB-D observations into a hierarchical 3D map encoding explored regions and frontiers, plus an instruction-guided query that retrieves task-relevant scene and exploration tokens, improving success rate by 7.5% on the UAV-ON benchmark.
-
-</details>
-
-### 12. [AERIN: Aerial Instance Navigation with a Visual World Model](https://arxiv.org/abs/2611.28723)
-
-**arXiv preprint, 2026** · Zhenzhen Jiao, Rui Tian, Zhineng Chen · [PDF](https://arxiv.org/pdf/2611.28723)
-
-<details>
-<summary>Research digest</summary>
-
-AERIN is a visual world model for UAV aerial instance navigation: action-conditioned predictions steer the UAV toward a target specified by a reference image while adjusting viewpoint for higher-quality observations, using a compact target-conditioned latent state that separately encodes fine-grained target details and scene context.
 
 </details>
 

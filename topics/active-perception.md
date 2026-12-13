@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Active perception, next-best-view selection, active reconstruction, online mapping, and exploration.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-11
+**12 recent · 12 classic** · Data snapshot: 2026-12-13
 
 ## Recent papers
 
@@ -54,7 +54,18 @@ RAVEN is a unified active SLAM framework for quadrotors: it generates a global t
 
 </details>
 
-### 5. [Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306)
+### 5. [Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs](https://arxiv.org/abs/2612.16950)
+
+**arXiv preprint, 2026** · Jason Hughes, Fernando Cladera, Shenbagaraj Kannapiran et al. · [PDF](https://arxiv.org/pdf/2612.16950)
+
+<details>
+<summary>Research digest</summary>
+
+Scenic is an online open-set 3D scene graph constructor for overhead UAVs with a downward camera, IMU, and GPS; it discretizes places from segmentation masks, scores traversability, and localizes objects via multi-view back-projection onto a locally planar ground model using sparse GVIO landmarks, running in real time on SWaP-constrained hardware.
+
+</details>
+
+### 6. [Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306)
 
 **arXiv preprint, 2026** · Sangoh Lee, Sangwoo Mo, Wook-Shin Han · [PDF](https://arxiv.org/pdf/2612.03306)
 
@@ -65,7 +76,7 @@ A frozen VLM selects camera and interaction commands and decides when to answer,
 
 </details>
 
-### 6. [GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation](https://arxiv.org/abs/2610.25261)
+### 7. [GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation](https://arxiv.org/abs/2610.25261)
 
 **arXiv preprint, 2026** · Boxin Bu, Simon Boche, Haoming Zhang et al. · [PDF](https://arxiv.org/pdf/2610.25261) · [Code](https://github.com/Bennnoo/GOFusion)
 
@@ -76,7 +87,7 @@ GOFusion is a real-time visual mapping system that anchors Gaussian primitives t
 
 </details>
 
-### 7. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
+### 8. [SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping](https://arxiv.org/abs/2610.22905)
 
 **arXiv preprint, 2026** · Haohua Que, Haojia Gao, Mingkai Liu et al. · [PDF](https://arxiv.org/pdf/2610.22905)
 
@@ -87,7 +98,7 @@ SenseSwarm runs a lightweight neural structure predictor on the swarm-shared occ
 
 </details>
 
-### 8. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
+### 9. [Learning to Think and Explore in 3D World](https://arxiv.org/abs/2610.21783)
 
 **arXiv preprint, 2026** · Yijiang Li, Bingyang Wang, Nuno Vasconcelos · [PDF](https://arxiv.org/pdf/2610.21783)
 
@@ -98,7 +109,7 @@ ACT3D keeps the VLM's single-image input and interacts with 3D environments thro
 
 </details>
 
-### 9. [Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes](https://arxiv.org/abs/2611.36923)
+### 10. [Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes](https://arxiv.org/abs/2611.36923)
 
 **arXiv preprint, 2026** · Suyun Lee, Minsoo Choi, Jihwan Gong et al. · [PDF](https://arxiv.org/pdf/2611.36923)
 
@@ -109,7 +120,7 @@ DiVE learns decomposed visibility maps—view-resolvable and push-resolvable—t
 
 </details>
 
-### 10. [AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework](https://arxiv.org/abs/2611.27263)
+### 11. [AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework](https://arxiv.org/abs/2611.27263)
 
 **arXiv preprint, 2026** · Mingyang Li, Xiao Cao, Yi Luo et al. · [PDF](https://arxiv.org/pdf/2611.27263)
 
@@ -120,7 +131,7 @@ AELF is a lightweight terrain-aware UAV exploration framework that replaces 3D v
 
 </details>
 
-### 11. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
+### 12. [Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing](https://arxiv.org/abs/2611.13229)
 
 **arXiv preprint, 2026** · Nikita Sarawgi, Omey M. Manyar, Satyandra K. Gupta · [PDF](https://arxiv.org/pdf/2611.13229)
 
@@ -128,17 +139,6 @@ AELF is a lightweight terrain-aware UAV exploration framework that replaces 3D v
 <summary>Research digest</summary>
 
 This paper studies next-best-view selection for active 3D reconstruction: on a frozen pretrained world model, a sensor return adapter is learned from a small amount of local calibration data to estimate measurement deficits on predicted surfaces; in real-robot experiments, higher surface coverage is achieved with 60% fewer captures.
-
-</details>
-
-### 12. [Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration](https://arxiv.org/abs/2611.09561)
-
-**arXiv preprint, 2026** · Duc Manh Do, Thanh Nguyen Canh, Ngoc Minh Do et al. · [PDF](https://arxiv.org/pdf/2611.09561)
-
-<details>
-<summary>Research digest</summary>
-
-To address the problem that Euclidean distance poorly reflects the true collision-free travel cost, this paper screens Top-N frontier candidates with a lightweight utility function, then re-ranks them by estimating feasible path cost with time-limited RRT*, and reuses the selected path for navigation; …
 
 </details>
 
