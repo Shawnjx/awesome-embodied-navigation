@@ -4,24 +4,13 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 Multimodal large language models, vision-language models, and agentic systems that perceive, reason, and act in embodied settings.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-13
+**12 recent · 12 classic** · Data snapshot: 2026-12-14
 
 ## Recent papers
 
 _Selected by relevance, rigor, and recency; internal scores are not published._
 
-### 1. [HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness](https://arxiv.org/abs/2609.15195)
-
-**arXiv preprint, 2026** · Yang Chen, Lirong Che, Zhenyu Huang et al. · [PDF](https://arxiv.org/pdf/2609.15195)
-
-<details>
-<summary>Research digest</summary>
-
-Proposes a training-free, zero-shot Agent Harness framework that coordinates perception, grounding, navigation, recovery, and termination through a unified tool interface, and verifies MLLM navigation proposals with event memory and spatio-temporal graphs; it uniformly supports instruction following and ObjectNav, setting new training-free SOTA on four benchmarks.
-
-</details>
-
-### 2. [EmbodiedBrain: 3D Visual Harness for Embodied Agents](https://arxiv.org/abs/2611.39655)
+### 1. [EmbodiedBrain: 3D Visual Harness for Embodied Agents](https://arxiv.org/abs/2611.39655)
 
 **arXiv preprint, 2026** · Xinze Du, Haokai Zhang, Chi Zhang et al. · [PDF](https://arxiv.org/pdf/2611.39655)
 
@@ -32,7 +21,7 @@ EmbodiedBrain equips VLM-based embodied agents with a 3D visual harness: a model
 
 </details>
 
-### 3. [ASENA: Self-evolving Agents for Embodied Navigation](https://arxiv.org/abs/2609.39207)
+### 2. [ASENA: Self-evolving Agents for Embodied Navigation](https://arxiv.org/abs/2609.39207)
 
 **arXiv preprint, 2026** · An-Chieh Cheng, Isabella Liu, Edmund Bu et al. · [PDF](https://arxiv.org/pdf/2609.39207)
 
@@ -43,7 +32,7 @@ ASENA connects a general-purpose coding agent to robot perception and execution.
 
 </details>
 
-### 4. [ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination](https://arxiv.org/abs/2609.24526)
+### 3. [ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination](https://arxiv.org/abs/2609.24526)
 
 **arXiv preprint, 2026** · Foundation Model, Li Auto Inc · [PDF](https://arxiv.org/pdf/2609.24526) · [Code](https://github.com/MachEmbodied/ME-VLM)
 
@@ -54,7 +43,7 @@ ME-VLM is a unified vision-language model (4B/35B-A3B) that integrates embodied 
 
 </details>
 
-### 5. [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580)
+### 4. [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580)
 
 **arXiv preprint, 2026** · Junhan Shi, Qiyi Wang, Zhenning Shi et al. · [PDF](https://arxiv.org/pdf/2611.41580) · [Code](https://github.com/jshmshijh/OmniMemBench)
 
@@ -65,7 +54,7 @@ OmniMemBench is a long-term memory benchmark for omni-modal agents, built from m
 
 </details>
 
-### 6. [Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation](https://arxiv.org/abs/2611.25587)
+### 5. [Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation](https://arxiv.org/abs/2611.25587)
 
 **arXiv preprint, 2026** · Weile Gong, Zijian Lu, Jiahao Zheng et al. · [PDF](https://arxiv.org/pdf/2611.25587)
 
@@ -76,7 +65,7 @@ Proposes the training-free framework CHAC: on a frozen navigation policy, it ada
 
 </details>
 
-### 7. [Compass 1: Towards Open-World and Persistent Embodied Navigation from Monocular RGB Videos](https://arxiv.org/abs/2611.12087)
+### 6. [Compass 1: Towards Open-World and Persistent Embodied Navigation from Monocular RGB Videos](https://arxiv.org/abs/2611.12087)
 
 **arXiv preprint, 2026** · Hai Zhang, Siqi Liang, Yanjun Guo et al. · [PDF](https://arxiv.org/pdf/2611.12087)
 
@@ -87,7 +76,7 @@ Compass 1 is an embodied navigation foundation model that unifies language under
 
 </details>
 
-### 8. [ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution](https://arxiv.org/abs/2610.18355)
+### 7. [ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution](https://arxiv.org/abs/2610.18355)
 
 **arXiv preprint, 2026** · Qiuyu Ding, Heng-Da Xu, Changda Xia et al. · [PDF](https://arxiv.org/pdf/2610.18355)
 
@@ -98,7 +87,7 @@ ABot-ER is a unified embodied reasoning foundation model that, via an agentic da
 
 </details>
 
-### 9. [Hybrid Reasoning Agents](https://arxiv.org/abs/2610.18861)
+### 8. [Hybrid Reasoning Agents](https://arxiv.org/abs/2610.18861)
 
 **arXiv preprint, 2026** · Jiaru Zou, Yunzhe Qi, Sirui Chen et al. · [PDF](https://arxiv.org/pdf/2610.18861) · [Code](https://github.com/togethercomputer/HybridAgent)
 
@@ -109,7 +98,7 @@ This paper proposes HybridAgents, enabling agents to dynamically switch between 
 
 </details>
 
-### 10. [Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)
+### 9. [Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)
 
 **arXiv preprint, 2026** · Yifei Yao, Yude Zou, Xing Gao et al. · [PDF](https://arxiv.org/pdf/2611.11509)
 
@@ -120,7 +109,7 @@ Proposes SimplEvo: an MLLM embodied agent retains execution experience via self-
 
 </details>
 
-### 11. [OmniBrain-0: A Unified Agentic Model for Embodied Intelligence](https://arxiv.org/abs/2610.36013)
+### 10. [OmniBrain-0: A Unified Agentic Model for Embodied Intelligence](https://arxiv.org/abs/2610.36013)
 
 **arXiv preprint, 2026** · Xiaomi Embodied Intelligence Team, Yuechen Luo, Chong He et al. · [PDF](https://arxiv.org/pdf/2610.36013)
 
@@ -131,7 +120,7 @@ OmniBrain-0 is a lightweight unified embodied agent that uses a shared high-leve
 
 </details>
 
-### 12. [ReSight: Task-Driven Self-Improving Memory for Embodied Agents](https://arxiv.org/abs/2610.33487)
+### 11. [ReSight: Task-Driven Self-Improving Memory for Embodied Agents](https://arxiv.org/abs/2610.33487)
 
 **arXiv preprint, 2026** · L Che, Yang Chen, Yimeng Su et al. · [PDF](https://arxiv.org/pdf/2610.33487)
 
@@ -139,6 +128,17 @@ OmniBrain-0 is a lightweight unified embodied agent that uses a shared high-leve
 <summary>Research digest</summary>
 
 ReSight builds task-driven self-improving memory for embodied agents: it retains keyframes and spatiotemporal associations, execution and coding agents share the memory, and EDM discovers capability gaps from execution records, consolidating exploration plans into reusable query tools and skills.
+
+</details>
+
+### 12. [PIVOT: Pivot-Aware On Policy Self Distillation for Multi-Turn VLM Agents](https://arxiv.org/abs/2609.35303)
+
+**arXiv preprint, 2026** · Jiazhou Zhou, Hu Zhou, Yucheng Chen et al. · [PDF](https://arxiv.org/pdf/2609.35303)
+
+<details>
+<summary>Research digest</summary>
+
+The paper reveals that the gains of OPSD/OPD mainly come from physical state rollback at pivot steps, and proposes PIVOT, which internalizes pivot localization and state restoration into token-level parameter updates, significantly outperforming the SFT+GRPO baseline on five multi-turn VLM agent tasks.
 
 </details>
 
