@@ -4,7 +4,7 @@ _Part of [Awesome Embodied Navigation](../README.md) · [AeroNav Papers](https:/
 
 SLAM, odometry, state estimation, localization, trajectory planning, motion planning, and control for aerial and ground robots.
 
-**12 recent · 12 classic** · Data snapshot: 2026-12-14
+**12 recent · 12 classic** · Data snapshot: 2026-12-16
 
 ## Recent papers
 
@@ -21,14 +21,14 @@ StreamRig builds streaming multi-camera odometry on a frozen multi-view 3D found
 
 </details>
 
-### 2. [TIO-Former: Ultra-Lightweight 6-Directional ToF-Inertial Odometry for Nano-UAVs via a Streaming Causal Transformer](https://arxiv.org/abs/2609.17198)
+### 2. [Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing](https://arxiv.org/abs/2612.19001)
 
-**arXiv preprint, 2026** · Yang Liu, Yifan He, Wenhao Zhao et al. · [PDF](https://arxiv.org/pdf/2609.17198) · [Code](https://github.com/Ly041021/TIO-Former)
+**arXiv preprint, 2026** · Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui et al. · [PDF](https://arxiv.org/pdf/2612.19001)
 
 <details>
 <summary>Research digest</summary>
 
-Proposes TIO-Former, a ranging-inertial odometry for nano UAVs: it replaces cameras and optical flow with an IMU and six lightweight multi-zone ToF arrays, applies bilateral gated differencing and IMU-guided cross-attention, and uses a streaming causal Transformer to keep compute and memory bounded; real-machine flights show significantly reduced position error.
+A gate-only real-time state estimation system for autonomous drone racing using a monocular rolling-shutter camera and an IMU: synthetic-trained domain-adapted gate-corner detection, a multi-gate global PnP pose, and a dual-state Kalman filter, achieving decimetre-level accuracy and completing full races onboard at A2RL.
 
 </details>
 
